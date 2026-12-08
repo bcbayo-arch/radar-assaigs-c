@@ -1,0 +1,135 @@
+# Configuració del Radar d'Assaigs Clínics (pública: no hi poseu dades clíniques ni secrets).
+# Les dades del pacient són a config/patient_profile.yaml (ignorat per Git).
+# Els secrets (correu, destinataris) són a .env (ignorat per Git).
+
+cerca:
+  # Estats d'assaig que es recullen. Els secundaris es mostren al dashboard com a filtre informatiu.
+  estats_principals: [RECRUITING, NOT_YET_RECRUITING]
+  estats_secundaris: [ACTIVE_NOT_RECRUITING, ENROLLING_BY_INVITATION]
+
+  ctgov:
+    # Condicions específiques (cerca per condició i MeSH).
+    condicions: ["mesothelioma"]
+    # Dianes moleculars per trobar assaigs basket que no tenen el mesotelioma com a condició.
+    termes_diana:
+      - "BAP1"
+      - "mesothelin OR MSLN"
+      - "MTAP"
+      - "NF2 OR TEAD"
+      - "CDKN2A"
+    page_size: 200
+
+  reec:
+    termes: ["mesotelioma", "mesothelioma", "BAP1", "mesotelina", "MTAP"]
+    estats: [1, 2, 4]          # 1 no iniciat, 2 reclutant, 4 fi de reclutament
+
+  ctis:
+    termes: ["mesothelioma", "BAP1", "mesothelin", "MTAP"]
+    estats: [2, 3, 4, 5]       # 2-4 reclutament pendent/obert, 5 reclutament acabat
+    page_size: 100
+
+  # Paraules que fan un assaig rellevant (minúscules).
+  relleva:
+    mesotelioma: ["mesothelioma", "mesotelioma", "mésothéliome", "mesotheliom"]
+    dianes: ["bap1", "bap-1", "mesothelin", "mesotelina", "msln", "mtap", "nf2", "tead", "cdkn2a"]
+    # Dianes febles: només compten si l'assaig també menciona BAP1 o el mesotelioma.
+    dianes_febles: ["ezh2", "parp"]
+    # Una diana sola només compta si l'assaig és de tumors sòlids (basket): el terme ha de sortir
+    # al títol, a les condicions o als braços; la diana, al títol, als braços o als criteris d'inclusió.
+    basket: ["solid tumor", "solid tumour", "solid tumors", "solid tumours", "tumores sólidos", "tumores solidos", "advanced cancers", "multiple tumor types"]
+
+geografia:
+  # Nivell 3: UE + Regne Unit, Suïssa i Noruega.
+  europa:
+    - Austria
+    - Belgium
+    - Bulgaria
+    - Croatia
+    - Cyprus
+    - Czechia
+    - Denmark
+    - Estonia
+    - Finland
+    - France
+    - Germany
+    - Greece
+    - Hungary
+    - Ireland
+    - Italy
+    - Latvia
+    - Lithuania
+    - Luxembourg
+    - Malta
+    - Netherlands
+    - Poland
+    - Portugal
+    - Romania
+    - Slovakia
+    - Slovenia
+    - Spain
+    - Sweden
+    - United Kingdom
+    - Switzerland
+    - Norway
+  # Nivell 1: codis postals catalans (Barcelona 08, Girona 17, Lleida 25, Tarragona 43).
+  catalunya_prefixos_cp: ["08", "17", "25", "43"]
+  catalunya_regions: ["catalonia", "cataluña", "catalunya", "barcelona", "girona", "gerona", "lleida", "lérida", "lerida", "tarragona"]
+
+ia:
+  proveidor: ollama
+  url: "http://localhost:11434"
+  model: "qwen3:32b"           # Opció C de la Fase 0 (Mac). Al PC Windows: "qwen3:4b-instruct".
+  num_ctx: 16384
+  max_caracters_criteris: 20000
+  timeout_s: 900
+  versio_prompt: 1             # canviar-la força a reavaluar tots els assaigs
+
+puntuacio:
+  base:
+    especific: 50
+    basket: 40
+    diana: 30
+  biomarcador_coincident: 20
+  estat:
+    RECRUITING: 10
+    NOT_YET_RECRUITING: 5
+    ACTIVE_NOT_RECRUITING: -15
+    ENROLLING_BY_INVITATION: -10
+  nivell: {1: 15, 2: 8, 3: 0}
+  penalitzacions:
+    requereix_sense_tractament_previ: -40
+    context:                         # segons el moment del tractament que estudia l'assaig
+      perioperatori: -30             # només si el perfil ja té una cirurgia
+      primera_linia: -20             # només si el perfil ja té tractament sistèmic
+      adjuvant: -15                  # només si el perfil ja té una cirurgia (cal comprovar la finestra)
+    histologia_no_compatible: -50
+    alergia_contrast: -10
+    funcio_organica_insuficient: -40
+    sense_centres_europeus_oberts: -20
+    requereix_recaiguda_en_vigilancia: -10
+    requereix_malaltia_mesurable: -5
+    biomarcador_pendent: -5
+    neoplasia_previa_dins_finestra: -5
+    no_terapeutic: -30               # observacional, diagnòstic o de suport
+    estat_discordant: -5
+  bonificacions:
+    requereix_recaiguda_amb_recaiguda: 10
+
+correu:
+  # smtp: envia per SMTP (Gmail amb contrasenya d'aplicació). Credencials i destinataris a .env.
+  #       Si falten credencials, es comporta com "file".
+  # file: només desa l'HTML a state/outbox/ (sempre se'n desa una còpia).
+  transport: smtp
+  assumpte: "Radar d'assaigs clínics · setmana del {data}"
+  smtp_host: "smtp.gmail.com"
+  smtp_port: 587
+  max_millors_opcions: 10
+
+publicacio:
+  git_push: true               # publica docs/data a GitHub a cada execució
+  branca: main
+  missatge: "Actualització setmanal del radar ({data})"
+
+web:
+  titol: "Radar d'assaigs clínics · Mesotelioma pleural"
+  dies_novetat: 8

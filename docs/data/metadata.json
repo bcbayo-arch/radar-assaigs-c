@@ -1,0 +1,30 @@
+{
+ "generat": "2026-12-08T15:41:33+00:00",
+ "versio": "1.0.0",
+ "model_ia": "qwen3:32b",
+ "total": 69,
+ "per_nivell": {
+  "Catalunya": 21,
+  "Resta d'Espanya": 3,
+  "Europa": 45
+ },
+ "nous": 0,
+ "inici_seguiment": "2026-12-08",
+ "primera_setmana": true,
+ "canvis_estat": 0,
+ "fonts": {
+  "ctgov": {
+   "ok": true,
+   "registres": 109
+  },
+  "ctis": {
+   "ok": true,
+   "registres": 43
+  },
+  "reec": {
+   "ok": true,
+   "registres": 22
+  }
+ },
+ "avisos_fonts": []
+}

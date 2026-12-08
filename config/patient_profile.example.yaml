@@ -1,0 +1,45 @@
+# PLANTILLA de perfil clínic (valors d'EXEMPLE, ficticis).
+# Copieu-la a config/patient_profile.yaml (ignorat per Git) i ompliu-la amb les dades reals.
+# No hi poseu mai noms, CIP, DNI, NHC, metges ni hospitals.
+
+versio: 1
+actualitzat: 2026-01-01
+
+diagnostic:
+  patologia: mesotelioma pleural
+  lateralitat: dret
+  histologia: epitelioide          # epitelioide | sarcomatoide | bifasic
+  grau: "G2"
+  patrons: []
+  necrosi: false
+  estadiatge_clinic: "cT1 N0 M0"
+  multifocal_rm: false
+  data_diagnostic: 2025-01-01
+
+biomarcadors:
+  coneguts: {}                     # p. ex. {BAP1: perdua, PD-L1: "5%"}
+  no_testats: [PD-L1, MTAP, BAP1]
+
+tractaments_previs:
+  sistemics: []                    # llista de {linia, context, esquema, cicles, inici, fi, resposta}
+  cirurgies: []                    # llista de {data, procediment}
+  immunoterapia_previa: false
+  radioterapia_previa: false
+
+estat_malaltia:
+  situacio: vigilancia             # vigilancia | recaiguda | progressio
+  malaltia_mesurable: desconegut   # si | no | desconegut
+  notes: ""
+
+antecedents_oncologics: []         # llista de {patologia, data_tractament, tractament, estat, moleculars}
+
+estat_general:
+  ecog: 0
+  edat: 60
+  sexe: dona
+  pes_kg: 70
+  analitica: {}
+  medicacio: []
+  corticoides: false
+  immunosupressors: false
+  alergies: []

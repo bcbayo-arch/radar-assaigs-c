@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Radar d'assaigs clínics · Mesotelioma pleural</title>
+  <meta name="description" content="Assaigs clínics de mesotelioma pleural oberts a Catalunya, la resta d'Espanya i Europa, actualitzats cada setmana.">
+  <meta name="robots" content="noindex">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <a class="skip" href="#llista">Salta a la llista d'assaigs</a>
+  <header class="top">
+    <h1>Radar d'assaigs clínics</h1>
+    <p class="sub">Assaigs de mesotelioma pleural a Catalunya, la resta d'Espanya i Europa.</p>
+    <p class="updated" id="updated">Carregant les dades…</p>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="radar-wrap">
+        <svg id="radar" viewBox="-170 -170 340 340" role="group" aria-label="Radar de proximitat: cada punt és un assaig"></svg>
+      </div>
+      <div class="hero-text">
+        <h2 id="hero-title">Aquesta setmana</h2>
+        <p id="hero-summary" class="hero-summary"></p>
+        <ul class="rings-legend" id="rings-legend"></ul>
+        <p class="hint">Toca un anell per veure només els assaigs fins a aquella distància.</p>
+      </div>
+    </section>
+
+    <section class="filters" aria-label="Filtres">
+      <div class="field search">
+        <label for="q">Cerca</label>
+        <input id="q" type="search" placeholder="Fàrmac, hospital, ciutat, NCT…" autocomplete="off">
+      </div>
+      <fieldset class="field segmented" id="dist">
+        <legend>Fins a</legend>
+        <button type="button" data-level="1">Catalunya</button>
+        <button type="button" data-level="2">Espanya</button>
+        <button type="button" data-level="3" aria-pressed="true">Europa</button>
+      </fieldset>
+      <div class="field">
+        <label for="rel">Tipus d'assaig</label>
+        <select id="rel">
+          <option value="">Tots</option>
+          <option value="especific">Específics de mesotelioma</option>
+          <option value="basket">Basket amb mesotelioma</option>
+          <option value="diana">Diana molecular</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="sort">Ordena per</label>
+        <select id="sort">
+          <option value="prioritat">Prioritat</option>
+          <option value="proximitat">Proximitat</option>
+          <option value="novetat">Novetat</option>
+        </select>
+      </div>
+      <div class="checks">
+        <label><input type="checkbox" id="only-new"> Només novetats</label>
+        <label><input type="checkbox" id="hide-nt" checked> Amaga estudis no terapèutics</label>
+        <label><input type="checkbox" id="show-anr"> Inclou els que ja no recluten</label>
+      </div>
+    </section>
+
+    <p class="count" id="count" aria-live="polite"></p>
+    <section id="llista" class="list" aria-label="Assaigs"></section>
+  </main>
+
+  <footer class="foot">
+    <p><strong>Informació orientativa.</strong> Aquesta pàgina recull dades públiques de ClinicalTrials.gov,
+      del Registro Español de Estudios Clínicos (REEC) i del Clinical Trials Information System (CTIS) de l'EMA,
+      i un model d'IA local en resumeix els criteris. No és una recomanació mèdica: per saber si un assaig
+      és adequat, parleu-ne amb l'equip d'oncologia.</p>
+    <p>La prioritat combina la proximitat, l'estat de reclutament i els requisits de cada assaig.
+      Els estats poden anar endarrerits respecte del que sap cada hospital.</p>
+    <p id="sources"></p>
+  </footer>
+  <script src="assets/app.js" defer></script>
+</body>
+</html>

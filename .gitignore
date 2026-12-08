@@ -1,0 +1,21 @@
+# --- Dades clíniques i privades: MAI al repositori ---
+medical-reports/
+private/
+config/patient_profile.yaml
+*.pdf
+
+# Secrets i estat local (cache SQLite, logs, correus generats, token OAuth)
+.env
+*.env
+!.env.example
+state/
+*.sqlite
+*.db
+
+# Sistema i Python
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+instruccions/
+.claude/

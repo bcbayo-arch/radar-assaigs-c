@@ -1,0 +1,5539 @@
+{
+ "generat": "2026-12-08T15:41:33+00:00",
+ "assaigs": [
+  {
+   "id": "EUCT:2024-514054-70-00",
+   "ids": {
+    "nct": "",
+    "euct": "2024-514054-70-00",
+    "eudract": "2021-000496-37"
+   },
+   "titol": "Dendritic cell therapy combined with surgery in mesothelioma (ENSURE)",
+   "titol_es": "",
+   "resum_ca": "Aquesta prova clínica estudia una teràpia amb cèl·lules dendrítiques combinada amb cirurgia en pacients amb mesotelioma epitelioide resecable després de la quimioteràpia de primera línia. El criteri clau és haver rebut quimioteràpia de primera línia anteriorment.",
+   "cohort_mesotelioma": "Adults with resectable epithelioid malignant pleural mesothelioma following first-line chemotherapy.",
+   "fase": "Human Pharmacology (Phase I)- First administration to humans",
+   "promotor": "Erasmus Universitair Medisch Centrum Rotterdam (Erasmus MC)",
+   "intervencions": [],
+   "rellevancia": "especific",
+   "rellevancia_text": "Específic de mesotelioma",
+   "nivell": 3,
+   "nivell_text": "Europa",
+   "estat": "RECRUITING",
+   "estat_text": "Reclutant",
+   "estats_per_font": {
+    "ctis": {
+     "estat": "RECRUITING",
+     "text": "Reclutant",
+     "original": "Ongoing, recruiting",
+     "url": "https://euclinicaltrials.eu/ctis-public/view/2024-514054-70-00?lang=en"
+    }
+   },
+   "discordant": false,
+   "puntuacio": 60,
+   "etiquetes": [
+    {
+     "text": "Específic de mesotelioma",
+     "tipus": "ok"
+    },
+    {
+     "text": "Perioperatori",
+     "tipus": "info"
+    },
+    {
+     "text": "Exclou altres neoplàsies",
+     "tipus": "info"
+    },
+    {
+     "text": "Histologia epitelioide",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix platí previ",
+     "tipus": "info"
+    }
+   ],
+   "centres_catalunya": [],
+   "ciutats_espanya": [],
+   "paisos_europa": [
+    "Netherlands"
+   ],
+   "primer_cop": "2026-12-08",
+   "ultim_canvi": "2026-12-08",
+   "es_nou": false,
+   "canvi_estat": "",
+   "actualitzacio_registre": "12/08/2024",
+   "metode": "ia"
+  },
+  {
+   "id": "EUCT:2024-519626-21-00",
+   "ids": {
+    "nct": "",
+    "euct": "2024-519626-21-00",
+    "eudract": ""
+   },
+   "titol": "IMMUNOPEC: Combination of neo-adjuvant Checkpoint Inhibition and Dendritic Cell Therapy (MesoPher) with Cytoreductive Surgery and Hyperthermic Intraperitoneal Chemotherapy in patients with Peritoneal Mesothelioma",
+   "titol_es": "",
+   "resum_ca": "Aquesta prova clínica estudia la combinació de immunoteràpia i teràpia amb cèl·lules dendrítiques en pacients amb mesotelioma peritoneal epitelioide, abans de la cirurgia i quimioteràpia intraperitoneal. Els pacients han de ser aptes per a la cirurgia i no tenir metàstasis fora de l'abdomen.",
+   "cohort_mesotelioma": "Cohort of patients with epithelioid peritoneal mesothelioma undergoing neo-adjuvant immunotherapy and dendritic cell therapy followed by surgery and HIPEC.",
+   "fase": "Therapeutic exploratory (Phase II)",
+   "promotor": "Erasmus Universitair Medisch Centrum Rotterdam (Erasmus MC)",
+   "intervencions": [
+    "nivolumab",
+    "autologous dendritic cells loaded with allogenic allogeneic lysate of mesothelioma cell lines"
+   ],
+   "rellevancia": "especific",
+   "rellevancia_text": "Específic de mesotelioma",
+   "nivell": 3,
+   "nivell_text": "Europa",
+   "estat": "RECRUITING",
+   "estat_text": "Reclutant",
+   "estats_per_font": {
+    "ctis": {
+     "estat": "RECRUITING",
+     "text": "Reclutant",
+     "original": "Ongoing, recruiting",
+     "url": "https://euclinicaltrials.eu/ctis-public/view/2024-519626-21-00?lang=en"
+    }
+   },
+   "discordant": false,
+   "puntuacio": 60,
+   "etiquetes": [
+    {
+     "text": "Específic de mesotelioma",
+     "tipus": "ok"
+    },
+    {
+     "text": "Perioperatori",
+     "tipus": "info"
+    },
+    {
+     "text": "Exclou altres neoplàsies",
+     "tipus": "info"
+    },
+    {
+     "text": "Histologia epitelioide",
+     "tipus": "info"
+    }
+   ],
+   "centres_catalunya": [],
+   "ciutats_espanya": [],
+   "paisos_europa": [
+    "Netherlands"
+   ],
+   "primer_cop": "2026-12-08",
+   "ultim_canvi": "2026-12-08",
+   "es_nou": false,
+   "canvi_estat": "",
+   "actualitzacio_registre": "16/04/2026",
+   "metode": "ia"
+  },
+  {
+   "id": "NCT:NCT04996017",
+   "ids": {
+    "nct": "NCT04996017",
+    "euct": "2024-519286-21-00",
+    "eudract": "2020-003762-39"
+   },
+   "titol": "PHASE III STUDY WITH ATEZOLIZUMAB VERSUS PLACEBO IN MALIGNANT PLEURAL MESOTHELIOMA PATIENTS AFTER PLEURECTOMY/DECORTICATION",
+   "titol_es": "",
+   "resum_ca": "Aquest estudi compara l'atezolizumab contra un placebo en pacients amb mesotelioma pleural maligne després d'una pleurectomia/decortication. Els pacients han de tenir una histologia confirmada de mesotelioma i haver rebut almenys 4 cicles de quimioteràpia amb platí i pemetrexed. Els pacients han de tenir una funció orgànica adequada i un estat funcional (ECOG) de 0-1.",
+   "cohort_mesotelioma": "Participants must have malignant pleural mesothelioma with no macroscopic residual disease after pleurectomy/decortication and must have received at least 4 cycles of platinum/pemetrexed.",
+   "fase": "PHASE3",
+   "promotor": "Gruppo Oncologico Italiano di Ricerca Clinica",
+   "intervencions": [
+    "Atezolizumab 1200 mg in 20 ML Injection",
+    "Placebo",
+    "atezolizumab",
+    "n/a"
+   ],
+   "rellevancia": "especific",
+   "rellevancia_text": "Específic de mesotelioma",
+   "nivell": 3,
+   "nivell_text": "Europa",
+   "estat": "RECRUITING",
+   "estat_text": "Reclutant",
+   "estats_per_font": {
+    "ctgov": {
+     "estat": "RECRUITING",
+     "text": "Reclutant",
+     "original": "RECRUITING",
+     "url": "https://clinicaltrials.gov/study/NCT04996017"
+    },
+    "ctis": {
+     "estat": "RECRUITING",
+     "text": "Reclutant",
+     "original": "Ongoing, recruiting",
+     "url": "https://euclinicaltrials.eu/ctis-public/view/2024-519286-21-00?lang=en"
+    }
+   },
+   "discordant": false,
+   "puntuacio": 60,
+   "etiquetes": [
+    {
+     "text": "Específic de mesotelioma",
+     "tipus": "ok"
+    },
+    {
+     "text": "Manteniment",
+     "tipus": "info"
+    },
+    {
+     "text": "Exclou altres neoplàsies (5 anys)",
+     "tipus": "info"
+    },
+    {
+     "text": "Exclou immunoteràpia prèvia",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix platí previ",
+     "tipus": "info"
+    }
+   ],
+   "centres_catalunya": [],
+   "ciutats_espanya": [],
+   "paisos_europa": [
+    "Italy"
+   ],
+   "primer_cop": "2026-12-08",
+   "ultim_canvi": "2026-12-08",
+   "es_nou": false,
+   "canvi_estat": "",
+   "actualitzacio_registre": "2025-03-13",
+   "metode": "ia"
+  },
+  {
+   "id": "NCT:NCT05304208",
+   "ids": {
+    "nct": "NCT05304208",
+    "euct": "",
+    "eudract": ""
+   },
+   "titol": "Phase I, Open-Label Study With Dendritic Cell Therapy (MesoPher) In Combination With Ex-tended-Pleurectomy/Decortication After Chemotherapy in Subjects With Resectable Mesothelioma",
+   "titol_es": "",
+   "resum_ca": "Aquesta prova clínica fase I estudia una teràpia amb cèl·lules dendrítiques (MesoPher) combinada amb una cirurgia d'extirpació pleural (eP/D) després de quimioteràpia en pacients amb mesotelioma pleural resecable. Els pacients han de ser tractats amb quimioteràpia de primera línia basada en platí i no haver rebut cap tractament anterior per al mesotelioma. Els pacients han de tenir una funció renal mínima i una histologia epitelioide.",
+   "cohort_mesotelioma": "Epithelioid malignant pleural mesothelioma (MPM) patients eligible for extended pleurectomy/decortication (eP/D) and platinum-based chemotherapy.",
+   "fase": "PHASE1",
+   "promotor": "Erasmus Medical Center",
+   "intervencions": [
+    "Mesopher"
+   ],
+   "rellevancia": "especific",
+   "rellevancia_text": "Específic de mesotelioma",
+   "nivell": 3,
+   "nivell_text": "Europa",
+   "estat": "RECRUITING",
+   "estat_text": "Reclutant",
+   "estats_per_font": {
+    "ctgov": {
+     "estat": "RECRUITING",
+     "text": "Reclutant",
+     "original": "RECRUITING",
+     "url": "https://clinicaltrials.gov/study/NCT05304208"
+    }
+   },
+   "discordant": false,
+   "puntuacio": 60,
+   "etiquetes": [
+    {
+     "text": "Específic de mesotelioma",
+     "tipus": "ok"
+    },
+    {
+     "text": "Primera línia",
+     "tipus": "info"
+    },
+    {
+     "text": "Només sense tractament previ",
+     "tipus": "info"
+    },
+    {
+     "text": "Exclou altres neoplàsies (3 anys)",
+     "tipus": "info"
+    },
+    {
+     "text": "Histologia epitelioide",
+     "tipus": "info"
+    },
+    {
+     "text": "Exclou immunoteràpia prèvia",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix platí previ",
+     "tipus": "info"
+    }
+   ],
+   "centres_catalunya": [],
+   "ciutats_espanya": [],
+   "paisos_europa": [
+    "Netherlands"
+   ],
+   "primer_cop": "2026-12-08",
+   "ultim_canvi": "2026-12-08",
+   "es_nou": false,
+   "canvi_estat": "",
+   "actualitzacio_registre": "2026-09-29",
+   "metode": "ia"
+  },
+  {
+   "id": "NCT:NCT05655078",
+   "ids": {
+    "nct": "NCT05655078",
+    "euct": "",
+    "eudract": ""
+   },
+   "titol": "Hemithoracic Irradiation With Proton Therapy in Malignant Pleural Mesothelioma",
+   "titol_es": "",
+   "resum_ca": "Aquest estudi compara el seguiment actiu (sense tractament immediat) amb la radioteràpia amb protó en pacients amb mesotelioma pleural maligne en estadi localitzat. Es necessita confirmació histològica i funció pulmonar adequada. Els pacients han d'estar en seguiment actiu i no rebre quimioteràpia ni cirurgia immediata.",
+   "cohort_mesotelioma": "Participants with biopsy-confirmed epithelioid or non-epithelioid MPM, N0/N1 and M0 disease, confined to one hemithorax, and undergoing active surveillance.",
+   "fase": "NA",
+   "promotor": "University College, London",
+   "intervencions": [
+    "Proton beam therapy"
+   ],
+   "rellevancia": "especific",
+   "rellevancia_text": "Específic de mesotelioma",
+   "nivell": 3,
+   "nivell_text": "Europa",
+   "estat": "RECRUITING",
+   "estat_text": "Reclutant",
+   "estats_per_font": {
+    "ctgov": {
+     "estat": "RECRUITING",
+     "text": "Reclutant",
+     "original": "RECRUITING",
+     "url": "https://clinicaltrials.gov/study/NCT05655078"
+    }
+   },
+   "discordant": false,
+   "puntuacio": 60,
+   "etiquetes": [
+    {
+     "text": "Específic de mesotelioma",
+     "tipus": "ok"
+    },
+    {
+     "text": "Segona línia o posterior",
+     "tipus": "info"
+    },
+    {
+     "text": "Exclou altres neoplàsies",
+     "tipus": "info"
+    },
+    {
+     "text": "Exclou immunoteràpia prèvia",
+     "tipus": "info"
+    }
+   ],
+   "centres_catalunya": [],
+   "ciutats_espanya": [],
+   "paisos_europa": [
+    "United Kingdom"
+   ],
+   "primer_cop": "2026-12-08",
+   "ultim_canvi": "2026-12-08",
+   "es_nou": false,
+   "canvi_estat": "",
+   "actualitzacio_registre": "2026-03-30",
+   "metode": "ia"
+  },
+  {
+   "id": "NCT:NCT07121374",
+   "ids": {
+    "nct": "NCT07121374",
+    "euct": "2023-504302-11-02",
+    "eudract": ""
+   },
+   "titol": "NEoadjuvant Chemotherapy and Immunotherapy for a Selected Group of Inoperable Pleural Mesothelioma Patients (NECIM): a Feasibility Study",
+   "titol_es": "",
+   "resum_ca": "Aquest estudi avalua la viabilitat d'un tractament neoadjuvant amb quimioteràpia i immunoteràpia en pacients amb mesotelioma pleural epitelioide inoperable. Els pacients han de ser tractament-primers i tenir una histologia epitelioide. El tractament pot permetre que alguns pacients arribin a ser operables.",
+   "cohort_mesotelioma": "Pacients amb mesotelioma pleural epitelioide inoperable segons criteris TNM 9 (cT2-3 N0-1 M0) que poden arribar a ser operables després del tractament neoadjuvant.",
+   "fase": "PHASE1, PHASE2",
+   "promotor": "University Hospital, Antwerp",
+   "intervencions": [
+    "Neoadjuvant chemo-immunotherapy",
+    "Extended pleurectomy/decortication in case of reaching operability",
+    "carboplatin",
+    "cisplatin",
+    "ipilimumab",
+    "pemetrexed"
+   ],
+   "rellevancia": "especific",
+   "rellevancia_text": "Específic de mesotelioma",
+   "nivell": 3,
+   "nivell_text": "Europa",
+   "estat": "RECRUITING",
+   "estat_text": "Reclutant",
+   "estats_per_font": {
+    "ctgov": {
+     "estat": "RECRUITING",
+     "text": "Reclutant",
+     "original": "RECRUITING",
+     "url": "https://clinicaltrials.gov/study/NCT07121374"
+    },
+    "ctis": {
+     "estat": "RECRUITING",
+     "text": "Reclutant",
+     "original": "Ongoing, recruiting",
+     "url": "https://euclinicaltrials.eu/ctis-public/view/2023-504302-11-02?lang=en"
+    }
+   },
+   "discordant": false,
+   "puntuacio": 60,
+   "etiquetes": [
+    {
+     "text": "Específic de mesotelioma",
+     "tipus": "ok"
+    },
+    {
+     "text": "Perioperatori",
+     "tipus": "info"
+    },
+    {
+     "text": "Només sense tractament previ",
+     "tipus": "info"
+    },
+    {
+     "text": "Exclou altres neoplàsies",
+     "tipus": "info"
+    },
+    {
+     "text": "Histologia epitelioide",
+     "tipus": "info"
+    },
+    {
+     "text": "Exclou immunoteràpia prèvia",
+     "tipus": "info"
+    }
+   ],
+   "centres_catalunya": [],
+   "ciutats_espanya": [],
+   "paisos_europa": [
+    "Belgium"
+   ],
+   "primer_cop": "2026-12-08",
+   "ultim_canvi": "2026-12-08",
+   "es_nou": false,
+   "canvi_estat": "",
+   "actualitzacio_registre": "2025-08-13",
+   "metode": "ia"
+  },
+  {
+   "id": "NCT:NCT04104776",
+   "ids": {
+    "nct": "NCT04104776",
+    "euct": "2023-508002-20-00",
+    "eudract": "2020-004952-14"
+   },
+   "titol": "A Phase 1/2 Study of DZR123 (CPI-0209) in Patients With Advanced Solid Tumors and Lymphomas",
+   "titol_es": "DZR123 (CPI-0209) en pacientes con tumores sólidos y linfomas avanzados",
+   "resum_ca": "Aquest estudi valora el fàrmac DZR123 en pacients amb tumors sòlids avançats i linfomes, incloent mesotelioma maligne. Els pacients amb mesotelioma han de tenir recaiguda o resistència a tractaments anteriors i han de mostrar pèrdua del biomarcador BAP1. Els pacients han de tenir una funció renal i hepàtica adequada i un estat funcional ECOG de 0-1.",
+   "cohort_mesotelioma": "Participants with relapsed/refractory pleural or peritoneal mesothelioma confirmed to have BAP1 loss.",
+   "fase": "PHASE1, PHASE2",
+   "promotor": "Novartis Pharmaceuticals",
+   "intervencions": [
+    "Tulmimetostat",
+    "Enzalutamide",
+    "tulmimetostat",
+    "enzalutamide",
+    "DZR123"
+   ],
+   "rellevancia": "basket",
+   "rellevancia_text": "Basket amb mesotelioma",
+   "nivell": 1,
+   "nivell_text": "Catalunya",
+   "estat": "RECRUITING",
+   "estat_text": "Reclutant",
+   "estats_per_font": {
+    "ctgov": {
+     "estat": "RECRUITING",
+     "text": "Reclutant",
+     "original": "RECRUITING",
+     "url": "https://clinicaltrials.gov/study/NCT04104776"
+    },
+    "ctis": {
+     "estat": "RECRUITING",
+     "text": "Reclutant",
+     "original": "Ongoing, recruiting",
+     "url": "https://euclinicaltrials.eu/ctis-public/view/2023-508002-20-00?lang=en"
+    },
+    "reec": {
+     "estat": "RECRUITING",
+     "text": "Reclutant",
+     "original": "Reclutando",
+     "url": "https://reec.aemps.es/reec/estudio/2023-508002-20-00"
+    }
+   },
+   "discordant": false,
+   "puntuacio": 55,
+   "etiquetes": [
+    {
+     "text": "Basket amb mesotelioma",
+     "tipus": "info"
+    },
+    {
+     "text": "Segona línia o posterior",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix recaiguda o progressió",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix malaltia mesurable",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix biomarcador: BAP1",
+     "tipus": "bio"
+    },
+    {
+     "text": "Exclou altres neoplàsies",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix platí previ",
+     "tipus": "info"
+    }
+   ],
+   "centres_catalunya": [
+    {
+     "nom": "Hospital Clinic of Barcelona",
+     "ciutat": "Barcelona",
+     "obert": true
+    },
+    {
+     "nom": "University Hospital Vall d'Hebron",
+     "ciutat": "Barcelona",
+     "obert": true
+    },
+    {
+     "nom": "Institut Catala D'oncologia",
+     "ciutat": "Girona",
+     "obert": true
+    },
+    {
+     "nom": "University Hospital of Girona Dr. Josep Trueta",
+     "ciutat": "Girona",
+     "obert": true
+    },
+    {
+     "nom": "Catalan Institute of Oncology, Hospital Duran i Reynals",
+     "ciutat": "L'Hospitalet de Llobregat",
+     "obert": false
+    },
+    {
+     "nom": "Parc Tauli Health Corporation",
+     "ciutat": "Sabadell",
+     "obert": true
+    },
+    {
+     "nom": "Parc Tauli Hospital Universitari",
+     "ciutat": "Sabadell",
+     "obert": true
+    }
+   ],
+   "ciutats_espanya": [
+    "Madrid",
+    "Majadahonda",
+    "Palma",
+    "Pamplona",
+    "Pozuelo De Alarcon",
+    "Pozuelo De Alarcón",
+    "Salamanca",
+    "Santiago De Compostela",
+    "Sevilla",
+    "Seville",
+    "Valencia",
+    "València"
+   ],
+   "paisos_europa": [
+    "France",
+    "Italy",
+    "Poland",
+    "Spain",
+    "United Kingdom"
+   ],
+   "primer_cop": "2026-12-08",
+   "ultim_canvi": "2026-12-08",
+   "es_nou": false,
+   "canvi_estat": "",
+   "actualitzacio_registre": "2026-12-07",
+   "metode": "ia"
+  },
+  {
+   "id": "NCT:NCT05086692",
+   "ids": {
+    "nct": "NCT05086692",
+    "euct": "2023-507536-21-00",
+    "eudract": ""
+   },
+   "titol": "A Phase 1/2 Open Label, Dose Escalation and Expansion Study of MDNA11, IL-2 Superkine, Administered Alone or in Combination With Immune Checkpoint Inhibitor in Patients With Advanced Solid Tumors",
+   "titol_es": "Ensayo clínico de MDNA11 (fármaco en investigación) administrado solo o en combinación con pembrolizumab (inhibidor del punto de control inmunitario) en pacientes con tumores sólidos avanzados",
+   "resum_ca": "Aquest estudi valora MDNA11, un superkine d'IL-2, sol o en combinació amb pembrolizumab, en pacients amb tumors sòlids avançats, incloent mesotelioma pleural. Es requereixen pacients amb malaltia mesurable i un ECOG de 0-1. Es permeten pacients amb antecedents de càncer curat si no hi ha evidència de malaltia.",
+   "cohort_mesotelioma": "Inclou pacients amb mesotelioma pleural en el context de tumors sòlids avançats.",
+   "fase": "PHASE1, PHASE2",
+   "promotor": "Medicenna Therapeutics, Inc.",
+   "intervencions": [
+    "MDNA11",
+    "Pembrolizumab (KEYTRUDA®)",
+    "mdna11",
+    "pembrolizumab",
+    "KEYTRUDA 25 mg/mL concentrate for solution for infusion"
+   ],
+   "rellevancia": "basket",
+   "rellevancia_text": "Basket amb mesotelioma",
+   "nivell": 1,
+   "nivell_text": "Catalunya",
+   "estat": "RECRUITING",
+   "estat_text": "Reclutant",
+   "estats_per_font": {
+    "ctgov": {
+     "estat": "ACTIVE_NOT_RECRUITING",
+     "text": "Actiu, no recluta",
+     "original": "ACTIVE_NOT_RECRUITING",
+     "url": "https://clinicaltrials.gov/study/NCT05086692"
+    },
+    "ctis": {
+     "estat": "RECRUITING",
+     "text": "Reclutant",
+     "original": "Authorised, recruiting",
+     "url": "https://euclinicaltrials.eu/ctis-public/view/2023-507536-21-00?lang=en"
+    },
+    "reec": {
+     "estat": "UNKNOWN",
+     "text": "Desconegut",
+     "original": "",
+     "url": "https://reec.aemps.es/reec/estudio/2023-507536-21-00"
+    }
+   },
+   "discordant": true,
+   "puntuacio": 55,
+   "etiquetes": [
+    {
+     "text": "Basket amb mesotelioma",
+     "tipus": "info"
+    },
+    {
+     "text": "Segona línia o posterior",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix recaiguda o progressió",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix malaltia mesurable",
+     "tipus": "info"
+    },
+    {
+     "text": "Exclou altres neoplàsies (3 anys)",
+     "tipus": "info"
+    },
+    {
+     "text": "Estat discordant entre registres",
+     "tipus": "alerta"
+    }
+   ],
+   "centres_catalunya": [
+    {
+     "nom": "Institut Catala D'oncologia",
+     "ciutat": "Badalona",
+     "obert": false
+    },
+    {
+     "nom": "Institut Catala d'Oncologia (ICO)-Badalona",
+     "ciutat": "Badalona",
+     "obert": false
+    },
+    {
+     "nom": "Hospital Hm Nou Delfos",
+     "ciutat": "Barcelona",
+     "obert": false
+    },
+    {
+     "nom": "START Barcelona / HM Nou Delfos",
+     "ciutat": "Barcelona",
+     "obert": false
+    }
+   ],
+   "ciutats_espanya": [
+    "Madrid",
+    "Santander",
+    "Torrejon De Ardoz",
+    "Torrejón"
+   ],
+   "paisos_europa": [
+    "Ireland",
+    "Poland",
+    "Portugal",
+    "Spain",
+    "Switzerland"
+   ],
+   "primer_cop": "2026-12-08",
+   "ultim_canvi": "2026-12-08",
+   "es_nou": false,
+   "canvi_estat": "",
+   "actualitzacio_registre": "2026-10-30",
+   "metode": "ia"
+  },
+  {
+   "id": "NCT:NCT07563738",
+   "ids": {
+    "nct": "NCT07563738",
+    "euct": "",
+    "eudract": ""
+   },
+   "titol": "A 2-part Phase 1/2 Open-label Trial Evaluating the Safety, Tolerability, Pharmacokinetics, Pharmacodynamics, and Efficacy of ODM-212 in Combination With Anti-cancer Therapy in Participants With Advanced Solid Tumours",
+   "titol_es": "",
+   "resum_ca": "Aquesta prova clínica avalua la seguretat i eficàcia de ODM-212 combinat amb altres tractaments en pacients amb tumors sòlids avançats, incloent mesotelioma. Els pacients han de tenir una histologia confirmada i una funció general (ECOG) de 0-1. Es requereix malaltia mesurable segons RECIST i no es permet la immunoteràpia previa per a mesotelioma.",
+   "cohort_mesotelioma": "Participants with histologically or cytologically confirmed advanced (unresectable or metastatic) mesothelioma who are eligible to receive treatment with ipilimumab/nivolumab and have not previously received PD-1/PD-L1/CTLA-4 inhibitors for advanced disease.",
+   "fase": "PHASE1, PHASE2",
+   "promotor": "Orion Corporation, Orion Pharma",
+   "intervencions": [
+    "ODM-212",
+    "Ipilimumab and nivolumab",
+    "Gemcitabine and nab-paclitaxel",
+    "sotorasib"
+   ],
+   "rellevancia": "basket",
+   "rellevancia_text": "Basket amb mesotelioma",
+   "nivell": 1,
+   "nivell_text": "Catalunya",
+   "estat": "RECRUITING",
+   "estat_text": "Reclutant",
+   "estats_per_font": {
+    "ctgov": {
+     "estat": "RECRUITING",
+     "text": "Reclutant",
+     "original": "RECRUITING",
+     "url": "https://clinicaltrials.gov/study/NCT07563738"
+    }
+   },
+   "discordant": false,
+   "puntuacio": 55,
+   "etiquetes": [
+    {
+     "text": "Basket amb mesotelioma",
+     "tipus": "info"
+    },
+    {
+     "text": "Primera línia",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix malaltia mesurable",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix biomarcador: KRAS G12C",
+     "tipus": "bio"
+    },
+    {
+     "text": "Exclou altres neoplàsies (2 anys)",
+     "tipus": "info"
+    },
+    {
+     "text": "Exclou immunoteràpia prèvia",
+     "tipus": "info"
+    }
+   ],
+   "centres_catalunya": [
+    {
+     "nom": "HM Nou Delfos",
+     "ciutat": "Barcelona",
+     "obert": true
+    },
+    {
+     "nom": "ICO Hospitale",
+     "ciutat": "Barcelona",
+     "obert": true
+    },
+    {
+     "nom": "Vall D'Hebron University Hospital",
+     "ciutat": "Barcelona",
+     "obert": true
+    }
+   ],
+   "ciutats_espanya": [
+    "Madrid"
+   ],
+   "paisos_europa": [
+    "Denmark",
+    "Finland",
+    "France",
+    "Spain",
+    "Switzerland",
+    "United Kingdom"
+   ],
+   "primer_cop": "2026-12-08",
+   "ultim_canvi": "2026-12-08",
+   "es_nou": false,
+   "canvi_estat": "",
+   "actualitzacio_registre": "2026-11-05",
+   "metode": "ia"
+  },
+  {
+   "id": "EUCT:2026-526036-38-00",
+   "ids": {
+    "nct": "",
+    "euct": "2026-526036-38-00",
+    "eudract": ""
+   },
+   "titol": "Giving Upfront Anti-p40 to Reduce toxicity from Dual Immune Checkpoint Inhibition in MESOthelioma",
+   "titol_es": "",
+   "resum_ca": "Aquesta prova clínica investiga l'ús d'ustekinumab com a tractament per reduir la toxicitat de la inhibició dual dels punts de control immunitari en pacients amb mesotelioma pleural irresecable. Els pacients han de tenir un diagnòstic confirmat i ser elegibles per a aquest tipus de tractament. Es permeten pacients amb estat funcional ECOG 0 o 1.",
+   "cohort_mesotelioma": "Cohort of patients with pathologically confirmed irresectable pleural mesothelioma eligible for dual immune checkpoint blockade.",
+   "fase": "Therapeutic exploratory (Phase II)",
+   "promotor": "Erasmus Universitair Medisch Centrum Rotterdam (Erasmus MC)",
+   "intervencions": [
+    "ustekinumab"
+   ],
+   "rellevancia": "especific",
+   "rellevancia_text": "Específic de mesotelioma",
+   "nivell": 3,
+   "nivell_text": "Europa",
+   "estat": "NOT_YET_RECRUITING",
+   "estat_text": "Encara no recluta",
+   "estats_per_font": {
+    "ctis": {
+     "estat": "NOT_YET_RECRUITING",
+     "text": "Encara no recluta",
+     "original": "Authorised, recruitment pending",
+     "url": "https://euclinicaltrials.eu/ctis-public/view/2026-526036-38-00?lang=en"
+    }
+   },
+   "discordant": false,
+   "puntuacio": 55,
+   "etiquetes": [
+    {
+     "text": "Específic de mesotelioma",
+     "tipus": "ok"
+    },
+    {
+     "text": "Primera línia",
+     "tipus": "info"
+    },
+    {
+     "text": "Histologia epitelioide",
+     "tipus": "info"
+    },
+    {
+     "text": "Exclou immunoteràpia prèvia",
+     "tipus": "info"
+    }
+   ],
+   "centres_catalunya": [],
+   "ciutats_espanya": [],
+   "paisos_europa": [
+    "Netherlands"
+   ],
+   "primer_cop": "2026-12-08",
+   "ultim_canvi": "2026-12-08",
+   "es_nou": false,
+   "canvi_estat": "",
+   "actualitzacio_registre": "09/07/2026",
+   "metode": "ia"
+  },
+  {
+   "id": "NCT:NCT04400539",
+   "ids": {
+    "nct": "NCT04400539",
+    "euct": "2024-514103-33-00",
+    "eudract": "2019-003003-35"
+   },
+   "titol": "Intrapleural Photodynamic Therapy by Video-Assisted Thoracoscopy Followed by Anti-PD-1 NIVOLUMAB in Patients With Malignant Pleural Mesothelioma - a Pilot Study",
+   "titol_es": "",
+   "resum_ca": "Aquest estudi valora la combinació de teràpia fotodinàmica intrapleural i nivolumab en pacients amb mesotelioma pleural maligne no resecable que han rebut fins a 2 línies de quimioteràpia. Els pacients han de tenir malaltia mesurable i haver rebut tractament amb quimioteràpia basada en plàtina. Es necessita el consentiment escrit i una avaluació multidisciplinària.",
+   "cohort_mesotelioma": "Pacients amb mesotelioma pleural maligne (MPM) no resecable, amb progressió després d'1 o 2 línies de quimioteràpia basada en plàtina i pemetrexed.",
+   "fase": "PHASE2",
+   "promotor": "University Hospital, Lille",
+   "intervencions": [
+    "intrapleural photodynamic therapy with videothoracoscopy",
+    "Nivolumab Injection",
+    "aminolevulinic acid hydrochloride",
+    "nivolumab"
+   ],
+   "rellevancia": "especific",
+   "rellevancia_text": "Específic de mesotelioma",
+   "nivell": 3,
+   "nivell_text": "Europa",
+   "estat": "RECRUITING",
+   "estat_text": "Reclutant",
+   "estats_per_font": {
+    "ctgov": {
+     "estat": "RECRUITING",
+     "text": "Reclutant",
+     "original": "RECRUITING",
+     "url": "https://clinicaltrials.gov/study/NCT04400539"
+    },
+    "ctis": {
+     "estat": "RECRUITING",
+     "text": "Reclutant",
+     "original": "Ongoing, recruiting",
+     "url": "https://euclinicaltrials.eu/ctis-public/view/2024-514103-33-00?lang=en"
+    }
+   },
+   "discordant": false,
+   "puntuacio": 55,
+   "etiquetes": [
+    {
+     "text": "Específic de mesotelioma",
+     "tipus": "ok"
+    },
+    {
+     "text": "Segona línia o posterior",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix recaiguda o progressió",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix malaltia mesurable",
+     "tipus": "info"
+    },
+    {
+     "text": "Exclou altres neoplàsies (5 anys)",
+     "tipus": "info"
+    },
+    {
+     "text": "Exclou immunoteràpia prèvia",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix platí previ",
+     "tipus": "info"
+    }
+   ],
+   "centres_catalunya": [],
+   "ciutats_espanya": [],
+   "paisos_europa": [
+    "France"
+   ],
+   "primer_cop": "2026-12-08",
+   "ultim_canvi": "2026-12-08",
+   "es_nou": false,
+   "canvi_estat": "",
+   "actualitzacio_registre": "2026-12-08",
+   "metode": "ia"
+  },
+  {
+   "id": "NCT:NCT05765084",
+   "ids": {
+    "nct": "NCT05765084",
+    "euct": "2024-515293-27-00",
+    "eudract": "2021-003229-31"
+   },
+   "titol": "Integration of the PD-L1 Inhibitor Atezolizumab and WT1/DC Vaccination Into Platinum/Pemetrexed-based First-line Treatment for Epithelioid Malignant Pleural Mesothelioma",
+   "titol_es": "",
+   "resum_ca": "Aquest estudi valora la combinació de quimioteràpia amb atezolizumab i una vacuna WT1/DC en pacients amb mesotelioma pleural maligne epitelioide en fase inicial i no resecable. Els pacients han de ser tractats per primera vegada i tenir una funció orgànica adequada. Es prohibeix l'ús previ d'immunoteràpia.",
+   "cohort_mesotelioma": "Single arm cohort for epithelioid malignant pleural mesothelioma patients receiving first-line platinum/pemetrexed-based chemotherapy combined with atezolizumab and WT1/DC vaccination.",
+   "fase": "PHASE1, PHASE2",
+   "promotor": "University Hospital, Antwerp",
+   "intervencions": [
+    "Dendritic cell vaccination",
+    "Atezolizumab",
+    "Platinum/pemetrexed based chemotherapy",
+    "atezolizumab",
+    "wt1 lamp mrna dc"
+   ],
+   "rellevancia": "especific",
+   "rellevancia_text": "Específic de mesotelioma",
+   "nivell": 3,
+   "nivell_text": "Europa",
+   "estat": "RECRUITING",
+   "estat_text": "Reclutant",
+   "estats_per_font": {
+    "ctgov": {
+     "estat": "RECRUITING",
+     "text": "Reclutant",
+     "original": "RECRUITING",
+     "url": "https://clinicaltrials.gov/study/NCT05765084"
+    },
+    "ctis": {
+     "estat": "RECRUITING",
+     "text": "Reclutant",
+     "original": "Ongoing, recruiting",
+     "url": "https://euclinicaltrials.eu/ctis-public/view/2024-515293-27-00?lang=en"
+    }
+   },
+   "discordant": false,
+   "puntuacio": 55,
+   "etiquetes": [
+    {
+     "text": "Específic de mesotelioma",
+     "tipus": "ok"
+    },
+    {
+     "text": "Primera línia",
+     "tipus": "info"
+    },
+    {
+     "text": "Només sense tractament previ",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix malaltia mesurable",
+     "tipus": "info"
+    },
+    {
+     "text": "Exclou altres neoplàsies (3 anys)",
+     "tipus": "info"
+    },
+    {
+     "text": "Histologia epitelioide",
+     "tipus": "info"
+    },
+    {
+     "text": "Exclou immunoteràpia prèvia",
+     "tipus": "info"
+    }
+   ],
+   "centres_catalunya": [],
+   "ciutats_espanya": [],
+   "paisos_europa": [
+    "Belgium"
+   ],
+   "primer_cop": "2026-12-08",
+   "ultim_canvi": "2026-12-08",
+   "es_nou": false,
+   "canvi_estat": "",
+   "actualitzacio_registre": "2026-06-05",
+   "metode": "ia"
+  },
+  {
+   "id": "NCT:NCT06310993",
+   "ids": {
+    "nct": "NCT06310993",
+    "euct": "",
+    "eudract": ""
+   },
+   "titol": "Exercise to Boost Immunity in Advanced Cancer: Feasibility of Combined Aerobic Exercise and Resistance Training for Patients with Advanced Mesothelioma and Pancreatic Cancer",
+   "titol_es": "",
+   "resum_ca": "Aquest estudi investiga la viabilitat d’un programa d’exercici combinat (aeròbic i resistència) en pacients amb càncer avançat, incloent mesotelioma i càncer pancreàtic. El programa consisteix en dues sessions setmanals durant 12 setmanes. Els pacients han de ser en primera línia de tractament i tenir un estat funcional (ECOG) de 0-1.",
+   "cohort_mesotelioma": "Participants with advanced, unresectable, or metastatic mesothelioma undergoing first-line palliative immunotherapy.",
+   "fase": "NA",
+   "promotor": "Sheffield Teaching Hospitals NHS Foundation Trust",
+   "intervencions": [
+    "Exercise"
+   ],
+   "rellevancia": "especific",
+   "rellevancia_text": "Específic de mesotelioma",
+   "nivell": 3,
+   "nivell_text": "Europa",
+   "estat": "NOT_YET_RECRUITING",
+   "estat_text": "Encara no recluta",
+   "estats_per_font": {
+    "ctgov": {
+     "estat": "NOT_YET_RECRUITING",
+     "text": "Encara no recluta",
+     "original": "NOT_YET_RECRUITING",
+     "url": "https://clinicaltrials.gov/study/NCT06310993"
+    }
+   },
+   "discordant": false,
+   "puntuacio": 55,
+   "etiquetes": [
+    {
+     "text": "Específic de mesotelioma",
+     "tipus": "ok"
+    },
+    {
+     "text": "Primera línia",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix recaiguda o progressió",
+     "tipus": "info"
+    },
+    {
+     "text": "Exclou altres neoplàsies",
+     "tipus": "info"
+    }
+   ],
+   "centres_catalunya": [],
+   "ciutats_espanya": [],
+   "paisos_europa": [
+    "United Kingdom"
+   ],
+   "primer_cop": "2026-12-08",
+   "ultim_canvi": "2026-12-08",
+   "es_nou": false,
+   "canvi_estat": "",
+   "actualitzacio_registre": "2024-12-03",
+   "metode": "ia"
+  },
+  {
+   "id": "NCT:NCT07234058",
+   "ids": {
+    "nct": "NCT07234058",
+    "euct": "2024-519208-29-00",
+    "eudract": ""
+   },
+   "titol": "A Non-Comparative Phase IIR Trial Assessing Fianlimab Plus Cemiplimab Plus Pemetrexed-Platinum Chemotherapy or Cemiplimab Plus Pemetrexed-Platinum Chemotherapy for Treatment-Naive Pleural Mesothelioma (PM) Patients",
+   "titol_es": "",
+   "resum_ca": "Aquesta prova clínica compara dues combinacions de tractament per a pacients amb mesotelioma pleural no resecable i sense tractament previ. Les dues opcions inclouen quimioteràpia amb pemetrexed i platí, i una de les opcions afegeix immunoteràpia amb cemiplimab i fianlimab. Els pacients han de tenir malaltia mesurable segons els criteris RECIST i han de ser aptes per rebre aquests tractaments.",
+   "cohort_mesotelioma": "Cohorts A and B include treatment-naive patients with non-resectable pleural mesothelioma receiving chemotherapy with or without immunotherapy.",
+   "fase": "PHASE2",
+   "promotor": "Intergroupe Francophone de Cancerologie Thoracique",
+   "intervencions": [
+    "Cemiplimab",
+    "Fianlimab",
+    "Pemetrexed (Alimta)",
+    "Cisplatin",
+    "Carboplatin (AUC 5)",
+    "fianlimab"
+   ],
+   "rellevancia": "especific",
+   "rellevancia_text": "Específic de mesotelioma",
+   "nivell": 3,
+   "nivell_text": "Europa",
+   "estat": "RECRUITING",
+   "estat_text": "Reclutant",
+   "estats_per_font": {
+    "ctgov": {
+     "estat": "RECRUITING",
+     "text": "Reclutant",
+     "original": "RECRUITING",
+     "url": "https://clinicaltrials.gov/study/NCT07234058"
+    },
+    "ctis": {
+     "estat": "RECRUITING",
+     "text": "Reclutant",
+     "original": "Ongoing, recruiting",
+     "url": "https://euclinicaltrials.eu/ctis-public/view/2024-519208-29-00?lang=en"
+    }
+   },
+   "discordant": false,
+   "puntuacio": 55,
+   "etiquetes": [
+    {
+     "text": "Específic de mesotelioma",
+     "tipus": "ok"
+    },
+    {
+     "text": "Primera línia",
+     "tipus": "info"
+    },
+    {
+     "text": "Només sense tractament previ",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix malaltia mesurable",
+     "tipus": "info"
+    },
+    {
+     "text": "Exclou altres neoplàsies (5 anys)",
+     "tipus": "info"
+    },
+    {
+     "text": "Exclou immunoteràpia prèvia",
+     "tipus": "info"
+    }
+   ],
+   "centres_catalunya": [],
+   "ciutats_espanya": [],
+   "paisos_europa": [
+    "France"
+   ],
+   "primer_cop": "2026-12-08",
+   "ultim_canvi": "2026-12-08",
+   "es_nou": false,
+   "canvi_estat": "",
+   "actualitzacio_registre": "2026-08-11",
+   "metode": "ia"
+  },
+  {
+   "id": "NCT:NCT05732831",
+   "ids": {
+    "nct": "NCT05732831",
+    "euct": "2022-502645-99-00",
+    "eudract": ""
+   },
+   "titol": "A Phase 1/2, Multi-Center, Open-Label Study to Evaluate the Safety, Tolerability, and Preliminary Anti-tumor Activity of TNG462 as a Single Agent and in Combination in Patients With MTAP-deleted Advanced or Metastatic Solid Tumors",
+   "titol_es": "Estudio de fase 1/2, el primero en humanos, abierto y multicéntrico, de aumento escalonado y ampliación de la dosis.",
+   "resum_ca": "Aquest estudi valora la seguretat i eficàcia de TNG462, un fàrmac experimental, en pacients amb tumors sòlids avançats amb delecions del gen MTAP, incloent el mesotelioma. Els pacients han de tenir una malaltia mesurable i haver rebut tractaments anteriors estàndard. Es necessita una funció orgànica adequada i un estat funcional (ECOG) de 0 a 1.",
+   "cohort_mesotelioma": "Participants with MTAP-deleted mesothelioma will receive TNG462 at the identified RP2D(s)",
+   "fase": "PHASE1, PHASE2",
+   "promotor": "Tango Therapeutics, Inc.",
+   "intervencions": [
+    "TNG462",
+    "Pembrolizumab",
+    "n-(6-amino-5-ethylpyridin-3-yl)-2-((2r,5s)-5-methyl-2-(2-(1-methylpiperidin-4-yl)benzo[d]thiazol-5-yl)piperidin-1-yl)-2-oxoacetamide",
+    "midazolam",
+    "tng462",
+    "pembrolizumab"
+   ],
+   "rellevancia": "basket",
+   "rellevancia_text": "Basket amb mesotelioma",
+   "nivell": 1,
+   "nivell_text": "Catalunya",
+   "estat": "RECRUITING",
+   "estat_text": "Reclutant",
+   "estats_per_font": {
+    "ctgov": {
+     "estat": "RECRUITING",
+     "text": "Reclutant",
+     "original": "RECRUITING",
+     "url": "https://clinicaltrials.gov/study/NCT05732831"
+    },
+    "ctis": {
+     "estat": "ACTIVE_NOT_RECRUITING",
+     "text": "Actiu, no recluta",
+     "original": "Ongoing, recruitment ended",
+     "url": "https://euclinicaltrials.eu/ctis-public/view/2022-502645-99-00?lang=en"
+    },
+    "reec": {
+     "estat": "ACTIVE_NOT_RECRUITING",
+     "text": "Actiu, no recluta",
+     "original": "Fin reclutamiento",
+     "url": "https://reec.aemps.es/reec/estudio/2022-502645-99-00"
+    }
+   },
+   "discordant": true,
+   "puntuacio": 50,
+   "etiquetes": [
+    {
+     "text": "Basket amb mesotelioma",
+     "tipus": "info"
+    },
+    {
+     "text": "Segona línia o posterior",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix recaiguda o progressió",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix malaltia mesurable",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix biomarcador: MTAP",
+     "tipus": "bio"
+    },
+    {
+     "text": "Exclou altres neoplàsies",
+     "tipus": "info"
+    },
+    {
+     "text": "Estat discordant entre registres",
+     "tipus": "alerta"
+    }
+   ],
+   "centres_catalunya": [
+    {
+     "nom": "Hospital HM Nou Delfos",
+     "ciutat": "Barcelona",
+     "obert": true
+    },
+    {
+     "nom": "Hospital Universitari Vall D Hebron",
+     "ciutat": "Barcelona",
+     "obert": true
+    },
+    {
+     "nom": "ICO l'Hospitalet - Hospital Duran i Reynals",
+     "ciutat": "Barcelona",
+     "obert": true
+    },
+    {
+     "nom": "Vall d'Hebron Barcelona Hospital",
+     "ciutat": "Barcelona",
+     "obert": true
+    },
+    {
+     "nom": "Institut Catala D'oncologia",
+     "ciutat": "L'hospitalet De Llobregat",
+     "obert": false
+    }
+   ],
+   "ciutats_espanya": [
+    "Madrid",
+    "Malaga",
+    "Málaga",
+    "Sevilla",
+    "Seville"
+   ],
+   "paisos_europa": [
+    "France",
+    "Spain"
+   ],
+   "primer_cop": "2026-12-08",
+   "ultim_canvi": "2026-12-08",
+   "es_nou": false,
+   "canvi_estat": "",
+   "actualitzacio_registre": "2026-09-08",
+   "metode": "ia"
+  },
+  {
+   "id": "NCT:NCT07128303",
+   "ids": {
+    "nct": "NCT07128303",
+    "euct": "2025-522397-36-00",
+    "eudract": ""
+   },
+   "titol": "A Phase 1 Study to Evaluate the Safety and Tolerability of GS-5319 Monotherapy and Combination Therapy in Adults With MTAP-deleted Advanced Solid Tumors",
+   "titol_es": "Estudio de GS-5319 administrado en monoterapia o en combinación en adultos con tumores sólidos",
+   "resum_ca": "Aquest estudi de fase 1 avalua la seguretat i la dosi recomanada de GS-5319, tant com a monoteràpia com en combinació amb altres medicaments, en adults amb tumors sòlids avançats que tenen una deficiència de MTAP. Els pacients han de tenir una malaltia progressiva després del tractament estàndard i un ECOG de 0 a 1.",
+   "cohort_mesotelioma": "Participants with MTAP-deleted advanced solid tumors, including mesothelioma, are eligible for the study.",
+   "fase": "PHASE1",
+   "promotor": "Gilead Sciences",
+   "intervencions": [
+    "GS-5319",
+    "Carboplatin",
+    "Pemetrexed",
+    "Pembrolizumab"
+   ],
+   "rellevancia": "diana",
+   "rellevancia_text": "Diana molecular rellevant",
+   "nivell": 1,
+   "nivell_text": "Catalunya",
+   "estat": "RECRUITING",
+   "estat_text": "Reclutant",
+   "estats_per_font": {
+    "ctgov": {
+     "estat": "RECRUITING",
+     "text": "Reclutant",
+     "original": "RECRUITING",
+     "url": "https://clinicaltrials.gov/study/NCT07128303"
+    },
+    "reec": {
+     "estat": "RECRUITING",
+     "text": "Reclutant",
+     "original": "Reclutando",
+     "url": "https://reec.aemps.es/reec/estudio/2025-522397-36-00"
+    }
+   },
+   "discordant": false,
+   "puntuacio": 50,
+   "etiquetes": [
+    {
+     "text": "Diana molecular rellevant",
+     "tipus": "info"
+    },
+    {
+     "text": "Segona línia o posterior",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix recaiguda o progressió",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix biomarcador: MTAP",
+     "tipus": "bio"
+    },
+    {
+     "text": "Exclou altres neoplàsies (3 anys)",
+     "tipus": "info"
+    }
+   ],
+   "centres_catalunya": [
+    {
+     "nom": "Fundacio Hospital Universitari Vall DHebron Institut De Recerca",
+     "ciutat": "Barcelona",
+     "obert": true
+    },
+    {
+     "nom": "Vall d'Hebron Institute of Oncology (VHIO)",
+     "ciutat": "Barcelona",
+     "obert": true
+    }
+   ],
+   "ciutats_espanya": [
+    "Madrid"
+   ],
+   "paisos_europa": [
+    "Spain"
+   ],
+   "primer_cop": "2026-12-08",
+   "ultim_canvi": "2026-12-08",
+   "es_nou": false,
+   "canvi_estat": "",
+   "actualitzacio_registre": "2026-10-23",
+   "metode": "ia"
+  },
+  {
+   "id": "NCT:NCT07601243",
+   "ids": {
+    "nct": "NCT07601243",
+    "euct": "2026-526264-20-00",
+    "eudract": ""
+   },
+   "titol": "A Phase 1, Multicenter, Open-Label Clinical Study to Evaluate the Safety and Tolerability of GS-2426 in Participants With Advanced MTAP-Deleted Solid Tumors",
+   "titol_es": "Estudio sobre GS-2426 en participantes con tumores sólidos avanzados",
+   "resum_ca": "Aquest estudi de fase 1 avalua la seguretat i tolerabilitat de GS-2426 en participants amb tumors sòlids avançats amb delecions de MTAP, incloent mesotelioma. Els pacients han de tenir tumors que no responen a tractaments estàndard i han de ser capaços de realitzar les activitats quotidianes (ECOG 0 o 1).",
+   "cohort_mesotelioma": "Participants with advanced MTAP-deleted solid tumors, including mesothelioma, are eligible for the Phase 1b monotherapy dose expansion.",
+   "fase": "PHASE1",
+   "promotor": "Gilead Sciences",
+   "intervencions": [
+    "GS-2426"
+   ],
+   "rellevancia": "diana",
+   "rellevancia_text": "Diana molecular rellevant",
+   "nivell": 1,
+   "nivell_text": "Catalunya",
+   "estat": "RECRUITING",
+   "estat_text": "Reclutant",
+   "estats_per_font": {
+    "ctgov": {
+     "estat": "RECRUITING",
+     "text": "Reclutant",
+     "original": "RECRUITING",
+     "url": "https://clinicaltrials.gov/study/NCT07601243"
+    },
+    "ctis": {
+     "estat": "RECRUITING",
+     "text": "Reclutant",
+     "original": "Ongoing, recruiting",
+     "url": "https://euclinicaltrials.eu/ctis-public/view/2026-526264-20-00?lang=en"
+    },
+    "reec": {
+     "estat": "RECRUITING",
+     "text": "Reclutant",
+     "original": "Reclutando",
+     "url": "https://reec.aemps.es/reec/estudio/2026-526264-20-00"
+    }
+   },
+   "discordant": false,
+   "puntuacio": 50,
+   "etiquetes": [
+    {
+     "text": "Diana molecular rellevant",
+     "tipus": "info"
+    },
+    {
+     "text": "Segona línia o posterior",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix recaiguda o progressió",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix biomarcador: MTAP",
+     "tipus": "bio"
+    },
+    {
+     "text": "Exclou altres neoplàsies (5 anys)",
+     "tipus": "info"
+    }
+   ],
+   "centres_catalunya": [
+    {
+     "nom": "Fundacio Hospital Universitari Vall DHebron Institut De Recerca",
+     "ciutat": "Barcelona",
+     "obert": true
+    },
+    {
+     "nom": "Fundacio Hospital Universitari Vall D’Hebron Institut De Recerca",
+     "ciutat": "Barcelona",
+     "obert": true
+    },
+    {
+     "nom": "Hospital Hm Nou Delfos",
+     "ciutat": "Barcelona",
+     "obert": true
+    },
+    {
+     "nom": "Vall d'Hebron Institute of Oncology (VHIO)",
+     "ciutat": "Barcelona",
+     "obert": true
+    }
+   ],
+   "ciutats_espanya": [
+    "Madrid",
+    "Malaga",
+    "Pozuelo De Alarcon"
+   ],
+   "paisos_europa": [
+    "Spain"
+   ],
+   "primer_cop": "2026-12-08",
+   "ultim_canvi": "2026-12-08",
+   "es_nou": false,
+   "canvi_estat": "",
+   "actualitzacio_registre": "2026-11-12",
+   "metode": "ia"
+  },
+  {
+   "id": "EUCT:2026-526119-12-00",
+   "ids": {
+    "nct": "",
+    "euct": "2026-526119-12-00",
+    "eudract": ""
+   },
+   "titol": "A Phase I dose escalation study of intrapleural administration of Oncofid-P-M in patients with unresectable recurrent/progressive pleural mesothelioma after first-line treatment",
+   "titol_es": "",
+   "resum_ca": "Aquest estudi de fase I valora la dosificació segura d'Oncofid-P-M administrat intrapleuralment en pacients amb mesotelioma pleural no resecable i progressiu després de la primera línia de tractament. Els participants han de tenir malaltia mesurable i haver rebut anteriorment quimioteràpia basada en platí.",
+   "cohort_mesotelioma": "Pacients amb mesotelioma pleural no resecable i recidivat/progressiu després del tractament de primera línia.",
+   "fase": "Human Pharmacology (Phase I)-  Other",
+   "promotor": "Fidia Farmaceutici S.p.A.",
+   "intervencions": [],
+   "rellevancia": "especific",
+   "rellevancia_text": "Específic de mesotelioma",
+   "nivell": 3,
+   "nivell_text": "Europa",
+   "estat": "NOT_YET_RECRUITING",
+   "estat_text": "Encara no recluta",
+   "estats_per_font": {
+    "ctis": {
+     "estat": "NOT_YET_RECRUITING",
+     "text": "Encara no recluta",
+     "original": "Authorised, recruitment pending",
+     "url": "https://euclinicaltrials.eu/ctis-public/view/2026-526119-12-00?lang=en"
+    }
+   },
+   "discordant": false,
+   "puntuacio": 50,
+   "etiquetes": [
+    {
+     "text": "Específic de mesotelioma",
+     "tipus": "ok"
+    },
+    {
+     "text": "Segona línia o posterior",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix recaiguda o progressió",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix malaltia mesurable",
+     "tipus": "info"
+    },
+    {
+     "text": "Exclou altres neoplàsies",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix platí previ",
+     "tipus": "info"
+    }
+   ],
+   "centres_catalunya": [],
+   "ciutats_espanya": [],
+   "paisos_europa": [
+    "Italy"
+   ],
+   "primer_cop": "2026-12-08",
+   "ultim_canvi": "2026-12-08",
+   "es_nou": false,
+   "canvi_estat": "",
+   "actualitzacio_registre": "16/09/2026",
+   "metode": "ia"
+  },
+  {
+   "id": "EUCT:2026-526791-23-00",
+   "ids": {
+    "nct": "",
+    "euct": "2026-526791-23-00",
+    "eudract": ""
+   },
+   "titol": "Phase II study of SErtraline in combination with cisplatin or carboplatin and pemetrexed as treatment in advanced, not resectable epithelioid pleural MEsothelioma (MESE study).",
+   "titol_es": "",
+   "resum_ca": "Aquest estudi de fase II investiga la combinació de sertralina amb cisplatí o carboplatí i pemetrexed com a tractament per a pacients amb mesotelioma pleural epitelioide avançat i no resecable. Els pacients han de ser tractament-naus i tenir malaltia mesurable. L’estudi exclou altres tipus de mesotelioma i pacients amb altres neoplàsies actives.",
+   "cohort_mesotelioma": "Cohort of treatment-naïve patients with advanced, unresectable epithelioid pleural mesothelioma.",
+   "fase": "Therapeutic exploratory (Phase II)",
+   "promotor": "Centro Di Riferimento Oncologico Di Aviano",
+   "intervencions": [
+    "cisplatin",
+    "sertraline hydrochloride",
+    "carboplatin",
+    "pemetrexed"
+   ],
+   "rellevancia": "especific",
+   "rellevancia_text": "Específic de mesotelioma",
+   "nivell": 3,
+   "nivell_text": "Europa",
+   "estat": "NOT_YET_RECRUITING",
+   "estat_text": "Encara no recluta",
+   "estats_per_font": {
+    "ctis": {
+     "estat": "NOT_YET_RECRUITING",
+     "text": "Encara no recluta",
+     "original": "Authorised, recruitment pending",
+     "url": "https://euclinicaltrials.eu/ctis-public/view/2026-526791-23-00?lang=en"
+    }
+   },
+   "discordant": false,
+   "puntuacio": 50,
+   "etiquetes": [
+    {
+     "text": "Específic de mesotelioma",
+     "tipus": "ok"
+    },
+    {
+     "text": "Primera línia",
+     "tipus": "info"
+    },
+    {
+     "text": "Només sense tractament previ",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix malaltia mesurable",
+     "tipus": "info"
+    },
+    {
+     "text": "Exclou altres neoplàsies (3 anys)",
+     "tipus": "info"
+    },
+    {
+     "text": "Histologia epitelioide",
+     "tipus": "info"
+    }
+   ],
+   "centres_catalunya": [],
+   "ciutats_espanya": [],
+   "paisos_europa": [
+    "Italy"
+   ],
+   "primer_cop": "2026-12-08",
+   "ultim_canvi": "2026-12-08",
+   "es_nou": false,
+   "canvi_estat": "",
+   "actualitzacio_registre": "10/11/2026",
+   "metode": "ia"
+  },
+  {
+   "id": "NCT:NCT04300244",
+   "ids": {
+    "nct": "NCT04300244",
+    "euct": "2022-502604-67-00",
+    "eudract": "2019-002721-30"
+   },
+   "titol": "Nivolumab and Ipilimumab +/- UV1 Vaccination as Second Line Treatment in Patients With Malignant Mesothelioma (the NIPU-study)",
+   "titol_es": "Nivolumab and ipilimumab +/- UV1 vaccination as second line treatment in patients with malignant mesothelioma (the NIPU-study)",
+   "resum_ca": "Aquest estudi valora la combinació de nivolumab i ipilimumab, amb o sense la vacuna UV1, com a tractament en segona línia per a pacients amb mesotelioma pleural maligne. Els pacients han de tenir malaltia no resecable i mesurable, i haver rebut anteriorment un tractament amb platí i pemetrexed. Es requereix funció orgànica adequada i un estat funcional ECOG de 0 a 1.",
+   "cohort_mesotelioma": "Pacients amb mesotelioma pleural maligne no resecable i mesura de malaltia, tractats amb immunoteràpia en segona línia.",
+   "fase": "PHASE2",
+   "promotor": "Åslaug Helland",
+   "intervencions": [
+    "UV1 vaccine + leukine",
+    "ipilimumab",
+    "nivolumab",
+    "alrefimotide, riletamotide, tapderimotide",
+    "sargramostim",
+    "Leukine"
+   ],
+   "rellevancia": "especific",
+   "rellevancia_text": "Específic de mesotelioma",
+   "nivell": 1,
+   "nivell_text": "Catalunya",
+   "estat": "ACTIVE_NOT_RECRUITING",
+   "estat_text": "Actiu, no recluta",
+   "estats_per_font": {
+    "ctgov": {
+     "estat": "ACTIVE_NOT_RECRUITING",
+     "text": "Actiu, no recluta",
+     "original": "ACTIVE_NOT_RECRUITING",
+     "url": "https://clinicaltrials.gov/study/NCT04300244"
+    },
+    "ctis": {
+     "estat": "ACTIVE_NOT_RECRUITING",
+     "text": "Actiu, no recluta",
+     "original": "Ongoing, recruitment ended",
+     "url": "https://euclinicaltrials.eu/ctis-public/view/2022-502604-67-00?lang=en"
+    },
+    "reec": {
+     "estat": "ACTIVE_NOT_RECRUITING",
+     "text": "Actiu, no recluta",
+     "original": "Fin reclutamiento",
+     "url": "https://reec.aemps.es/reec/estudio/2022-502604-67-00"
+    }
+   },
+   "discordant": false,
+   "puntuacio": 45,
+   "etiquetes": [
+    {
+     "text": "Específic de mesotelioma",
+     "tipus": "ok"
+    },
+    {
+     "text": "Segona línia o posterior",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix recaiguda o progressió",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix malaltia mesurable",
+     "tipus": "info"
+    },
+    {
+     "text": "Exclou altres neoplàsies",
+     "tipus": "info"
+    },
+    {
+     "text": "Exclou immunoteràpia prèvia",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix platí previ",
+     "tipus": "info"
+    }
+   ],
+   "centres_catalunya": [
+    {
+     "nom": "HOSPITAL UNIVERSITARI VALL D'HEBRON",
+     "ciutat": "Barcelona",
+     "obert": true
+    },
+    {
+     "nom": "Vall d'Hebron institute of oncology",
+     "ciutat": "Barcelona",
+     "obert": false
+    }
+   ],
+   "ciutats_espanya": [],
+   "paisos_europa": [
+    "Denmark",
+    "Norway",
+    "Spain",
+    "Sweden"
+   ],
+   "primer_cop": "2026-12-08",
+   "ultim_canvi": "2026-12-08",
+   "es_nou": false,
+   "canvi_estat": "",
+   "actualitzacio_registre": "2024-02-29",
+   "metode": "ia"
+  },
+  {
+   "id": "NCT:NCT06097728",
+   "ids": {
+    "nct": "NCT06097728",
+    "euct": "2023-503231-17-00",
+    "eudract": "2023-000067-32"
+   },
+   "titol": "A Phase III, Randomized, Open-Label, Multicenter, Global Study of Volrustomig (MEDI5752) in Combination With Carboplatin Plus Pemetrexed Versus Platinum Plus Pemetrexed or Nivolumab Plus Ipilimumab in Participants With Unresectable Pleural Mesothelioma (eVOLVE-Meso)",
+   "titol_es": "Estudio fase III de Volrustomig (MEDI5752) en combinación con carboplatino y pemetrexed vcon respecto a la práctica clínica habitual a elección del investigador en mesotelioma pleural irresecable",
+   "resum_ca": "Aquest estudi compara el tractament amb volrustomig combinat amb carboplatin i pemetrexed contra altres tractaments estàndard en pacients amb mesotelioma pleural irresecable. Es necessita que la malaltia sigui mesurable i que el pacient tingui un estat funcional (ECOG) de 0 o 1.",
+   "cohort_mesotelioma": "Participants with unresectable pleural mesothelioma, with known histology (epithelioid or non-epithelioid).",
+   "fase": "PHASE3",
+   "promotor": "AstraZeneca",
+   "intervencions": [
+    "Volrustomig",
+    "Pemetrexed",
+    "Carboplatin",
+    "Cisplatin",
+    "Nivolumab",
+    "Ipilimumab"
+   ],
+   "rellevancia": "especific",
+   "rellevancia_text": "Específic de mesotelioma",
+   "nivell": 1,
+   "nivell_text": "Catalunya",
+   "estat": "ACTIVE_NOT_RECRUITING",
+   "estat_text": "Actiu, no recluta",
+   "estats_per_font": {
+    "ctgov": {
+     "estat": "ACTIVE_NOT_RECRUITING",
+     "text": "Actiu, no recluta",
+     "original": "ACTIVE_NOT_RECRUITING",
+     "url": "https://clinicaltrials.gov/study/NCT06097728"
+    },
+    "ctis": {
+     "estat": "ACTIVE_NOT_RECRUITING",
+     "text": "Actiu, no recluta",
+     "original": "Ongoing, recruitment ended",
+     "url": "https://euclinicaltrials.eu/ctis-public/view/2023-503231-17-00?lang=en"
+    },
+    "reec": {
+     "estat": "ACTIVE_NOT_RECRUITING",
+     "text": "Actiu, no recluta",
+     "original": "Fin reclutamiento",
+     "url": "https://reec.aemps.es/reec/estudio/2023-503231-17-00"
+    }
+   },
+   "discordant": false,
+   "puntuacio": 45,
+   "etiquetes": [
+    {
+     "text": "Específic de mesotelioma",
+     "tipus": "ok"
+    },
+    {
+     "text": "Primera línia",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix malaltia mesurable",
+     "tipus": "info"
+    },
+    {
+     "text": "Exclou altres neoplàsies",
+     "tipus": "info"
+    }
+   ],
+   "centres_catalunya": [
+    {
+     "nom": "Hospital Universitari Vall D Hebron",
+     "ciutat": "Barcelona",
+     "obert": true
+    },
+    {
+     "nom": "Research Site",
+     "ciutat": "Barcelona",
+     "obert": false
+    }
+   ],
+   "ciutats_espanya": [
+    "Barakaldo",
+    "Madrid",
+    "Oviedo"
+   ],
+   "paisos_europa": [
+    "Belgium",
+    "Denmark",
+    "France",
+    "Germany",
+    "Italy",
+    "Netherlands",
+    "Norway",
+    "Poland",
+    "Spain",
+    "Switzerland",
+    "United Kingdom"
+   ],
+   "primer_cop": "2026-12-08",
+   "ultim_canvi": "2026-12-08",
+   "es_nou": false,
+   "canvi_estat": "",
+   "actualitzacio_registre": "2026-10-23",
+   "metode": "ia"
+  },
+  {
+   "id": "NCT:NCT06130553",
+   "ids": {
+    "nct": "NCT06130553",
+    "euct": "2023-506757-38-00",
+    "eudract": ""
+   },
+   "titol": "PRIMROSE: A Modular Phase I/IIa, Multi-centre, Dose Escalation, and Expansion Study of AZD3470, a MTA Cooperative PRMT5 Inhibitor, as Monotherapy and in Combination With Anticancer Agents in Participants With Advanced/Metastatic Solid Tumors That Are MTAP Deficient",
+   "titol_es": "Ensayo para saber cómo funciona AZD3470 solo y con otros tratamientos contra el cáncer y si es seguro en personas con tumores sólidos avanzados sin MTAP.",
+   "resum_ca": "Aquest estudi valora el fàrmac AZD3470 com a monoteràpia i en combinació amb altres agents anticancer en pacients amb tumors sòlids avançats que són deficient en MTAP. Els pacients han de tenir una malaltia mesurable i haver rebut almenys un tractament anterior en l'entorn avançat. Els pacients han de tenir una funció orgànica adequada i un estat funcional ECOG de 0-1.",
+   "cohort_mesotelioma": "",
+   "fase": "PHASE1, PHASE2",
+   "promotor": "AstraZeneca",
+   "intervencions": [
+    "AZD3470",
+    "Datopotamab deruxtecan",
+    "dextromethorphan hydrobromide",
+    "azd3470",
+    "midazolam"
+   ],
+   "rellevancia": "diana",
+   "rellevancia_text": "Diana molecular rellevant",
+   "nivell": 1,
+   "nivell_text": "Catalunya",
+   "estat": "RECRUITING",
+   "estat_text": "Reclutant",
+   "estats_per_font": {
+    "ctgov": {
+     "estat": "RECRUITING",
+     "text": "Reclutant",
+     "original": "RECRUITING",
+     "url": "https://clinicaltrials.gov/study/NCT06130553"
+    },
+    "ctis": {
+     "estat": "RECRUITING",
+     "text": "Reclutant",
+     "original": "Authorised, recruiting",
+     "url": "https://euclinicaltrials.eu/ctis-public/view/2023-506757-38-00?lang=en"
+    },
+    "reec": {
+     "estat": "RECRUITING",
+     "text": "Reclutant",
+     "original": "Reclutando",
+     "url": "https://reec.aemps.es/reec/estudio/2023-506757-38-00"
+    }
+   },
+   "discordant": false,
+   "puntuacio": 45,
+   "etiquetes": [
+    {
+     "text": "Diana molecular rellevant",
+     "tipus": "info"
+    },
+    {
+     "text": "Segona línia o posterior",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix recaiguda o progressió",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix malaltia mesurable",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix biomarcador: MTAP",
+     "tipus": "bio"
+    },
+    {
+     "text": "Exclou altres neoplàsies",
+     "tipus": "info"
+    }
+   ],
+   "centres_catalunya": [
+    {
+     "nom": "Hospital Universitari Vall D Hebron",
+     "ciutat": "Barcelona",
+     "obert": true
+    },
+    {
+     "nom": "Research Site",
+     "ciutat": "Barcelona",
+     "obert": true
+    }
+   ],
+   "ciutats_espanya": [
+    "Madrid",
+    "Pamplona"
+   ],
+   "paisos_europa": [
+    "France",
+    "Netherlands",
+    "Spain"
+   ],
+   "primer_cop": "2026-12-08",
+   "ultim_canvi": "2026-12-08",
+   "es_nou": false,
+   "canvi_estat": "",
+   "actualitzacio_registre": "2026-08-27",
+   "metode": "ia"
+  },
+  {
+   "id": "NCT:NCT06914128",
+   "ids": {
+    "nct": "NCT06914128",
+    "euct": "2025-520623-24-00",
+    "eudract": ""
+   },
+   "titol": "A First-in-human Study to Evaluate the Safety, Tolerability and Pharmacokinetics, Pharmacodynamics and Preliminary Clinical Activity of BAY 3713372, a Novel 2nd Generation PRMT5 Inhibitor, in Participants With MTAP-deleted Solid Tumors.",
+   "titol_es": "Primer ensayo realizado en humanos para conocer la seguridad de BAY 3713372 y cómo actúa en participantes con tumores sólidos con deleción del gen MTAP",
+   "resum_ca": "Aquest estudi avalua la seguretat i activitat d'un nou fàrmac, BAY 3713372, en pacients amb tumors sòlids amb delecions del gen MTAP. Els pacients han de tenir una malaltia mesurable segons RECIST i un estat funcional ECOG de 0 o 1. No es permet una altra neoplasia en els últims 2 anys, excepte casos curats.",
+   "cohort_mesotelioma": "",
+   "fase": "PHASE1, PHASE2",
+   "promotor": "Bayer",
+   "intervencions": [
+    "BAY 3713372",
+    "-",
+    "bay 3713372",
+    "BAY 3713372 Bayer"
+   ],
+   "rellevancia": "diana",
+   "rellevancia_text": "Diana molecular rellevant",
+   "nivell": 1,
+   "nivell_text": "Catalunya",
+   "estat": "RECRUITING",
+   "estat_text": "Reclutant",
+   "estats_per_font": {
+    "ctgov": {
+     "estat": "RECRUITING",
+     "text": "Reclutant",
+     "original": "RECRUITING",
+     "url": "https://clinicaltrials.gov/study/NCT06914128"
+    },
+    "ctis": {
+     "estat": "RECRUITING",
+     "text": "Reclutant",
+     "original": "Ongoing, recruiting",
+     "url": "https://euclinicaltrials.eu/ctis-public/view/2025-520623-24-00?lang=en"
+    },
+    "reec": {
+     "estat": "RECRUITING",
+     "text": "Reclutant",
+     "original": "Reclutando",
+     "url": "https://reec.aemps.es/reec/estudio/2025-520623-24-00"
+    }
+   },
+   "discordant": false,
+   "puntuacio": 45,
+   "etiquetes": [
+    {
+     "text": "Diana molecular rellevant",
+     "tipus": "info"
+    },
+    {
+     "text": "Segona línia o posterior",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix recaiguda o progressió",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix malaltia mesurable",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix biomarcador: MTAP",
+     "tipus": "bio"
+    },
+    {
+     "text": "Exclou altres neoplàsies (2 anys)",
+     "tipus": "info"
+    }
+   ],
+   "centres_catalunya": [
+    {
+     "nom": "Hospital Hm Nou Delfos",
+     "ciutat": "Barcelona",
+     "obert": true
+    },
+    {
+     "nom": "Hospital Hm Nou Delfos | Oncologia",
+     "ciutat": "Barcelona",
+     "obert": true
+    },
+    {
+     "nom": "Hospital Universitari Vall D Hebron",
+     "ciutat": "Barcelona",
+     "obert": true
+    },
+    {
+     "nom": "Hospital Universitari Vall D Hebron | Oncologia",
+     "ciutat": "Barcelona",
+     "obert": true
+    }
+   ],
+   "ciutats_espanya": [
+    "Logrono",
+    "Logroño",
+    "Madrid",
+    "Malaga",
+    "Málaga",
+    "Pamplona",
+    "Pozuelo De Alarcon",
+    "Pozuelo De Alarcón",
+    "Valencia"
+   ],
+   "paisos_europa": [
+    "Belgium",
+    "Czechia",
+    "Denmark",
+    "Italy",
+    "Netherlands",
+    "Spain",
+    "Sweden",
+    "United Kingdom"
+   ],
+   "primer_cop": "2026-12-08",
+   "ultim_canvi": "2026-12-08",
+   "es_nou": false,
+   "canvi_estat": "",
+   "actualitzacio_registre": "2026-11-12",
+   "metode": "ia"
+  },
+  {
+   "id": "NCT:NCT07492680",
+   "ids": {
+    "nct": "NCT07492680",
+    "euct": "2025-524285-18-00",
+    "eudract": ""
+   },
+   "titol": "A Phase 2 Open-Label, Multi-Center Study of Navlimetostat (BMS-986504) as Monotherapy and in Combination With Other Agents in Participants With Advanced and/or Metastatic Solid Tumors With Homozygous MTAP Deletion (MountainTap-5)",
+   "titol_es": "Ensayo clínico de BMS-986504 en Monoterapia y en Combinación con Otros Agentes en Pacientes con Tumores Sólidos Avanzados y/o Metastásicos que presentan Deleción homocigótica de MTAP",
+   "resum_ca": "Aquest estudi fase 2 investiga el fàrmac Navlimetostat com a monoteràpia i en combinació amb altres agents en pacients amb tumors sòlids avançats i/o metastàtics amb delecions homocigotes de MTAP. Els pacients han de tenir una malaltia mesurable i poden ser tractats o no tractats previament, depenent de la cohor. Els principals requisits són la presència de delecions de MTAP i una funció orgànica adequada.",
+   "cohort_mesotelioma": "",
+   "fase": "PHASE2",
+   "promotor": "Bristol-Myers Squibb",
+   "intervencions": [
+    "Navlimetostat",
+    "Daraxonrasib",
+    "Temozolomide",
+    "Pumitamig",
+    "Pemetrexed",
+    "Carboplatin"
+   ],
+   "rellevancia": "diana",
+   "rellevancia_text": "Diana molecular rellevant",
+   "nivell": 1,
+   "nivell_text": "Catalunya",
+   "estat": "RECRUITING",
+   "estat_text": "Reclutant",
+   "estats_per_font": {
+    "ctgov": {
+     "estat": "RECRUITING",
+     "text": "Reclutant",
+     "original": "RECRUITING",
+     "url": "https://clinicaltrials.gov/study/NCT07492680"
+    },
+    "ctis": {
+     "estat": "RECRUITING",
+     "text": "Reclutant",
+     "original": "Ongoing, recruiting",
+     "url": "https://euclinicaltrials.eu/ctis-public/view/2025-524285-18-00?lang=en"
+    },
+    "reec": {
+     "estat": "RECRUITING",
+     "text": "Reclutant",
+     "original": "Reclutando",
+     "url": "https://reec.aemps.es/reec/estudio/2025-524285-18-00"
+    }
+   },
+   "discordant": false,
+   "puntuacio": 45,
+   "etiquetes": [
+    {
+     "text": "Diana molecular rellevant",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix recaiguda o progressió",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix malaltia mesurable",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix biomarcador: MTAP",
+     "tipus": "bio"
+    }
+   ],
+   "centres_catalunya": [
+    {
+     "nom": "Hospital Universitari Vall d'Hebron",
+     "ciutat": "Barcelona",
+     "obert": true
+    },
+    {
+     "nom": "Institut Català d'Oncologia - L'Hospitalet",
+     "ciutat": "Hospitalet",
+     "obert": true
+    },
+    {
+     "nom": "Institut Catala D'oncologia",
+     "ciutat": "L'hospitalet De Llobregat",
+     "obert": true
+    }
+   ],
+   "ciutats_espanya": [
+    "Madrid",
+    "Sevilla",
+    "Seville"
+   ],
+   "paisos_europa": [
+    "Belgium",
+    "France",
+    "Germany",
+    "Ireland",
+    "Italy",
+    "Norway",
+    "Spain"
+   ],
+   "primer_cop": "2026-12-08",
+   "ultim_canvi": "2026-12-08",
+   "es_nou": false,
+   "canvi_estat": "",
+   "actualitzacio_registre": "2026-11-25",
+   "metode": "ia"
+  },
+  {
+   "id": "NCT:NCT05107674",
+   "ids": {
+    "nct": "NCT05107674",
+    "euct": "",
+    "eudract": ""
+   },
+   "titol": "A Phase 1a, Dose Escalation, Safety and Tolerability Study of NX-1607, a Casitas B-lineage Lymphoma Proto-oncogene (CBL-B) Inhibitor, in Adults With Advanced Malignancies, With Phase 1b Expansion in Select Tumor Types",
+   "titol_es": "",
+   "resum_ca": "Aquest estudi valora la seguretat i la dosi màxima tolerada d'un nou medicament, NX-1607, en pacients adults amb càncers avançats, incloent mesotelioma pleural maligant. Els pacients han de tenir malaltia mesurable i hauran de ser resistent a tractaments anteriors. Es permeten pacients amb altres tipus de càncer, però no es permet la immunoteràpia prèvia ni altres neoplàsies no curades recentment.",
+   "cohort_mesotelioma": "Cohort de tumors sòlids mixts que inclou mesotelioma pleural maligant (MPM)",
+   "fase": "PHASE1",
+   "promotor": "Nurix Therapeutics, Inc.",
+   "intervencions": [
+    "NX-1607",
+    "Paclitaxel"
+   ],
+   "rellevancia": "basket",
+   "rellevancia_text": "Basket amb mesotelioma",
+   "nivell": 3,
+   "nivell_text": "Europa",
+   "estat": "RECRUITING",
+   "estat_text": "Reclutant",
+   "estats_per_font": {
+    "ctgov": {
+     "estat": "RECRUITING",
+     "text": "Reclutant",
+     "original": "RECRUITING",
+     "url": "https://clinicaltrials.gov/study/NCT05107674"
+    }
+   },
+   "discordant": false,
+   "puntuacio": 45,
+   "etiquetes": [
+    {
+     "text": "Basket amb mesotelioma",
+     "tipus": "info"
+    },
+    {
+     "text": "Segona línia o posterior",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix recaiguda o progressió",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix malaltia mesurable",
+     "tipus": "info"
+    },
+    {
+     "text": "Exclou altres neoplàsies (2 anys)",
+     "tipus": "info"
+    },
+    {
+     "text": "Exclou immunoteràpia prèvia",
+     "tipus": "info"
+    }
+   ],
+   "centres_catalunya": [],
+   "ciutats_espanya": [],
+   "paisos_europa": [
+    "United Kingdom"
+   ],
+   "primer_cop": "2026-12-08",
+   "ultim_canvi": "2026-12-08",
+   "es_nou": false,
+   "canvi_estat": "",
+   "actualitzacio_registre": "2025-09-09",
+   "metode": "ia"
+  },
+  {
+   "id": "NCT:NCT07602946",
+   "ids": {
+    "nct": "NCT07602946",
+    "euct": "",
+    "eudract": ""
+   },
+   "titol": "SynthEtic LEthal Cancer Therapy in Mesothelioma (SELECTmeso): a Molecularly Stratified Multi-arm Phase II Platform Trial for Patients With Relapsed Malignant Mesothelioma Candidate Specific Trial: SELECTmeso1 A Phase II Trial of BMS-986504 in Patients With MTAP-deficient Relapsed Mesothelioma",
+   "titol_es": "",
+   "resum_ca": "Aquesta prova clínica valora el tractament amb BMS-986504 en pacients amb mesotelioma relapsat que presenten una deficiència de MTAP. Els pacients han de tenir una histologia confirmada de mesotelioma i haver rebut almenys un tractament anterior. Els requisits principals inclouen l'absència de càncer secundari significatiu i funció orgànica adequada.",
+   "cohort_mesotelioma": "Patients with MTAP-deficient relapsed mesothelioma.",
+   "fase": "PHASE2",
+   "promotor": "University of Southampton",
+   "intervencions": [
+    "BMS-986504"
+   ],
+   "rellevancia": "especific",
+   "rellevancia_text": "Específic de mesotelioma",
+   "nivell": 3,
+   "nivell_text": "Europa",
+   "estat": "NOT_YET_RECRUITING",
+   "estat_text": "Encara no recluta",
+   "estats_per_font": {
+    "ctgov": {
+     "estat": "NOT_YET_RECRUITING",
+     "text": "Encara no recluta",
+     "original": "NOT_YET_RECRUITING",
+     "url": "https://clinicaltrials.gov/study/NCT07602946"
+    }
+   },
+   "discordant": false,
+   "puntuacio": 45,
+   "etiquetes": [
+    {
+     "text": "Específic de mesotelioma",
+     "tipus": "ok"
+    },
+    {
+     "text": "Segona línia o posterior",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix recaiguda o progressió",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix malaltia mesurable",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix biomarcador: MTAP",
+     "tipus": "bio"
+    },
+    {
+     "text": "Exclou altres neoplàsies (5 anys)",
+     "tipus": "info"
+    }
+   ],
+   "centres_catalunya": [],
+   "ciutats_espanya": [],
+   "paisos_europa": [
+    "United Kingdom"
+   ],
+   "primer_cop": "2026-12-08",
+   "ultim_canvi": "2026-12-08",
+   "es_nou": false,
+   "canvi_estat": "",
+   "actualitzacio_registre": "2026-05-22",
+   "metode": "ia"
+  },
+  {
+   "id": "NCT:NCT01843374",
+   "ids": {
+    "nct": "NCT01843374",
+    "euct": "2024-511841-20-00",
+    "eudract": "2012-003524-21"
+   },
+   "titol": "A Phase 2b, Randomized, Double-blind Study Comparing Tremelimumab to Placebo in Second- or Third-line Treatment of Subjects With Unresectable Pleural or Peritoneal Malignant Mesothelioma",
+   "titol_es": "",
+   "resum_ca": "Aquest estudi compara el tremelimumab amb placebo com a tractament de segona o tercera línia per a pacients amb mesotelioma pleural o peritoneal no resecable. Els pacients han de haver rebut 1-2 tractaments sistèmics anteriors que incloguessin pemetrexed i un agent platínic, i han de tenir malaltia mesurable. Els pacients han de tenir un estat funcional ECOG de 0-1.",
+   "cohort_mesotelioma": "Inclou pacients amb mesotelioma pleural o peritoneal no resecable que han progressat després de 1-2 tractaments sistèmics anteriors que incloguessin un regim de primera línia amb pemetrexed i agent platínic.",
+   "fase": "PHASE2",
+   "promotor": "MedImmune LLC",
+   "intervencions": [
+    "Tremelimumab",
+    "Placebo",
+    "n/a",
+    "tremelimumab"
+   ],
+   "rellevancia": "especific",
+   "rellevancia_text": "Específic de mesotelioma",
+   "nivell": 1,
+   "nivell_text": "Catalunya",
+   "estat": "ACTIVE_NOT_RECRUITING",
+   "estat_text": "Actiu, no recluta",
+   "estats_per_font": {
+    "ctgov": {
+     "estat": "ACTIVE_NOT_RECRUITING",
+     "text": "Actiu, no recluta",
+     "original": "ACTIVE_NOT_RECRUITING",
+     "url": "https://clinicaltrials.gov/study/NCT01843374"
+    },
+    "ctis": {
+     "estat": "RECRUITING",
+     "text": "Reclutant",
+     "original": "Ongoing, recruiting",
+     "url": "https://euclinicaltrials.eu/ctis-public/view/2024-511841-20-00?lang=en"
+    }
+   },
+   "discordant": true,
+   "puntuacio": 40,
+   "etiquetes": [
+    {
+     "text": "Específic de mesotelioma",
+     "tipus": "ok"
+    },
+    {
+     "text": "Segona línia o posterior",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix recaiguda o progressió",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix malaltia mesurable",
+     "tipus": "info"
+    },
+    {
+     "text": "Exclou altres neoplàsies (3 anys)",
+     "tipus": "info"
+    },
+    {
+     "text": "Exclou immunoteràpia prèvia",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix platí previ",
+     "tipus": "info"
+    },
+    {
+     "text": "Estat discordant entre registres",
+     "tipus": "alerta"
+    }
+   ],
+   "centres_catalunya": [
+    {
+     "nom": "Research Site",
+     "ciutat": "Barcelona",
+     "obert": false
+    }
+   ],
+   "ciutats_espanya": [
+    "Donostia / San Sebastian",
+    "Madrid",
+    "Seville"
+   ],
+   "paisos_europa": [
+    "Belgium",
+    "Denmark",
+    "France",
+    "Germany",
+    "Hungary",
+    "Italy",
+    "Netherlands",
+    "Poland",
+    "Romania",
+    "Spain",
+    "Sweden",
+    "United Kingdom"
+   ],
+   "primer_cop": "2026-12-08",
+   "ultim_canvi": "2026-12-08",
+   "es_nou": false,
+   "canvi_estat": "",
+   "actualitzacio_registre": "2026-07-27",
+   "metode": "ia"
+  },
+  {
+   "id": "NCT:NCT04940637",
+   "ids": {
+    "nct": "NCT04940637",
+    "euct": "2024-515555-38-01",
+    "eudract": "2020-000109-10"
+   },
+   "titol": "A Phase II, Open-Label, Single Arm, prospective, multicenter study of niraparib plus dostarlimab in patients with pleural mesothelioma positive for PD-L1 expression and germline or somatic mutations in the HRR genes",
+   "titol_es": "",
+   "resum_ca": "Aquest estudi valora la combinació de niraparib i dostarlimab en pacients amb mesotelioma pleural o càncer de pulmó no microcític que han rebut almenys una línia de tractament anterior i presenten mutacions en gens HRR i expressió de PD-L1. Els pacients han de tenir malaltia mesurable i un estat funcional de 0 a 1.",
+   "cohort_mesotelioma": "Pacients amb mesotelioma pleural positius per expressió de PD-L1 i mutacions en gens HRR.",
+   "fase": "Therapeutic exploratory (Phase II)",
+   "promotor": "Universita' Degli Studi Di Torino",
+   "intervencions": [
+    "niraparib",
+    "dostarlimab"
+   ],
+   "rellevancia": "especific",
+   "rellevancia_text": "Específic de mesotelioma",
+   "nivell": 3,
+   "nivell_text": "Europa",
+   "estat": "NOT_YET_RECRUITING",
+   "estat_text": "Encara no recluta",
+   "estats_per_font": {
+    "ctis": {
+     "estat": "NOT_YET_RECRUITING",
+     "text": "Encara no recluta",
+     "original": "Authorised, recruitment pending",
+     "url": "https://euclinicaltrials.eu/ctis-public/view/2024-515555-38-01?lang=en"
+    }
+   },
+   "discordant": false,
+   "puntuacio": 40,
+   "etiquetes": [
+    {
+     "text": "Específic de mesotelioma",
+     "tipus": "ok"
+    },
+    {
+     "text": "Segona línia o posterior",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix recaiguda o progressió",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix malaltia mesurable",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix biomarcador: HRR",
+     "tipus": "bio"
+    },
+    {
+     "text": "Requereix biomarcador: PD-L1",
+     "tipus": "bio"
+    },
+    {
+     "text": "Exclou altres neoplàsies",
+     "tipus": "info"
+    },
+    {
+     "text": "Exclou immunoteràpia prèvia",
+     "tipus": "info"
+    }
+   ],
+   "centres_catalunya": [],
+   "ciutats_espanya": [],
+   "paisos_europa": [
+    "Italy"
+   ],
+   "primer_cop": "2026-12-08",
+   "ultim_canvi": "2026-12-08",
+   "es_nou": false,
+   "canvi_estat": "",
+   "actualitzacio_registre": "22/05/2026",
+   "metode": "ia"
+  },
+  {
+   "id": "NCT:NCT06535607",
+   "ids": {
+    "nct": "NCT06535607",
+    "euct": "2025-523947-36-00",
+    "eudract": ""
+   },
+   "titol": "A Phase II, Multi-Center Study to Evaluate the Efficacy and Safety of Volrustomig as Monotherapy or in Combination With Anti-cancer Agents in Participants With Advanced/Metastatic Solid Tumors",
+   "titol_es": "",
+   "resum_ca": "Aquest estudi valora l'eficàcia i seguretat de volrustomig com a monoteràpia en pacients amb mesotelioma pleural avançat o metastàtic. Els pacients han de tenir malaltia mesurable segons RECIST 1.1 i un ECOG de 0 o 1. Es requereix una mostra de teixit tumoral per avaluar l'expressió de PD-L1. No es permet la immunoteràpia prèvia ni altres tractaments sistèmics recents.",
+   "cohort_mesotelioma": "Participants with unresectable pleural mesothelioma receiving volrustomig monotherapy.",
+   "fase": "PHASE2",
+   "promotor": "AstraZeneca",
+   "intervencions": [
+    "Volrustomig",
+    "Cisplatin",
+    "Carboplatin",
+    "Paclitaxel",
+    "5-FU",
+    "paclitaxel"
+   ],
+   "rellevancia": "basket",
+   "rellevancia_text": "Basket amb mesotelioma",
+   "nivell": 3,
+   "nivell_text": "Europa",
+   "estat": "RECRUITING",
+   "estat_text": "Reclutant",
+   "estats_per_font": {
+    "ctgov": {
+     "estat": "RECRUITING",
+     "text": "Reclutant",
+     "original": "RECRUITING",
+     "url": "https://clinicaltrials.gov/study/NCT06535607"
+    },
+    "ctis": {
+     "estat": "RECRUITING",
+     "text": "Reclutant",
+     "original": "Ongoing, recruiting",
+     "url": "https://euclinicaltrials.eu/ctis-public/view/2025-523947-36-00?lang=en"
+    }
+   },
+   "discordant": false,
+   "puntuacio": 40,
+   "etiquetes": [
+    {
+     "text": "Basket amb mesotelioma",
+     "tipus": "info"
+    },
+    {
+     "text": "Segona línia o posterior",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix recaiguda o progressió",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix malaltia mesurable",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix biomarcador: PD-L1",
+     "tipus": "bio"
+    },
+    {
+     "text": "Exclou altres neoplàsies (2 anys)",
+     "tipus": "info"
+    },
+    {
+     "text": "Exclou immunoteràpia prèvia",
+     "tipus": "info"
+    }
+   ],
+   "centres_catalunya": [],
+   "ciutats_espanya": [],
+   "paisos_europa": [
+    "Germany",
+    "Italy",
+    "United Kingdom"
+   ],
+   "primer_cop": "2026-12-08",
+   "ultim_canvi": "2026-12-08",
+   "es_nou": false,
+   "canvi_estat": "",
+   "actualitzacio_registre": "2026-09-11",
+   "metode": "ia"
+  },
+  {
+   "id": "NCT:NCT06840834",
+   "ids": {
+    "nct": "NCT06840834",
+    "euct": "2024-519052-82-00",
+    "eudract": ""
+   },
+   "titol": "Assessment of Ivonescimab as Salvage Treatment in Relapsing Pleural Mesothelioma Patients, Previously Treated by Immunotherapy and Standard Chemotherapy",
+   "titol_es": "",
+   "resum_ca": "Aquesta prova clínica valora l'ivonescimab com a tractament de rescat per a pacients amb mesotelioma pleural que han rebut immunoteràpia i quimioteràpia estàndard i han tingut recaiguda. Els pacients han de tenir malaltia mesurable i haver rebut fins a dues línies de tractament. Es requereixen mostres patològiques disponibles per a anàlisis centrals.",
+   "cohort_mesotelioma": "Patients with pleural mesothelioma who have progressed after up to two lines of treatment including immunotherapy and standard chemotherapy.",
+   "fase": "PHASE2",
+   "promotor": "Intergroupe Francophone de Cancerologie Thoracique",
+   "intervencions": [
+    "Ivonescimab",
+    "ivonescimab"
+   ],
+   "rellevancia": "especific",
+   "rellevancia_text": "Específic de mesotelioma",
+   "nivell": 3,
+   "nivell_text": "Europa",
+   "estat": "RECRUITING",
+   "estat_text": "Reclutant",
+   "estats_per_font": {
+    "ctgov": {
+     "estat": "RECRUITING",
+     "text": "Reclutant",
+     "original": "RECRUITING",
+     "url": "https://clinicaltrials.gov/study/NCT06840834"
+    },
+    "ctis": {
+     "estat": "ACTIVE_NOT_RECRUITING",
+     "text": "Actiu, no recluta",
+     "original": "Ongoing, recruitment ended",
+     "url": "https://euclinicaltrials.eu/ctis-public/view/2024-519052-82-00?lang=en"
+    }
+   },
+   "discordant": true,
+   "puntuacio": 40,
+   "etiquetes": [
+    {
+     "text": "Específic de mesotelioma",
+     "tipus": "ok"
+    },
+    {
+     "text": "Segona línia o posterior",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix recaiguda o progressió",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix malaltia mesurable",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix biomarcador: MTAP",
+     "tipus": "bio"
+    },
+    {
+     "text": "Requereix biomarcador: PD-L1",
+     "tipus": "bio"
+    },
+    {
+     "text": "Exclou altres neoplàsies (3 anys)",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix platí previ",
+     "tipus": "info"
+    },
+    {
+     "text": "Estat discordant entre registres",
+     "tipus": "alerta"
+    }
+   ],
+   "centres_catalunya": [],
+   "ciutats_espanya": [],
+   "paisos_europa": [
+    "France"
+   ],
+   "primer_cop": "2026-12-08",
+   "ultim_canvi": "2026-12-08",
+   "es_nou": false,
+   "canvi_estat": "",
+   "actualitzacio_registre": "2026-08-10",
+   "metode": "ia"
+  },
+  {
+   "id": "NCT:NCT07303387",
+   "ids": {
+    "nct": "NCT07303387",
+    "euct": "2024-519788-16-00",
+    "eudract": ""
+   },
+   "titol": "An Open Label Phase II Platform Modular Study Exploring the Efficacy and Safety of the Valemetostat (EZH1/2 Inhibitor) in Patients With Selected Solid Tumors",
+   "titol_es": "",
+   "resum_ca": "Aquest estudi de fase II explora l'eficàcia i seguretat del fàrmac Valemetostat en pacients amb tumors sòlids avançats que presenten deficiències específiques en genoms relacionats amb la remodelació de cromatina. Els pacients han de tenir una malaltia progressiva i haver esgotat altres opcions terapèutiques estàndard. Es requereix la presència de mutacions o pèrdues d'expressió en genoms com BAP1, SMARCB1, entre d'altres, confirmades mitjançant proves genètiques i IHC.",
+   "cohort_mesotelioma": "Cohort 1.E - BAP1 defective tumors, including up to 5 mesothelioma cases during stage 1.",
+   "fase": "PHASE2",
+   "promotor": "Gustave Roussy, Cancer Campus, Grand Paris",
+   "intervencions": [
+    "Valemetostat Tosylate",
+    "valemetostat tosilate"
+   ],
+   "rellevancia": "basket",
+   "rellevancia_text": "Basket amb mesotelioma",
+   "nivell": 3,
+   "nivell_text": "Europa",
+   "estat": "RECRUITING",
+   "estat_text": "Reclutant",
+   "estats_per_font": {
+    "ctgov": {
+     "estat": "RECRUITING",
+     "text": "Reclutant",
+     "original": "RECRUITING",
+     "url": "https://clinicaltrials.gov/study/NCT07303387"
+    },
+    "ctis": {
+     "estat": "RECRUITING",
+     "text": "Reclutant",
+     "original": "Ongoing, recruiting",
+     "url": "https://euclinicaltrials.eu/ctis-public/view/2024-519788-16-00?lang=en"
+    }
+   },
+   "discordant": false,
+   "puntuacio": 40,
+   "etiquetes": [
+    {
+     "text": "Basket amb mesotelioma",
+     "tipus": "info"
+    },
+    {
+     "text": "Segona línia o posterior",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix recaiguda o progressió",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix malaltia mesurable",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix biomarcador: BAP1",
+     "tipus": "bio"
+    },
+    {
+     "text": "Exclou altres neoplàsies (5 anys)",
+     "tipus": "info"
+    }
+   ],
+   "centres_catalunya": [],
+   "ciutats_espanya": [],
+   "paisos_europa": [
+    "France"
+   ],
+   "primer_cop": "2026-12-08",
+   "ultim_canvi": "2026-12-08",
+   "es_nou": false,
+   "canvi_estat": "",
+   "actualitzacio_registre": "2026-04-21",
+   "metode": "ia"
+  },
+  {
+   "id": "NCT:NCT03212404",
+   "ids": {
+    "nct": "NCT03212404",
+    "euct": "",
+    "eudract": ""
+   },
+   "titol": "A Phase 1, Open-label, Multicenter, Dose-escalation Study of CK-301 Administered Intravenously as a Single Agent to Subjects With Advanced Cancers",
+   "titol_es": "",
+   "resum_ca": "Aquest estudi de fase 1 valora la seguretat i dosi de CK-301 (cosibelimab) en pacients amb càncers avançats, incloent mesotelioma maligne. Es necessita que els pacients tinguin una malaltia mesurable segons RECIST 1.1 i un ECOG de 0 a 1. No es permet la immunoteràpia previs.",
+   "cohort_mesotelioma": "Participants with unresectable malignant pleural or peritoneal mesothelioma.",
+   "fase": "PHASE1",
+   "promotor": "Checkpoint Therapeutics, Inc.",
+   "intervencions": [
+    "CK-301 (cosibelimab)"
+   ],
+   "rellevancia": "basket",
+   "rellevancia_text": "Basket amb mesotelioma",
+   "nivell": 1,
+   "nivell_text": "Catalunya",
+   "estat": "ACTIVE_NOT_RECRUITING",
+   "estat_text": "Actiu, no recluta",
+   "estats_per_font": {
+    "ctgov": {
+     "estat": "ACTIVE_NOT_RECRUITING",
+     "text": "Actiu, no recluta",
+     "original": "ACTIVE_NOT_RECRUITING",
+     "url": "https://clinicaltrials.gov/study/NCT03212404"
+    }
+   },
+   "discordant": false,
+   "puntuacio": 35,
+   "etiquetes": [
+    {
+     "text": "Basket amb mesotelioma",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix recaiguda o progressió",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix malaltia mesurable",
+     "tipus": "info"
+    },
+    {
+     "text": "Exclou altres neoplàsies (2 anys)",
+     "tipus": "info"
+    },
+    {
+     "text": "Exclou immunoteràpia prèvia",
+     "tipus": "info"
+    }
+   ],
+   "centres_catalunya": [
+    {
+     "nom": "Research Site",
+     "ciutat": "Barcelona",
+     "obert": false
+    }
+   ],
+   "ciutats_espanya": [
+    "Madrid",
+    "Málaga",
+    "Pamplona",
+    "San Cristóbal De La Laguna",
+    "Seville",
+    "Valencia"
+   ],
+   "paisos_europa": [
+    "France",
+    "Poland",
+    "Spain"
+   ],
+   "primer_cop": "2026-12-08",
+   "ultim_canvi": "2026-12-08",
+   "es_nou": false,
+   "canvi_estat": "",
+   "actualitzacio_registre": "2025-02-03",
+   "metode": "ia"
+  },
+  {
+   "id": "NCT:NCT04857372",
+   "ids": {
+    "nct": "NCT04857372",
+    "euct": "2023-508369-34-00",
+    "eudract": "2021-000383-30"
+   },
+   "titol": "An Open-label, Multi-center, Phase I Study of Oral IAG933 in Adult Patients With Advanced Mesothelioma and Other Solid Tumors",
+   "titol_es": "Estudio de fase I de IAG933 en pacientes con mesotelioma avanzado y otros tumores sólidos",
+   "resum_ca": "Aquest estudi de fase I avalua la seguretat i eficàcia de IAG933, un fàrmac oral, en pacients adults amb mesotelioma avançat i altres tumors sòlids amb alteracions genètiques en la via Hippo. Els pacients han de tenir malaltia mesurable i haver fallat o no ser elegibles per a tractaments estàndard. Es permeten pacients amb mesotelioma pleural i no pleural.",
+   "cohort_mesotelioma": "Group 1 includes patients with advanced malignant pleural mesothelioma.",
+   "fase": "PHASE1",
+   "promotor": "Novartis Pharmaceuticals",
+   "intervencions": [
+    "IAG933"
+   ],
+   "rellevancia": "especific",
+   "rellevancia_text": "Específic de mesotelioma",
+   "nivell": 1,
+   "nivell_text": "Catalunya",
+   "estat": "ACTIVE_NOT_RECRUITING",
+   "estat_text": "Actiu, no recluta",
+   "estats_per_font": {
+    "ctgov": {
+     "estat": "ACTIVE_NOT_RECRUITING",
+     "text": "Actiu, no recluta",
+     "original": "ACTIVE_NOT_RECRUITING",
+     "url": "https://clinicaltrials.gov/study/NCT04857372"
+    },
+    "ctis": {
+     "estat": "ACTIVE_NOT_RECRUITING",
+     "text": "Actiu, no recluta",
+     "original": "Ongoing, recruitment ended",
+     "url": "https://euclinicaltrials.eu/ctis-public/view/2023-508369-34-00?lang=en"
+    },
+    "reec": {
+     "estat": "ACTIVE_NOT_RECRUITING",
+     "text": "Actiu, no recluta",
+     "original": "Fin reclutamiento",
+     "url": "https://reec.aemps.es/reec/estudio/2023-508369-34-00"
+    }
+   },
+   "discordant": false,
+   "puntuacio": 35,
+   "etiquetes": [
+    {
+     "text": "Específic de mesotelioma",
+     "tipus": "ok"
+    },
+    {
+     "text": "Segona línia o posterior",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix recaiguda o progressió",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix malaltia mesurable",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix biomarcador: FUNCTIONAL YAP/TAZ FUSIONS",
+     "tipus": "bio"
+    },
+    {
+     "text": "Requereix biomarcador: NF2",
+     "tipus": "bio"
+    },
+    {
+     "text": "Exclou altres neoplàsies",
+     "tipus": "info"
+    }
+   ],
+   "centres_catalunya": [
+    {
+     "nom": "Hospital Universitari Vall D Hebron",
+     "ciutat": "Barcelona",
+     "obert": true
+    },
+    {
+     "nom": "Novartis Investigative Site",
+     "ciutat": "Barcelona",
+     "obert": false
+    }
+   ],
+   "ciutats_espanya": [],
+   "paisos_europa": [
+    "France",
+    "Germany",
+    "Italy",
+    "Netherlands",
+    "Spain",
+    "Switzerland",
+    "United Kingdom"
+   ],
+   "primer_cop": "2026-12-08",
+   "ultim_canvi": "2026-12-08",
+   "es_nou": false,
+   "canvi_estat": "",
+   "actualitzacio_registre": "2026-06-22",
+   "metode": "ia"
+  },
+  {
+   "id": "NCT:NCT05238883",
+   "ids": {
+    "nct": "NCT05238883",
+    "euct": "2024-511286-11-00",
+    "eudract": "2021-006231-25"
+   },
+   "titol": "A Phase 1a/1b, Open-Label, Multi-Center, Dose Escalation and Expansion Study of HFB200301 (TNFR2 Agonist Antibody) as a Single Agent and in Combination With Tislelizumab (Anti-PD-1 Antibody) in Adult Patients With Advanced Solid Tumors",
+   "titol_es": "Estudio de HFB20301 como agente único y en combinación con tislelizumab en pacientes adultos con\ntumores sólidos avanzados.",
+   "resum_ca": "Aquest estudi valora HFB200301, un anticòs que activa el receptor TNFR2, com a monoteràpia i en combinació amb tislelizumab (un anticòs anti-PD-1) en pacients adults amb tumors sòlids avançats, incloent mesotelioma. Els pacients han de tenir malaltia mesurable i haver rebut almenys dues línies de tractament anterior. L'estudi busca determinar la dosi segura i efectiva.",
+   "cohort_mesotelioma": "Participants with mesothelioma must have received at least 2 lines of prior systemic therapy and have measurable disease.",
+   "fase": "PHASE1",
+   "promotor": "HiFiBiO Therapeutics",
+   "intervencions": [
+    "HFB200301",
+    "Tislelizumab"
+   ],
+   "rellevancia": "basket",
+   "rellevancia_text": "Basket amb mesotelioma",
+   "nivell": 1,
+   "nivell_text": "Catalunya",
+   "estat": "ACTIVE_NOT_RECRUITING",
+   "estat_text": "Actiu, no recluta",
+   "estats_per_font": {
+    "ctgov": {
+     "estat": "ACTIVE_NOT_RECRUITING",
+     "text": "Actiu, no recluta",
+     "original": "ACTIVE_NOT_RECRUITING",
+     "url": "https://clinicaltrials.gov/study/NCT05238883"
+    },
+    "ctis": {
+     "estat": "CLOSED",
+     "text": "Tancat",
+     "original": "Ended",
+     "url": "https://euclinicaltrials.eu/ctis-public/view/2024-511286-11-00?lang=en"
+    },
+    "reec": {
+     "estat": "UNKNOWN",
+     "text": "Desconegut",
+     "original": "",
+     "url": "https://reec.aemps.es/reec/estudio/2024-511286-11-00"
+    }
+   },
+   "discordant": false,
+   "puntuacio": 35,
+   "etiquetes": [
+    {
+     "text": "Basket amb mesotelioma",
+     "tipus": "info"
+    },
+    {
+     "text": "Segona línia o posterior",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix recaiguda o progressió",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix malaltia mesurable",
+     "tipus": "info"
+    },
+    {
+     "text": "Exclou altres neoplàsies (2 anys)",
+     "tipus": "info"
+    },
+    {
+     "text": "Exclou immunoteràpia prèvia",
+     "tipus": "info"
+    }
+   ],
+   "centres_catalunya": [
+    {
+     "nom": "Hospital Universitario Vall d'Hebron",
+     "ciutat": "Barcelona",
+     "obert": false
+    }
+   ],
+   "ciutats_espanya": [
+    "Madrid",
+    "Valencia",
+    "València"
+   ],
+   "paisos_europa": [
+    "Spain"
+   ],
+   "primer_cop": "2026-12-08",
+   "ultim_canvi": "2026-12-08",
+   "es_nou": false,
+   "canvi_estat": "",
+   "actualitzacio_registre": "2025-11-21",
+   "metode": "ia"
+  },
+  {
+   "id": "NCT:NCT06589596",
+   "ids": {
+    "nct": "NCT06589596",
+    "euct": "2024-515307-19-00",
+    "eudract": ""
+   },
+   "titol": "A Phase 1a/b Study Investigating the Safety, Tolerability, Pharmacokinetics, Pharmacodynamics, and Preliminary Antitumor Activity of PRMT5 Inhibitor BGB-58067 Alone and in Combination With Anticancer Agents in Patients With Advanced Solid Tumors",
+   "titol_es": "Estudio de fase 1a/b que investiga la seguridad, la tolerabilidad, la farmacocinética, la farmacodinámica y la actividad antitumoral preliminar del inhibidor de PRMT5 BGB-58067 solo y en combinación con agentes anticancerígenos en pacientes con tumores sólidos avanzados",
+   "resum_ca": "Aquest estudi investiga la seguretat i eficàcia del fàrmac BGB-58067, un inhibidor de PRMT5, en pacients amb tumors sòlids avançats que presenten una mutació o pèrdua de l'expressió de la proteïna MTAP. Es consideren pacients que han rebut tractaments anteriors i que han pogut progressar. Els participants han de tenir una funció orgànica adequada i una pèrdua confirmada de MTAP.",
+   "cohort_mesotelioma": "",
+   "fase": "PHASE1",
+   "promotor": "BeOne Medicines",
+   "intervencions": [
+    "BGB-58067",
+    "BG-89894",
+    "Standard of Care Therapy",
+    "RAS(ON) Inhibitors"
+   ],
+   "rellevancia": "diana",
+   "rellevancia_text": "Diana molecular rellevant",
+   "nivell": 1,
+   "nivell_text": "Catalunya",
+   "estat": "RECRUITING",
+   "estat_text": "Reclutant",
+   "estats_per_font": {
+    "ctgov": {
+     "estat": "RECRUITING",
+     "text": "Reclutant",
+     "original": "RECRUITING",
+     "url": "https://clinicaltrials.gov/study/NCT06589596"
+    },
+    "ctis": {
+     "estat": "RECRUITING",
+     "text": "Reclutant",
+     "original": "Ongoing, recruiting",
+     "url": "https://euclinicaltrials.eu/ctis-public/view/2024-515307-19-00?lang=en"
+    },
+    "reec": {
+     "estat": "RECRUITING",
+     "text": "Reclutant",
+     "original": "Reclutando",
+     "url": "https://reec.aemps.es/reec/estudio/2024-515307-19-00"
+    }
+   },
+   "discordant": false,
+   "puntuacio": 35,
+   "etiquetes": [
+    {
+     "text": "Diana molecular rellevant",
+     "tipus": "info"
+    },
+    {
+     "text": "Segona línia o posterior",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix recaiguda o progressió",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix malaltia mesurable",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix biomarcador: KRAS MUTATION",
+     "tipus": "bio"
+    },
+    {
+     "text": "Requereix biomarcador: MTAP",
+     "tipus": "bio"
+    },
+    {
+     "text": "Requereix biomarcador: RAS MUTATION",
+     "tipus": "bio"
+    },
+    {
+     "text": "Exclou altres neoplàsies (2 anys)",
+     "tipus": "info"
+    }
+   ],
+   "centres_catalunya": [
+    {
+     "nom": "Hospital Universitari Vall D Hebron",
+     "ciutat": "Barcelona",
+     "obert": true
+    },
+    {
+     "nom": "Hospital Universitario Vall Dhebron",
+     "ciutat": "Barcelona",
+     "obert": true
+    }
+   ],
+   "ciutats_espanya": [
+    "Madrid"
+   ],
+   "paisos_europa": [
+    "Denmark",
+    "France",
+    "Spain"
+   ],
+   "primer_cop": "2026-12-08",
+   "ultim_canvi": "2026-12-08",
+   "es_nou": false,
+   "canvi_estat": "",
+   "actualitzacio_registre": "2026-10-20",
+   "metode": "ia"
+  },
+  {
+   "id": "NCT:NCT04802876",
+   "ids": {
+    "nct": "NCT04802876",
+    "euct": "",
+    "eudract": ""
+   },
+   "titol": "Efficacy of Tislelizumab and Spartalizumab Across Multiple Cancer-types in Patients with PD1-high MRNA Expressing Tumors Defined by a Single and Pre-specified Cutoff",
+   "titol_es": "",
+   "resum_ca": "Aquesta prova clínica investiga l'eficàcia de dos immunoteràpics, el Tislelizumab i el Spartalizumab, en pacients amb diversos tipus de càncer, incloent el mesotelioma, que presenten una alta expressió de PD1. Els pacients han de tenir malaltia mesurable i haver rebut almenys un tractament anterior. Es necessita un estat funcional (ECOG) de 0 a 1.",
+   "cohort_mesotelioma": "Participants with mesothelioma and PD1-high mRNA expression are included in the PD1-high cohort.",
+   "fase": "PHASE2",
+   "promotor": "SOLTI Breast Cancer Research Group",
+   "intervencions": [
+    "Spartalizumab",
+    "Tislelizumab"
+   ],
+   "rellevancia": "basket",
+   "rellevancia_text": "Basket amb mesotelioma",
+   "nivell": 1,
+   "nivell_text": "Catalunya",
+   "estat": "ACTIVE_NOT_RECRUITING",
+   "estat_text": "Actiu, no recluta",
+   "estats_per_font": {
+    "ctgov": {
+     "estat": "ACTIVE_NOT_RECRUITING",
+     "text": "Actiu, no recluta",
+     "original": "ACTIVE_NOT_RECRUITING",
+     "url": "https://clinicaltrials.gov/study/NCT04802876"
+    }
+   },
+   "discordant": false,
+   "puntuacio": 30,
+   "etiquetes": [
+    {
+     "text": "Basket amb mesotelioma",
+     "tipus": "info"
+    },
+    {
+     "text": "Segona línia o posterior",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix recaiguda o progressió",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix malaltia mesurable",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix biomarcador: PD1-HIGH MRNA EXPRESSION",
+     "tipus": "bio"
+    },
+    {
+     "text": "Exclou altres neoplàsies (3 anys)",
+     "tipus": "info"
+    },
+    {
+     "text": "Exclou immunoteràpia prèvia",
+     "tipus": "info"
+    }
+   ],
+   "centres_catalunya": [
+    {
+     "nom": "Grupo SOLTI",
+     "ciutat": "Barcelona",
+     "obert": false
+    }
+   ],
+   "ciutats_espanya": [],
+   "paisos_europa": [
+    "Spain"
+   ],
+   "primer_cop": "2026-12-08",
+   "ultim_canvi": "2026-12-08",
+   "es_nou": false,
+   "canvi_estat": "",
+   "actualitzacio_registre": "2025-03-21",
+   "metode": "ia"
+  },
+  {
+   "id": "NCT:NCT03269227",
+   "ids": {
+    "nct": "NCT03269227",
+    "euct": "",
+    "eudract": ""
+   },
+   "titol": "Accelerated Hypofractionated Radiotherapy in the Treatment of Malignant Pleural Mesothelioma",
+   "titol_es": "",
+   "resum_ca": "Aquest estudi valora la radioteràpia acelerada amb hipofraccionament per al tractament del mesotelioma pleural maligne. Es duen a terme cinc sessions de radioteràpia amb dosis creixent per al volum tumoral. Es requereix mesothelioma confirmat i malaltia mesurable segons els criteris RECIST modificats.",
+   "cohort_mesotelioma": "El cohort inclou pacients amb mesotelioma pleural maligne (MPM) confirmat histològicament o citològicament, amb estadi clínic o patològic qualsevol excepte N3 o M1.",
+   "fase": "NA",
+   "promotor": "Istituto Romagnolo per lo Studio dei Tumori Dino Amadori IRST S.r.l. IRCCS",
+   "intervencions": [
+    "Accelerated hypofractionation with Tomotherapy"
+   ],
+   "rellevancia": "especific",
+   "rellevancia_text": "Específic de mesotelioma",
+   "nivell": 3,
+   "nivell_text": "Europa",
+   "estat": "ACTIVE_NOT_RECRUITING",
+   "estat_text": "Actiu, no recluta",
+   "estats_per_font": {
+    "ctgov": {
+     "estat": "ACTIVE_NOT_RECRUITING",
+     "text": "Actiu, no recluta",
+     "original": "ACTIVE_NOT_RECRUITING",
+     "url": "https://clinicaltrials.gov/study/NCT03269227"
+    }
+   },
+   "discordant": false,
+   "puntuacio": 30,
+   "etiquetes": [
+    {
+     "text": "Específic de mesotelioma",
+     "tipus": "ok"
+    },
+    {
+     "text": "Requereix malaltia mesurable",
+     "tipus": "info"
+    }
+   ],
+   "centres_catalunya": [],
+   "ciutats_espanya": [],
+   "paisos_europa": [
+    "Italy"
+   ],
+   "primer_cop": "2026-12-08",
+   "ultim_canvi": "2026-12-08",
+   "es_nou": false,
+   "canvi_estat": "",
+   "actualitzacio_registre": "2026-01-16",
+   "metode": "ia"
+  },
+  {
+   "id": "NCT:NCT05538806",
+   "ids": {
+    "nct": "NCT05538806",
+    "euct": "",
+    "eudract": ""
+   },
+   "titol": "TTFields in General Routine Clinical Care in Patients With Pleural Mesothelioma Study - TIGER Meso Study",
+   "titol_es": "",
+   "resum_ca": "Aquest estudi valora l'ús dels camps elèctrics (TTFields) en pacients amb mesotelioma pleural que no poden ser operats. Els pacients reben tractament rutinari i els TTFields segons les indicacions. Els requisits principals inclouen tenir més de 18 anys i una expectativa de vida superior a 3 mesos.",
+   "cohort_mesotelioma": "Tots els pacients reben tractament rutinari i TTFields per mesotelioma pleural no operable.",
+   "fase": "",
+   "promotor": "NovoCure Ltd.",
+   "intervencions": [
+    "TTFields"
+   ],
+   "rellevancia": "especific",
+   "rellevancia_text": "Específic de mesotelioma",
+   "nivell": 3,
+   "nivell_text": "Europa",
+   "estat": "RECRUITING",
+   "estat_text": "Reclutant",
+   "estats_per_font": {
+    "ctgov": {
+     "estat": "RECRUITING",
+     "text": "Reclutant",
+     "original": "RECRUITING",
+     "url": "https://clinicaltrials.gov/study/NCT05538806"
+    }
+   },
+   "discordant": false,
+   "puntuacio": 30,
+   "etiquetes": [
+    {
+     "text": "Específic de mesotelioma",
+     "tipus": "ok"
+    },
+    {
+     "text": "No terapèutic (observacional, diagnòstic o de suport)",
+     "tipus": "alerta"
+    }
+   ],
+   "centres_catalunya": [],
+   "ciutats_espanya": [],
+   "paisos_europa": [
+    "Germany",
+    "Italy",
+    "Netherlands"
+   ],
+   "primer_cop": "2026-12-08",
+   "ultim_canvi": "2026-12-08",
+   "es_nou": false,
+   "canvi_estat": "",
+   "actualitzacio_registre": "2025-08-22",
+   "metode": "ia"
+  },
+  {
+   "id": "NCT:NCT05944237",
+   "ids": {
+    "nct": "NCT05944237",
+    "euct": "",
+    "eudract": ""
+   },
+   "titol": "A Cancer Research UK Phase I/IIa Trial of HTL0039732, Given Orally as Monotherapy and in Combination With Immunotherapy or Other Approved Therapies in Participants With Advanced Solid Tumours",
+   "titol_es": "",
+   "resum_ca": "Aquesta prova clínica investiga un nou medicament, HTL0039732, com a monoteràpia i en combinació amb immunoteràpia en pacients amb tumors sòlids avançats, incloent mesotelioma. Es necessita que els pacients tinguin malaltia mesurable i hagin rebut tractaments anteriors. Els pacients amb mesotelioma han de tenir progressió després dels tractaments convencionals.",
+   "cohort_mesotelioma": "Participants with malignant mesothelioma who have progressed after prior therapy and have measurable disease.",
+   "fase": "PHASE1, PHASE2",
+   "promotor": "Cancer Research UK",
+   "intervencions": [
+    "HTL0039732 Capsules",
+    "HTL0039732 Capsules or HTL0039732 tablets and atezolizumab infusion"
+   ],
+   "rellevancia": "basket",
+   "rellevancia_text": "Basket amb mesotelioma",
+   "nivell": 3,
+   "nivell_text": "Europa",
+   "estat": "RECRUITING",
+   "estat_text": "Reclutant",
+   "estats_per_font": {
+    "ctgov": {
+     "estat": "RECRUITING",
+     "text": "Reclutant",
+     "original": "RECRUITING",
+     "url": "https://clinicaltrials.gov/study/NCT05944237"
+    }
+   },
+   "discordant": false,
+   "puntuacio": 30,
+   "etiquetes": [
+    {
+     "text": "Basket amb mesotelioma",
+     "tipus": "info"
+    },
+    {
+     "text": "Segona línia o posterior",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix recaiguda o progressió",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix malaltia mesurable",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix biomarcador: PD-L1",
+     "tipus": "bio"
+    },
+    {
+     "text": "Requereix biomarcador: PGE2/EP4 SIGNALLING",
+     "tipus": "bio"
+    },
+    {
+     "text": "Requereix biomarcador: PI3K/AKT/MTOR PATHWAY ACTIVATING MUTATIO",
+     "tipus": "bio"
+    },
+    {
+     "text": "Exclou altres neoplàsies",
+     "tipus": "info"
+    }
+   ],
+   "centres_catalunya": [],
+   "ciutats_espanya": [],
+   "paisos_europa": [
+    "United Kingdom"
+   ],
+   "primer_cop": "2026-12-08",
+   "ultim_canvi": "2026-12-08",
+   "es_nou": false,
+   "canvi_estat": "",
+   "actualitzacio_registre": "2026-10-01",
+   "metode": "ia"
+  },
+  {
+   "id": "NCT:NCT06155279",
+   "ids": {
+    "nct": "NCT06155279",
+    "euct": "2023-509584-24-01",
+    "eudract": ""
+   },
+   "titol": "Phase II Study of Pembrolizumab in Combination With Cisplatin or Carboplatin and Pemetrexed as Induction Chemo+Immunotherapy in Resectable Epithelioid and Biphasic Pleural Mesothelioma (CHIMERA Study)",
+   "titol_es": "",
+   "resum_ca": "Aquest estudi avalua la combinació de pembrolizumab amb quimioteràpia (cisplatí o carboplatí i pemetrexed) com a tractament neoadjuvant i adjuvant en pacients amb mesotelioma pleural resecable en línia primera. Els pacients han de ser tractament-naus i tenir mesothelioma epitelioide o biphasic. El principal requisit és la resecabilitat quirúrgica i l'absència de tractament previ.",
+   "cohort_mesotelioma": "Cohort of treatment-naïve patients with resectable epithelioid or biphasic pleural mesothelioma.",
+   "fase": "PHASE2",
+   "promotor": "Istituto Oncologico Veneto IRCCS",
+   "intervencions": [
+    "Carboplatin/Cisplatin - Pemetrexed - Pembrolizumab",
+    "carboplatin",
+    "pembrolizumab",
+    "cisplatin",
+    "pemetrexed disodium"
+   ],
+   "rellevancia": "especific",
+   "rellevancia_text": "Específic de mesotelioma",
+   "nivell": 3,
+   "nivell_text": "Europa",
+   "estat": "ACTIVE_NOT_RECRUITING",
+   "estat_text": "Actiu, no recluta",
+   "estats_per_font": {
+    "ctgov": {
+     "estat": "ACTIVE_NOT_RECRUITING",
+     "text": "Actiu, no recluta",
+     "original": "ACTIVE_NOT_RECRUITING",
+     "url": "https://clinicaltrials.gov/study/NCT06155279"
+    },
+    "ctis": {
+     "estat": "ACTIVE_NOT_RECRUITING",
+     "text": "Actiu, no recluta",
+     "original": "Ongoing, recruitment ended",
+     "url": "https://euclinicaltrials.eu/ctis-public/view/2023-509584-24-01?lang=en"
+    }
+   },
+   "discordant": false,
+   "puntuacio": 30,
+   "etiquetes": [
+    {
+     "text": "Específic de mesotelioma",
+     "tipus": "ok"
+    },
+    {
+     "text": "Perioperatori",
+     "tipus": "info"
+    },
+    {
+     "text": "Només sense tractament previ",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix malaltia mesurable",
+     "tipus": "info"
+    },
+    {
+     "text": "Exclou altres neoplàsies (5 anys)",
+     "tipus": "info"
+    },
+    {
+     "text": "Histologia epitelioide",
+     "tipus": "info"
+    },
+    {
+     "text": "Exclou immunoteràpia prèvia",
+     "tipus": "info"
+    }
+   ],
+   "centres_catalunya": [],
+   "ciutats_espanya": [],
+   "paisos_europa": [
+    "Italy"
+   ],
+   "primer_cop": "2026-12-08",
+   "ultim_canvi": "2026-12-08",
+   "es_nou": false,
+   "canvi_estat": "",
+   "actualitzacio_registre": "2026-01-13",
+   "metode": "ia"
+  },
+  {
+   "id": "NCT:NCT06536179",
+   "ids": {
+    "nct": "NCT06536179",
+    "euct": "",
+    "eudract": ""
+   },
+   "titol": "New Preclinical and Clinical Approaches to Mesothelioma, an Archetypal Inflammatory Tumor",
+   "titol_es": "",
+   "resum_ca": "Aquest estudi compara pacients amb mesotelioma pleural amb altres pacients sense mesotelioma però amb altres malalties, amb l'objectiu d'explorar noves aproximacions clíniques i preclíniques. Es necessita diagnòstic de mesotelioma pleural i ser candidat a intervenció quirúrgica. Els pacients han de tenir més de 18 anys i capacitat per donar el consentiment informat.",
+   "cohort_mesotelioma": "El cohort de mesotelioma inclou pacients amb mesotelioma pleural amb diagnòstic clínic o confirmat histològicament i candidats a intervenció quirúrgica.",
+   "fase": "",
+   "promotor": "Marco Emilio Bianchi",
+   "intervencions": [],
+   "rellevancia": "especific",
+   "rellevancia_text": "Específic de mesotelioma",
+   "nivell": 3,
+   "nivell_text": "Europa",
+   "estat": "RECRUITING",
+   "estat_text": "Reclutant",
+   "estats_per_font": {
+    "ctgov": {
+     "estat": "RECRUITING",
+     "text": "Reclutant",
+     "original": "RECRUITING",
+     "url": "https://clinicaltrials.gov/study/NCT06536179"
+    }
+   },
+   "discordant": false,
+   "puntuacio": 30,
+   "etiquetes": [
+    {
+     "text": "Específic de mesotelioma",
+     "tipus": "ok"
+    },
+    {
+     "text": "No terapèutic (observacional, diagnòstic o de suport)",
+     "tipus": "alerta"
+    }
+   ],
+   "centres_catalunya": [],
+   "ciutats_espanya": [],
+   "paisos_europa": [
+    "Italy"
+   ],
+   "primer_cop": "2026-12-08",
+   "ultim_canvi": "2026-12-08",
+   "es_nou": false,
+   "canvi_estat": "",
+   "actualitzacio_registre": "2024-08-02",
+   "metode": "ia"
+  },
+  {
+   "id": "NCT:NCT06637345",
+   "ids": {
+    "nct": "NCT06637345",
+    "euct": "",
+    "eudract": ""
+   },
+   "titol": "Identification of Prognostic and Predictive Biomarkers of Toxicity in Patients With Malignant Pleural Mesothelioma and Treated With High Doses of Radiotherapy (MESORTIBO)",
+   "titol_es": "",
+   "resum_ca": "Aquest estudi busca identificar biomarcadors que prediguin la toxicitat en pacients amb mesotelioma pleural maligne tractats amb radioteràpia d'alta dosi. Inclou pacients que han rebut quimioteràpia prèvia i que són elegibles per a radioteràpia radical. Els pacients han de tenir diagnòstic histològic confirmat.",
+   "cohort_mesotelioma": "El trial inclou pacients amb mesotelioma pleural maligne tractats amb radioteràpia radical, tant en cohort prospectiva com retrospectiva.",
+   "fase": "",
+   "promotor": "Centro di Riferimento Oncologico - Aviano",
+   "intervencions": [],
+   "rellevancia": "especific",
+   "rellevancia_text": "Específic de mesotelioma",
+   "nivell": 3,
+   "nivell_text": "Europa",
+   "estat": "RECRUITING",
+   "estat_text": "Reclutant",
+   "estats_per_font": {
+    "ctgov": {
+     "estat": "RECRUITING",
+     "text": "Reclutant",
+     "original": "RECRUITING",
+     "url": "https://clinicaltrials.gov/study/NCT06637345"
+    }
+   },
+   "discordant": false,
+   "puntuacio": 30,
+   "etiquetes": [
+    {
+     "text": "Específic de mesotelioma",
+     "tipus": "ok"
+    },
+    {
+     "text": "Segona línia o posterior",
+     "tipus": "info"
+    },
+    {
+     "text": "No terapèutic (observacional, diagnòstic o de suport)",
+     "tipus": "alerta"
+    }
+   ],
+   "centres_catalunya": [],
+   "ciutats_espanya": [],
+   "paisos_europa": [
+    "Italy"
+   ],
+   "primer_cop": "2026-12-08",
+   "ultim_canvi": "2026-12-08",
+   "es_nou": false,
+   "canvi_estat": "",
+   "actualitzacio_registre": "2024-10-15",
+   "metode": "ia"
+  },
+  {
+   "id": "NCT:NCT06790082",
+   "ids": {
+    "nct": "NCT06790082",
+    "euct": "2024-514301-62-00",
+    "eudract": ""
+   },
+   "titol": "FAPI PET in Pleural Mesothelioma: The Diagnostic Accuracy and Clinical Value of FAPI PET at Diagnosis, Primary Staging, and the Feasibility of FAPI PET for Response Evaluation",
+   "titol_es": "",
+   "resum_ca": "Aquest estudi avalua la precisió diagnòstica i el valor clínic de la PET amb FAPI en pacients amb mesotelioma pleural sospitat. Els pacients participen si tenen lésions pleurals sospitoses i es fan una PET amb FAPI com a part del diagnòstic. Els criteris d'inclusió inclouen l'edat mínima de 18 anys i la capacitat física i mental per participar.",
+   "cohort_mesotelioma": "Cohort of patients with suspected pleural mesothelioma undergoing [68Ga]Ga-FAPI-46 PET/CT for primary staging.",
+   "fase": "PHASE2",
+   "promotor": "Aalborg University Hospital",
+   "intervencions": [
+    "[68Ga]Ga-FAPI-46 PET/CT",
+    "(s)-2,2',2''-(10-(2-(4-(3-((4-(2-(2-cyano-4,4-difluoropyrrolidin-1-yl)-2-oxoethylcarbamoyl)-quinolin-6-yl)(methyl)amino)-propyl)piperazin-1-yl)-2-oxoethyl)-68ga-[1,4,7,10]-tetraazacyclododecane-1,4,7-triyl)triacetate",
+    "fludeoxyglucose (18f)"
+   ],
+   "rellevancia": "especific",
+   "rellevancia_text": "Específic de mesotelioma",
+   "nivell": 3,
+   "nivell_text": "Europa",
+   "estat": "RECRUITING",
+   "estat_text": "Reclutant",
+   "estats_per_font": {
+    "ctgov": {
+     "estat": "RECRUITING",
+     "text": "Reclutant",
+     "original": "RECRUITING",
+     "url": "https://clinicaltrials.gov/study/NCT06790082"
+    },
+    "ctis": {
+     "estat": "RECRUITING",
+     "text": "Reclutant",
+     "original": "Ongoing, recruiting",
+     "url": "https://euclinicaltrials.eu/ctis-public/view/2024-514301-62-00?lang=en"
+    }
+   },
+   "discordant": false,
+   "puntuacio": 30,
+   "etiquetes": [
+    {
+     "text": "Específic de mesotelioma",
+     "tipus": "ok"
+    },
+    {
+     "text": "Exclou altres neoplàsies (1 anys)",
+     "tipus": "info"
+    },
+    {
+     "text": "No terapèutic (observacional, diagnòstic o de suport)",
+     "tipus": "alerta"
+    }
+   ],
+   "centres_catalunya": [],
+   "ciutats_espanya": [],
+   "paisos_europa": [
+    "Denmark"
+   ],
+   "primer_cop": "2026-12-08",
+   "ultim_canvi": "2026-12-08",
+   "es_nou": false,
+   "canvi_estat": "",
+   "actualitzacio_registre": "2026-11-02",
+   "metode": "ia"
+  },
+  {
+   "id": "NCT:NCT06886672",
+   "ids": {
+    "nct": "NCT06886672",
+    "euct": "",
+    "eudract": ""
+   },
+   "titol": "Genetic Susceptibility in MAlignant Pleural Mesothelioma: Clinical Implication of GermliNE variaTionS",
+   "titol_es": "",
+   "resum_ca": "Aquest estudi investiga la susceptibilitat genètica en el mesotelioma pleural maligne, analitzant variacions genètiques en pacients afectats i en persones expostes a l'asbest sense malaltia. Es recullen dades de pacients amb mesotelioma pleural maligne i de subjectes asintptomàtics amb exposició a l'asbest.",
+   "cohort_mesotelioma": "Cohort A inclou pacients amb mesotelioma pleural maligne (MPM) en qualsevol estadi i independentment del tractament quimioteràpic anterior.",
+   "fase": "",
+   "promotor": "Fondazione IRCCS Policlinico San Matteo di Pavia",
+   "intervencions": [],
+   "rellevancia": "especific",
+   "rellevancia_text": "Específic de mesotelioma",
+   "nivell": 3,
+   "nivell_text": "Europa",
+   "estat": "RECRUITING",
+   "estat_text": "Reclutant",
+   "estats_per_font": {
+    "ctgov": {
+     "estat": "RECRUITING",
+     "text": "Reclutant",
+     "original": "RECRUITING",
+     "url": "https://clinicaltrials.gov/study/NCT06886672"
+    }
+   },
+   "discordant": false,
+   "puntuacio": 30,
+   "etiquetes": [
+    {
+     "text": "Específic de mesotelioma",
+     "tipus": "ok"
+    },
+    {
+     "text": "No terapèutic (observacional, diagnòstic o de suport)",
+     "tipus": "alerta"
+    }
+   ],
+   "centres_catalunya": [],
+   "ciutats_espanya": [],
+   "paisos_europa": [
+    "Italy"
+   ],
+   "primer_cop": "2026-12-08",
+   "ultim_canvi": "2026-12-08",
+   "es_nou": false,
+   "canvi_estat": "",
+   "actualitzacio_registre": "2025-03-20",
+   "metode": "ia"
+  },
+  {
+   "id": "NCT:NCT07561190",
+   "ids": {
+    "nct": "NCT07561190",
+    "euct": "",
+    "eudract": ""
+   },
+   "titol": "Multidimensional Omics and Functional Approaches to Improve Immunotherapy Efficacy in Malignant Pleural Mesothelioma",
+   "titol_es": "",
+   "resum_ca": "Aquest estudi investiga l'eficàcia de la immunoteràpia en pacients amb mesotelioma pleural malig mitjançant anàlisis multidimensionals de mostres tumorals. Es recullen mostres de diferents còhorts, incloent pacients sotmesos a HITHOC. Es requereix diagnòstic histològic confirmat i disponibilitat de material biològic.",
+   "cohort_mesotelioma": "C1: Còhorte prospectiva de pacients amb mesotelioma pleural malig per anàlisi de mostres tumorals; C2: còhorte retrospectiva per validació; C3: pacients sotmesos a cirurgia amb HITHOC.",
+   "fase": "",
+   "promotor": "Azienda USL Reggio Emilia - IRCCS",
+   "intervencions": [],
+   "rellevancia": "especific",
+   "rellevancia_text": "Específic de mesotelioma",
+   "nivell": 3,
+   "nivell_text": "Europa",
+   "estat": "RECRUITING",
+   "estat_text": "Reclutant",
+   "estats_per_font": {
+    "ctgov": {
+     "estat": "RECRUITING",
+     "text": "Reclutant",
+     "original": "RECRUITING",
+     "url": "https://clinicaltrials.gov/study/NCT07561190"
+    }
+   },
+   "discordant": false,
+   "puntuacio": 30,
+   "etiquetes": [
+    {
+     "text": "Específic de mesotelioma",
+     "tipus": "ok"
+    },
+    {
+     "text": "No terapèutic (observacional, diagnòstic o de suport)",
+     "tipus": "alerta"
+    }
+   ],
+   "centres_catalunya": [],
+   "ciutats_espanya": [],
+   "paisos_europa": [
+    "Italy"
+   ],
+   "primer_cop": "2026-12-08",
+   "ultim_canvi": "2026-12-08",
+   "es_nou": false,
+   "canvi_estat": "",
+   "actualitzacio_registre": "2026-05-01",
+   "metode": "ia"
+  },
+  {
+   "id": "NCT:NCT03546426",
+   "ids": {
+    "nct": "NCT03546426",
+    "euct": "",
+    "eudract": ""
+   },
+   "titol": "Pembrolizumab Plus Autologous Dendritic Cell Vaccine in Patients with PD-L1 Negative Advanced Mesothelioma Who Have Failed Prior Therapies",
+   "titol_es": "",
+   "resum_ca": "Aquesta prova clínica valora la combinació de pembrolizumab amb una vacuna de cèl·lules dendrítiques autòlogues i interleuquina-2 en pacients amb mesotelioma avançat PD-L1 negatiu que han fallat almenys una línia de tractament. Els pacients han de tenir malaltia mesurable i haver rebut anteriorment un agent antifòlic i un compost de platí. El principal requisit és la progressió després d’aquestes teràpies.",
+   "cohort_mesotelioma": "Pacients amb mesotelioma avançat PD-L1 negatiu que han fallat almenys una línia de tractament.",
+   "fase": "PHASE1",
+   "promotor": "Istituto Romagnolo per lo Studio dei Tumori Dino Amadori IRST S.r.l. IRCCS",
+   "intervencions": [
+    "Pembrolizumab",
+    "Autologous dendritic cells",
+    "Interleukin-2"
+   ],
+   "rellevancia": "especific",
+   "rellevancia_text": "Específic de mesotelioma",
+   "nivell": 3,
+   "nivell_text": "Europa",
+   "estat": "ACTIVE_NOT_RECRUITING",
+   "estat_text": "Actiu, no recluta",
+   "estats_per_font": {
+    "ctgov": {
+     "estat": "ACTIVE_NOT_RECRUITING",
+     "text": "Actiu, no recluta",
+     "original": "ACTIVE_NOT_RECRUITING",
+     "url": "https://clinicaltrials.gov/study/NCT03546426"
+    }
+   },
+   "discordant": false,
+   "puntuacio": 25,
+   "etiquetes": [
+    {
+     "text": "Específic de mesotelioma",
+     "tipus": "ok"
+    },
+    {
+     "text": "Segona línia o posterior",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix recaiguda o progressió",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix malaltia mesurable",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix biomarcador: PD-L1",
+     "tipus": "bio"
+    },
+    {
+     "text": "Exclou altres neoplàsies (5 anys)",
+     "tipus": "info"
+    },
+    {
+     "text": "Exclou immunoteràpia prèvia",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix platí previ",
+     "tipus": "info"
+    }
+   ],
+   "centres_catalunya": [],
+   "ciutats_espanya": [],
+   "paisos_europa": [
+    "Italy"
+   ],
+   "primer_cop": "2026-12-08",
+   "ultim_canvi": "2026-12-08",
+   "es_nou": false,
+   "canvi_estat": "",
+   "actualitzacio_registre": "2024-10-01",
+   "metode": "ia"
+  },
+  {
+   "id": "NCT:NCT05544929",
+   "ids": {
+    "nct": "NCT05544929",
+    "euct": "2022-502381-25-01",
+    "eudract": ""
+   },
+   "titol": "A Phase I, Open-label, Multi-center Study of KFA115 as a Single Agent and in Combination With Pembrolizumab in Patients With Select Advanced Cancers",
+   "titol_es": "Estudio de fase I, multicéntrico y abierto de KFA115 en monoterapia y en combinación con pembrolizumab en pacientes con determinados cánceres en estadio avanzado",
+   "resum_ca": "Aquest estudi de fase I avalua la seguretat i eficàcia de KFA115 com a monoteràpia i en combinació amb pembrolizumab en pacients amb mesotelioma avançat que no han rebut tractament amb immunoteràpia anti-PD(L)1. Es requereix malaltia mesurable i progressió després de tractaments anteriors.",
+   "cohort_mesotelioma": "Mesothelioma patients with locally advanced unresectable or metastatic disease, naïve to anti-PD(L)1 therapy.",
+   "fase": "PHASE1",
+   "promotor": "Novartis Pharmaceuticals",
+   "intervencions": [
+    "KFA115",
+    "pembrolizumab"
+   ],
+   "rellevancia": "basket",
+   "rellevancia_text": "Basket amb mesotelioma",
+   "nivell": 1,
+   "nivell_text": "Catalunya",
+   "estat": "ACTIVE_NOT_RECRUITING",
+   "estat_text": "Actiu, no recluta",
+   "estats_per_font": {
+    "ctgov": {
+     "estat": "ACTIVE_NOT_RECRUITING",
+     "text": "Actiu, no recluta",
+     "original": "ACTIVE_NOT_RECRUITING",
+     "url": "https://clinicaltrials.gov/study/NCT05544929"
+    },
+    "ctis": {
+     "estat": "ACTIVE_NOT_RECRUITING",
+     "text": "Actiu, no recluta",
+     "original": "Ongoing, recruitment ended",
+     "url": "https://euclinicaltrials.eu/ctis-public/view/2022-502381-25-01?lang=en"
+    },
+    "reec": {
+     "estat": "ACTIVE_NOT_RECRUITING",
+     "text": "Actiu, no recluta",
+     "original": "Fin reclutamiento",
+     "url": "https://reec.aemps.es/reec/estudio/2022-502381-25-01"
+    }
+   },
+   "discordant": false,
+   "puntuacio": 20,
+   "etiquetes": [
+    {
+     "text": "Basket amb mesotelioma",
+     "tipus": "info"
+    },
+    {
+     "text": "Segona línia o posterior",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix recaiguda o progressió",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix malaltia mesurable",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix biomarcador: BRAF V600 MUTATION",
+     "tipus": "bio"
+    },
+    {
+     "text": "Requereix biomarcador: BRCA",
+     "tipus": "bio"
+    },
+    {
+     "text": "Requereix biomarcador: PD-L1",
+     "tipus": "bio"
+    },
+    {
+     "text": "Exclou altres neoplàsies",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix platí previ",
+     "tipus": "info"
+    }
+   ],
+   "centres_catalunya": [
+    {
+     "nom": "Hospital Universitari Vall D Hebron",
+     "ciutat": "Barcelona",
+     "obert": true
+    },
+    {
+     "nom": "Novartis Investigative Site",
+     "ciutat": "Barcelona",
+     "obert": false
+    }
+   ],
+   "ciutats_espanya": [],
+   "paisos_europa": [
+    "France",
+    "Germany",
+    "Italy",
+    "Spain"
+   ],
+   "primer_cop": "2026-12-08",
+   "ultim_canvi": "2026-12-08",
+   "es_nou": false,
+   "canvi_estat": "",
+   "actualitzacio_registre": "2026-10-20",
+   "metode": "ia"
+  },
+  {
+   "id": "EUCT:2024-519812-15-00",
+   "ids": {
+    "nct": "",
+    "euct": "2024-519812-15-00",
+    "eudract": ""
+   },
+   "titol": "ETCABio - Evaluation of Skin Tests in Biotherapy Allergies",
+   "titol_es": "",
+   "resum_ca": "Aquest estudi evalua proves cutànies en pacients que reben biotheràpia per a diversos tipus de càncer, incloent mesotelioma pleural. Els pacients han de rebre almenys dues injeccions de la biotheràpia sense efectes secundaris al·lèrgics. No es requereixen condicions específiques de malaltia ni tractaments previs.",
+   "cohort_mesotelioma": "",
+   "fase": "Therapeutic use (Phase IV)",
+   "promotor": "Centre Hospitalier Universitaire D'Angers",
+   "intervencions": [
+    "nivolumab",
+    "pembrolizumab",
+    "atezolizumab",
+    "durvalumab",
+    "obinutuzumab",
+    "cemiplimab"
+   ],
+   "rellevancia": "basket",
+   "rellevancia_text": "Basket amb mesotelioma",
+   "nivell": 3,
+   "nivell_text": "Europa",
+   "estat": "RECRUITING",
+   "estat_text": "Reclutant",
+   "estats_per_font": {
+    "ctis": {
+     "estat": "RECRUITING",
+     "text": "Reclutant",
+     "original": "Ongoing, recruiting",
+     "url": "https://euclinicaltrials.eu/ctis-public/view/2024-519812-15-00?lang=en"
+    }
+   },
+   "discordant": false,
+   "puntuacio": 20,
+   "etiquetes": [
+    {
+     "text": "Basket amb mesotelioma",
+     "tipus": "info"
+    },
+    {
+     "text": "No terapèutic (observacional, diagnòstic o de suport)",
+     "tipus": "alerta"
+    }
+   ],
+   "centres_catalunya": [],
+   "ciutats_espanya": [],
+   "paisos_europa": [
+    "France"
+   ],
+   "primer_cop": "2026-12-08",
+   "ultim_canvi": "2026-12-08",
+   "es_nou": false,
+   "canvi_estat": "",
+   "actualitzacio_registre": "19/03/2026",
+   "metode": "ia"
+  },
+  {
+   "id": "NCT:NCT04328844",
+   "ids": {
+    "nct": "NCT04328844",
+    "euct": "",
+    "eudract": "2019-000686-20"
+   },
+   "titol": "First-in-Human Dose Study of IOA-244 in Patients With Advanced or Metastatic Cancers",
+   "titol_es": "",
+   "resum_ca": "Aquest estudi valora IOA-244 en combinació amb altres tractaments en pacients amb càncers avançats o metastàtics, incloent mesotelioma. Els pacients han de tenir malaltia mesurable i haver rebut almenys un tractament anterior. Els pacients amb mesotelioma reben IOA-244 amb pemetrexed, cisplatí i avelumab.",
+   "cohort_mesotelioma": "IOA-244 en combinació amb pemetrexed/cisplatí/avelumab",
+   "fase": "PHASE1",
+   "promotor": "iOnctura",
+   "intervencions": [
+    "IOA-244",
+    "Avelumab Injection",
+    "Pemetrexed",
+    "Cisplatin",
+    "Ruxolitinib"
+   ],
+   "rellevancia": "basket",
+   "rellevancia_text": "Basket amb mesotelioma",
+   "nivell": 3,
+   "nivell_text": "Europa",
+   "estat": "ACTIVE_NOT_RECRUITING",
+   "estat_text": "Actiu, no recluta",
+   "estats_per_font": {
+    "ctgov": {
+     "estat": "ACTIVE_NOT_RECRUITING",
+     "text": "Actiu, no recluta",
+     "original": "ACTIVE_NOT_RECRUITING",
+     "url": "https://clinicaltrials.gov/study/NCT04328844"
+    }
+   },
+   "discordant": false,
+   "puntuacio": 20,
+   "etiquetes": [
+    {
+     "text": "Basket amb mesotelioma",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix recaiguda o progressió",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix malaltia mesurable",
+     "tipus": "info"
+    },
+    {
+     "text": "Exclou altres neoplàsies",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix platí previ",
+     "tipus": "info"
+    }
+   ],
+   "centres_catalunya": [],
+   "ciutats_espanya": [],
+   "paisos_europa": [
+    "Italy",
+    "United Kingdom"
+   ],
+   "primer_cop": "2026-12-08",
+   "ultim_canvi": "2026-12-08",
+   "es_nou": false,
+   "canvi_estat": "",
+   "actualitzacio_registre": "2026-07-08",
+   "metode": "ia"
+  },
+  {
+   "id": "NCT:NCT05628376",
+   "ids": {
+    "nct": "NCT05628376",
+    "euct": "",
+    "eudract": ""
+   },
+   "titol": "TRAcking Thoracic Cancer Evolution Through Therapy (Rx) EVO",
+   "titol_es": "",
+   "resum_ca": "Aquest estudi investiga l'evolució del canvi genètic del càncer de pulmó i mesotelioma durant el tractament. Inclou pacients amb càncer de pulmó no microcel·lular (NSCLC), microcel·lular (SCLC) i mesotelioma pleural en diferents estats. Els pacients han de tenir un ECOG de 0 a 2 i haver donat el consentiment per a recollida de mostres i seguiment.",
+   "cohort_mesotelioma": "Cohort C inclou participants amb qualsevol estadi de mesotelioma pleural.",
+   "fase": "",
+   "promotor": "University College, London",
+   "intervencions": [],
+   "rellevancia": "basket",
+   "rellevancia_text": "Basket amb mesotelioma",
+   "nivell": 3,
+   "nivell_text": "Europa",
+   "estat": "RECRUITING",
+   "estat_text": "Reclutant",
+   "estats_per_font": {
+    "ctgov": {
+     "estat": "RECRUITING",
+     "text": "Reclutant",
+     "original": "RECRUITING",
+     "url": "https://clinicaltrials.gov/study/NCT05628376"
+    }
+   },
+   "discordant": false,
+   "puntuacio": 20,
+   "etiquetes": [
+    {
+     "text": "Basket amb mesotelioma",
+     "tipus": "info"
+    },
+    {
+     "text": "Exclou altres neoplàsies (1 anys)",
+     "tipus": "info"
+    },
+    {
+     "text": "No terapèutic (observacional, diagnòstic o de suport)",
+     "tipus": "alerta"
+    }
+   ],
+   "centres_catalunya": [],
+   "ciutats_espanya": [],
+   "paisos_europa": [
+    "United Kingdom"
+   ],
+   "primer_cop": "2026-12-08",
+   "ultim_canvi": "2026-12-08",
+   "es_nou": false,
+   "canvi_estat": "",
+   "actualitzacio_registre": "2026-07-13",
+   "metode": "ia"
+  },
+  {
+   "id": "NCT:NCT06946498",
+   "ids": {
+    "nct": "NCT06946498",
+    "euct": "",
+    "eudract": ""
+   },
+   "titol": "Local Anesthesia Thoracoscopy as a First Line Approach in the Diagnosis of Suspected Malignant Pleural Effusion: FLAT Trial.",
+   "titol_es": "",
+   "resum_ca": "Aquesta prova compara l'ús de toracoscòpia amb anestèsia local com a estratègia inicial per diagnosticar efusions pleurals sospitoses de malignitat, contra el tractament habitual. Es vol determinar si aquesta tècnica pot millorar la precisió diagnòstica. Els pacients han de tenir efusió pleural sense diagnosticar amb exudat limfocític.",
+   "cohort_mesotelioma": "",
+   "fase": "NA",
+   "promotor": "National and Kapodistrian University of Athens",
+   "intervencions": [
+    "Local Anesthesia Thoracoscopy",
+    "Pleuroscopy with Rigid Thoracoscope and Forceps biopsies"
+   ],
+   "rellevancia": "basket",
+   "rellevancia_text": "Basket amb mesotelioma",
+   "nivell": 3,
+   "nivell_text": "Europa",
+   "estat": "RECRUITING",
+   "estat_text": "Reclutant",
+   "estats_per_font": {
+    "ctgov": {
+     "estat": "RECRUITING",
+     "text": "Reclutant",
+     "original": "RECRUITING",
+     "url": "https://clinicaltrials.gov/study/NCT06946498"
+    }
+   },
+   "discordant": false,
+   "puntuacio": 20,
+   "etiquetes": [
+    {
+     "text": "Basket amb mesotelioma",
+     "tipus": "info"
+    },
+    {
+     "text": "No terapèutic (observacional, diagnòstic o de suport)",
+     "tipus": "alerta"
+    }
+   ],
+   "centres_catalunya": [],
+   "ciutats_espanya": [],
+   "paisos_europa": [
+    "Greece"
+   ],
+   "primer_cop": "2026-12-08",
+   "ultim_canvi": "2026-12-08",
+   "es_nou": false,
+   "canvi_estat": "",
+   "actualitzacio_registre": "2025-04-27",
+   "metode": "ia"
+  },
+  {
+   "id": "NCT:NCT06971848",
+   "ids": {
+    "nct": "NCT06971848",
+    "euct": "",
+    "eudract": ""
+   },
+   "titol": "Evaluation of Skin Tests in Biotherapy Allergies",
+   "titol_es": "",
+   "resum_ca": "Aquest estudi evalua proves de pell per detectar al·lèrgies a tractaments bioquímics en pacients que ja han rebut almenys dues injeccions d’un dels medicaments investigats sense efectes secundaris al·lèrgics. Es necessita consentiment escrit i no es poden tenir lesions dermatològiques que interferissin amb les proves.",
+   "cohort_mesotelioma": "",
+   "fase": "NA",
+   "promotor": "University Hospital, Angers",
+   "intervencions": [
+    "Drug skin tests (investigating hypersensitivity to a biotherapy)"
+   ],
+   "rellevancia": "basket",
+   "rellevancia_text": "Basket amb mesotelioma",
+   "nivell": 3,
+   "nivell_text": "Europa",
+   "estat": "RECRUITING",
+   "estat_text": "Reclutant",
+   "estats_per_font": {
+    "ctgov": {
+     "estat": "RECRUITING",
+     "text": "Reclutant",
+     "original": "RECRUITING",
+     "url": "https://clinicaltrials.gov/study/NCT06971848"
+    }
+   },
+   "discordant": false,
+   "puntuacio": 20,
+   "etiquetes": [
+    {
+     "text": "Basket amb mesotelioma",
+     "tipus": "info"
+    },
+    {
+     "text": "No terapèutic (observacional, diagnòstic o de suport)",
+     "tipus": "alerta"
+    }
+   ],
+   "centres_catalunya": [],
+   "ciutats_espanya": [],
+   "paisos_europa": [
+    "France"
+   ],
+   "primer_cop": "2026-12-08",
+   "ultim_canvi": "2026-12-08",
+   "es_nou": false,
+   "canvi_estat": "",
+   "actualitzacio_registre": "2026-06-18",
+   "metode": "ia"
+  },
+  {
+   "id": "NCT:NCT06996249",
+   "ids": {
+    "nct": "NCT06996249",
+    "euct": "",
+    "eudract": ""
+   },
+   "titol": "Prospective Data Collection Initiative on Thoracic Malignancies - a Prospective Observational Cohort Study",
+   "titol_es": "",
+   "resum_ca": "Aquesta prova recopila dades observacionals de pacients amb malalties toràciques, incloent el mesotelioma. Es recullen informació sobre qualitat de vida, mostres de sang i teixits, i es segueixen els resultats del tractament. Els pacients han de tenir un diagnòstic de malaltia toràcica o una forta sospita confirmada per imatge i junta multidisciplinària.",
+   "cohort_mesotelioma": "Pacients diagnosticats amb mesotelioma poden participar en aquesta cohor dins del marc d'una cohor observacional de malalties toràciques.",
+   "fase": "",
+   "promotor": "Dutch Society of Physicians for Pulmonology and Tuberculosis",
+   "intervencions": [
+    "Health-related quality of life and treatment outcome questionnaires",
+    "(Tumor) tissue and other biomaterials",
+    "Blood samples"
+   ],
+   "rellevancia": "basket",
+   "rellevancia_text": "Basket amb mesotelioma",
+   "nivell": 3,
+   "nivell_text": "Europa",
+   "estat": "RECRUITING",
+   "estat_text": "Reclutant",
+   "estats_per_font": {
+    "ctgov": {
+     "estat": "RECRUITING",
+     "text": "Reclutant",
+     "original": "RECRUITING",
+     "url": "https://clinicaltrials.gov/study/NCT06996249"
+    }
+   },
+   "discordant": false,
+   "puntuacio": 20,
+   "etiquetes": [
+    {
+     "text": "Basket amb mesotelioma",
+     "tipus": "info"
+    },
+    {
+     "text": "No terapèutic (observacional, diagnòstic o de suport)",
+     "tipus": "alerta"
+    }
+   ],
+   "centres_catalunya": [],
+   "ciutats_espanya": [],
+   "paisos_europa": [
+    "Netherlands"
+   ],
+   "primer_cop": "2026-12-08",
+   "ultim_canvi": "2026-12-08",
+   "es_nou": false,
+   "canvi_estat": "",
+   "actualitzacio_registre": "2026-11-20",
+   "metode": "ia"
+  },
+  {
+   "id": "NCT:NCT07072143",
+   "ids": {
+    "nct": "NCT07072143",
+    "euct": "",
+    "eudract": ""
+   },
+   "titol": "The PARTNER Study - An International Prospective Observational Study on Pediatric Patients With Very Rare Tumors.",
+   "titol_es": "",
+   "resum_ca": "El PARTNER Study és un estudi observacional internacional que recopila dades sobre pacients amb tumors molt rars, incloent mesotelioma, en nens i adolescents de 0 a 18 anys. Els pacients poden tenir un tumor primari o recidivat. El criteri principal d'inclusió és el consentiment escrit del pacient i/o dels pares o tutors legals.",
+   "cohort_mesotelioma": "El trial inclou pacients amb mesotelioma dins del grup de tumors molt rars pediàtrics.",
+   "fase": "",
+   "promotor": "Azienda Ospedaliera di Padova",
+   "intervencions": [],
+   "rellevancia": "basket",
+   "rellevancia_text": "Basket amb mesotelioma",
+   "nivell": 3,
+   "nivell_text": "Europa",
+   "estat": "RECRUITING",
+   "estat_text": "Reclutant",
+   "estats_per_font": {
+    "ctgov": {
+     "estat": "RECRUITING",
+     "text": "Reclutant",
+     "original": "RECRUITING",
+     "url": "https://clinicaltrials.gov/study/NCT07072143"
+    }
+   },
+   "discordant": false,
+   "puntuacio": 20,
+   "etiquetes": [
+    {
+     "text": "Basket amb mesotelioma",
+     "tipus": "info"
+    },
+    {
+     "text": "No terapèutic (observacional, diagnòstic o de suport)",
+     "tipus": "alerta"
+    }
+   ],
+   "centres_catalunya": [],
+   "ciutats_espanya": [],
+   "paisos_europa": [
+    "Italy"
+   ],
+   "primer_cop": "2026-12-08",
+   "ultim_canvi": "2026-12-08",
+   "es_nou": false,
+   "canvi_estat": "",
+   "actualitzacio_registre": "2025-07-18",
+   "metode": "ia"
+  },
+  {
+   "id": "NCT:NCT07403630",
+   "ids": {
+    "nct": "NCT07403630",
+    "euct": "",
+    "eudract": ""
+   },
+   "titol": "INTEGRATIVE \"MULTI-OMICS\" AND FUNCTIONAL PLATFORM FOR THE COMPLETE DIAGNOSTIC CHARACTERIZATION OF TUMORS: THE ITALIAN TUMOR CHEMOGENOMIC PROFILER (IT-TCP)",
+   "titol_es": "",
+   "resum_ca": "Aquest estudi valora una plataforma integrada de diagnòstic basada en anàlisis multi-òmiques i funcional per caracteritzar tumors. Inclou pacients amb mesotelioma pleural i altres neoplàsies, tant hematològiques com sòlides, tant en etapa inicial com recidivants o refractàries. Els pacients han de tenir més de 1 any i haver donat el consentiment informat.",
+   "cohort_mesotelioma": "Pacients amb mesotelioma pleural diagnosticat, incloent casos recidivants, refractaris i/o metastàtics.",
+   "fase": "NA",
+   "promotor": "Azienda Ospedaliero-Universitaria di Parma",
+   "intervencions": [
+    "Functional tests",
+    "Multi-omics analyses",
+    "Cytogenetics/ FISH"
+   ],
+   "rellevancia": "basket",
+   "rellevancia_text": "Basket amb mesotelioma",
+   "nivell": 3,
+   "nivell_text": "Europa",
+   "estat": "RECRUITING",
+   "estat_text": "Reclutant",
+   "estats_per_font": {
+    "ctgov": {
+     "estat": "RECRUITING",
+     "text": "Reclutant",
+     "original": "RECRUITING",
+     "url": "https://clinicaltrials.gov/study/NCT07403630"
+    }
+   },
+   "discordant": false,
+   "puntuacio": 20,
+   "etiquetes": [
+    {
+     "text": "Basket amb mesotelioma",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix recaiguda o progressió",
+     "tipus": "info"
+    },
+    {
+     "text": "No terapèutic (observacional, diagnòstic o de suport)",
+     "tipus": "alerta"
+    }
+   ],
+   "centres_catalunya": [],
+   "ciutats_espanya": [],
+   "paisos_europa": [
+    "Italy"
+   ],
+   "primer_cop": "2026-12-08",
+   "ultim_canvi": "2026-12-08",
+   "es_nou": false,
+   "canvi_estat": "",
+   "actualitzacio_registre": "2026-02-17",
+   "metode": "ia"
+  },
+  {
+   "id": "EUCT:2023-504364-42-00",
+   "ids": {
+    "nct": "",
+    "euct": "2023-504364-42-00",
+    "eudract": ""
+   },
+   "titol": "A Phase 1/2 Study Evaluating the Safety, Tolerability, Pharmacokinetics, Pharmacodynamics, and Efficacy of AMG 193 in Combination With IDE397 in Subjects With Advanced MTAP-null Solid Tumors",
+   "titol_es": "Estudio de fase 1/2 de AMG 193 en combinación con IDE397 en sujetos con tumores sólidos avanzados que carecen de MTAP (MTAP-null)",
+   "resum_ca": "Aquest estudi valora la seguretat i eficàcia de la combinació de dos medicaments (AMG 193 i IDE397) en pacients amb tumors sòlids avançats que no tenen MTAP. Els participants han de tenir una malaltia mesurable i haver rebut entre 1 i 2 línies de tractament anterior.",
+   "cohort_mesotelioma": "S'admeten participants amb tumor sòlid avançat MTAP-null, incloent mesotelioma si compleix els criteris.",
+   "fase": "Fase 1, Fase 2",
+   "promotor": "Amgen Inc.",
+   "intervencions": [
+    "AMG 193",
+    "IDE397"
+   ],
+   "rellevancia": "diana",
+   "rellevancia_text": "Diana molecular rellevant",
+   "nivell": 1,
+   "nivell_text": "Catalunya",
+   "estat": "RECRUITING",
+   "estat_text": "Reclutant",
+   "estats_per_font": {
+    "reec": {
+     "estat": "RECRUITING",
+     "text": "Reclutant",
+     "original": "Reclutando",
+     "url": "https://reec.aemps.es/reec/estudio/2023-504364-42-00"
+    }
+   },
+   "discordant": false,
+   "puntuacio": 15,
+   "etiquetes": [
+    {
+     "text": "Diana molecular rellevant",
+     "tipus": "info"
+    },
+    {
+     "text": "Segona línia o posterior",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix recaiguda o progressió",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix malaltia mesurable",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix biomarcador: MTAP",
+     "tipus": "bio"
+    },
+    {
+     "text": "No terapèutic (observacional, diagnòstic o de suport)",
+     "tipus": "alerta"
+    }
+   ],
+   "centres_catalunya": [
+    {
+     "nom": "Hospital Universitari Vall D Hebron",
+     "ciutat": "Barcelona",
+     "obert": false
+    },
+    {
+     "nom": "Institut Catala D'oncologia",
+     "ciutat": "L'hospitalet De Llobregat",
+     "obert": true
+    }
+   ],
+   "ciutats_espanya": [
+    "Madrid"
+   ],
+   "paisos_europa": [
+    "Spain"
+   ],
+   "primer_cop": "2026-12-08",
+   "ultim_canvi": "2026-12-08",
+   "es_nou": false,
+   "canvi_estat": "",
+   "actualitzacio_registre": "15-03-2024",
+   "metode": "ia"
+  },
+  {
+   "id": "NCT:NCT05873686",
+   "ids": {
+    "nct": "NCT05873686",
+    "euct": "",
+    "eudract": ""
+   },
+   "titol": "A Phase 1 Clinical Study of NXP900 in Subjects With Advanced Cancers",
+   "titol_es": "",
+   "resum_ca": "Aquesta prova clínica fase 1 estudia NXP900 en pacients amb càncers avançats, incloent mesotelioma. Es necessita malaltia mesurable i un ECOG de 0-1. Els pacients amb mesotelioma han de tenir una mutació patogènica en el gen NF2.",
+   "cohort_mesotelioma": "Participants with mesothelioma and an NF2 pathogenic mutation are included in the Dose Expansion (Part B) cohort.",
+   "fase": "PHASE1",
+   "promotor": "Nuvectis Pharma, Inc.",
+   "intervencions": [
+    "NXP900"
+   ],
+   "rellevancia": "basket",
+   "rellevancia_text": "Basket amb mesotelioma",
+   "nivell": 3,
+   "nivell_text": "Europa",
+   "estat": "ACTIVE_NOT_RECRUITING",
+   "estat_text": "Actiu, no recluta",
+   "estats_per_font": {
+    "ctgov": {
+     "estat": "ACTIVE_NOT_RECRUITING",
+     "text": "Actiu, no recluta",
+     "original": "ACTIVE_NOT_RECRUITING",
+     "url": "https://clinicaltrials.gov/study/NCT05873686"
+    }
+   },
+   "discordant": false,
+   "puntuacio": 15,
+   "etiquetes": [
+    {
+     "text": "Basket amb mesotelioma",
+     "tipus": "info"
+    },
+    {
+     "text": "Segona línia o posterior",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix recaiguda o progressió",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix malaltia mesurable",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix biomarcador: NF2",
+     "tipus": "bio"
+    }
+   ],
+   "centres_catalunya": [],
+   "ciutats_espanya": [],
+   "paisos_europa": [
+    "United Kingdom"
+   ],
+   "primer_cop": "2026-12-08",
+   "ultim_canvi": "2026-12-08",
+   "es_nou": false,
+   "canvi_estat": "",
+   "actualitzacio_registre": "2026-09-30",
+   "metode": "ia"
+  },
+  {
+   "id": "NCT:NCT06907095",
+   "ids": {
+    "nct": "NCT06907095",
+    "euct": "",
+    "eudract": ""
+   },
+   "titol": "A Prospective Cohort to Evaluate the Ability of Different Body fLuid-derived Approaches to Detect EArly-stage Cancers Among High-risk Individuals",
+   "titol_es": "",
+   "resum_ca": "Aquesta prova recol·lecta mostres biològiques de persones amb risc elevat de desenvolupar càncer, incloent mesotelioma, per avaluar la capacitat de diferents mètodes per detectar càncers en estadi inicial. Els participants han de tenir un risc acumulat de càncer del 4% o més en els pròxims 3 anys. Els criteris d'inclusió inclouen una exposició professional a l'asbest i/o variants genètiques de BAP1.",
+   "cohort_mesotelioma": "Individus amb història de exposició professional a l'asbest i/o variants germinals patogèniques o probables de BAP1, i amb edat ≥ 50 anys.",
+   "fase": "NA",
+   "promotor": "Gustave Roussy, Cancer Campus, Grand Paris",
+   "intervencions": [
+    "biological samples"
+   ],
+   "rellevancia": "basket",
+   "rellevancia_text": "Basket amb mesotelioma",
+   "nivell": 3,
+   "nivell_text": "Europa",
+   "estat": "RECRUITING",
+   "estat_text": "Reclutant",
+   "estats_per_font": {
+    "ctgov": {
+     "estat": "RECRUITING",
+     "text": "Reclutant",
+     "original": "RECRUITING",
+     "url": "https://clinicaltrials.gov/study/NCT06907095"
+    }
+   },
+   "discordant": false,
+   "puntuacio": 15,
+   "etiquetes": [
+    {
+     "text": "Basket amb mesotelioma",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix biomarcador: BAP1",
+     "tipus": "bio"
+    },
+    {
+     "text": "Exclou altres neoplàsies (5 anys)",
+     "tipus": "info"
+    },
+    {
+     "text": "No terapèutic (observacional, diagnòstic o de suport)",
+     "tipus": "alerta"
+    }
+   ],
+   "centres_catalunya": [],
+   "ciutats_espanya": [],
+   "paisos_europa": [
+    "France"
+   ],
+   "primer_cop": "2026-12-08",
+   "ultim_canvi": "2026-12-08",
+   "es_nou": false,
+   "canvi_estat": "",
+   "actualitzacio_registre": "2026-03-30",
+   "metode": "ia"
+  },
+  {
+   "id": "NCT:NCT07705074",
+   "ids": {
+    "nct": "NCT07705074",
+    "euct": "",
+    "eudract": ""
+   },
+   "titol": "FAPI PET Imaging - a Multicentric Exploratory Evaluation",
+   "titol_es": "",
+   "resum_ca": "Aquest estudi explora l'ús de la imatge PET amb el radiotraçador [18F]FAPI-74 per avaluar la seva utilitat en pacients amb diferents patologies, incloent mesotelioma. Els participants reben una única injecció del radiotraçador i una imatge PET/CT o PET/MR. No es tracta d'un estudi terapèutic, sinó exploratori.",
+   "cohort_mesotelioma": "",
+   "fase": "PHASE1, PHASE2",
+   "promotor": "Martin Huellner",
+   "intervencions": [
+    "[18F]FAPI-74 PET/CT"
+   ],
+   "rellevancia": "basket",
+   "rellevancia_text": "Basket amb mesotelioma",
+   "nivell": 3,
+   "nivell_text": "Europa",
+   "estat": "NOT_YET_RECRUITING",
+   "estat_text": "Encara no recluta",
+   "estats_per_font": {
+    "ctgov": {
+     "estat": "NOT_YET_RECRUITING",
+     "text": "Encara no recluta",
+     "original": "NOT_YET_RECRUITING",
+     "url": "https://clinicaltrials.gov/study/NCT07705074"
+    }
+   },
+   "discordant": false,
+   "puntuacio": 15,
+   "etiquetes": [
+    {
+     "text": "Basket amb mesotelioma",
+     "tipus": "info"
+    },
+    {
+     "text": "No terapèutic (observacional, diagnòstic o de suport)",
+     "tipus": "alerta"
+    }
+   ],
+   "centres_catalunya": [],
+   "ciutats_espanya": [],
+   "paisos_europa": [
+    "Switzerland"
+   ],
+   "primer_cop": "2026-12-08",
+   "ultim_canvi": "2026-12-08",
+   "es_nou": false,
+   "canvi_estat": "",
+   "actualitzacio_registre": "2026-07-15",
+   "metode": "ia"
+  },
+  {
+   "id": "NCT:NCT04794699",
+   "ids": {
+    "nct": "NCT04794699",
+    "euct": "",
+    "eudract": ""
+   },
+   "titol": "An Open Label, Phase 1, Treatment Study to Evaluate the Safety, Pharmacokinetics and Pharmacodynamics of IDE397 (MAT2A Inhibitor) In Adult Participants With Advanced Solid Tumors",
+   "titol_es": "",
+   "resum_ca": "Aquest estudi valora la seguretat i efectivitat d’un nou medicament, IDE397, en pacients amb tumors sòlids avançats que han rebut almenys un tractament anterior i que tenen una mutació específica anomenada pèrdua homozigòtica de MTAP. Els pacients han de tenir una malaltia mesurable i un estat funcional acceptable.",
+   "cohort_mesotelioma": "",
+   "fase": "PHASE1",
+   "promotor": "IDEAYA Biosciences",
+   "intervencions": [
+    "IDE397",
+    "Sacituzumab govitecan"
+   ],
+   "rellevancia": "diana",
+   "rellevancia_text": "Diana molecular rellevant",
+   "nivell": 2,
+   "nivell_text": "Resta d'Espanya",
+   "estat": "ACTIVE_NOT_RECRUITING",
+   "estat_text": "Actiu, no recluta",
+   "estats_per_font": {
+    "ctgov": {
+     "estat": "ACTIVE_NOT_RECRUITING",
+     "text": "Actiu, no recluta",
+     "original": "ACTIVE_NOT_RECRUITING",
+     "url": "https://clinicaltrials.gov/study/NCT04794699"
+    }
+   },
+   "discordant": false,
+   "puntuacio": 13,
+   "etiquetes": [
+    {
+     "text": "Diana molecular rellevant",
+     "tipus": "info"
+    },
+    {
+     "text": "Segona línia o posterior",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix recaiguda o progressió",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix malaltia mesurable",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix biomarcador: MTAP",
+     "tipus": "bio"
+    },
+    {
+     "text": "Exclou altres neoplàsies (2 anys)",
+     "tipus": "info"
+    }
+   ],
+   "centres_catalunya": [],
+   "ciutats_espanya": [
+    "Madrid",
+    "Valencia"
+   ],
+   "paisos_europa": [
+    "France",
+    "Germany",
+    "Spain"
+   ],
+   "primer_cop": "2026-12-08",
+   "ultim_canvi": "2026-12-08",
+   "es_nou": false,
+   "canvi_estat": "",
+   "actualitzacio_registre": "2026-04-09",
+   "metode": "ia"
+  },
+  {
+   "id": "NCT:NCT06188702",
+   "ids": {
+    "nct": "NCT06188702",
+    "euct": "2025-521249-25-00",
+    "eudract": ""
+   },
+   "titol": "A Phase 1/2, Open-label, Multicenter Clinical Trial Investigating the Safety, Tolerability, Pharmacokinetics, and Antineoplastic Activity of S095035 (MAT2A Inhibitor) as a Single Agent and in Combination in Adult Participants With Advanced or Metastatic Solid Tumors With Homozygous Deletion of MTAP",
+   "titol_es": "Estudio de S095035 en monoterapia y en combinación en participantes adultos con tumores sólidos avanzados o metastásicos con deleción del gen MTAP",
+   "resum_ca": "Aquest estudi investiga la seguretat i eficàcia d'un nou medicament (S095035) i la seva combinació amb un altre (TNG462) en pacients amb tumors sòlids avançats que tenen una mutació específica anomenada delecio homozigòtica del gen MTAP. Els pacients han de tenir malaltia mesurable i haver rebut almenys un tractament anterior sense èxit. L'estudi inclou diverses cohorts per a diferents tipus de tumors.",
+   "cohort_mesotelioma": "",
+   "fase": "PHASE1, PHASE2",
+   "promotor": "Servier Bio-Innovation LLC",
+   "intervencions": [
+    "S095035",
+    "TNG462",
+    "tng462",
+    "s095035",
+    "S095035 tablet 25mg",
+    "S095035 tablet 50mg"
+   ],
+   "rellevancia": "diana",
+   "rellevancia_text": "Diana molecular rellevant",
+   "nivell": 2,
+   "nivell_text": "Resta d'Espanya",
+   "estat": "ACTIVE_NOT_RECRUITING",
+   "estat_text": "Actiu, no recluta",
+   "estats_per_font": {
+    "ctgov": {
+     "estat": "ACTIVE_NOT_RECRUITING",
+     "text": "Actiu, no recluta",
+     "original": "ACTIVE_NOT_RECRUITING",
+     "url": "https://clinicaltrials.gov/study/NCT06188702"
+    },
+    "ctis": {
+     "estat": "ACTIVE_NOT_RECRUITING",
+     "text": "Actiu, no recluta",
+     "original": "Ongoing, recruitment ended",
+     "url": "https://euclinicaltrials.eu/ctis-public/view/2025-521249-25-00?lang=en"
+    },
+    "reec": {
+     "estat": "ACTIVE_NOT_RECRUITING",
+     "text": "Actiu, no recluta",
+     "original": "Fin reclutamiento",
+     "url": "https://reec.aemps.es/reec/estudio/2025-521249-25-00"
+    }
+   },
+   "discordant": false,
+   "puntuacio": 13,
+   "etiquetes": [
+    {
+     "text": "Diana molecular rellevant",
+     "tipus": "info"
+    },
+    {
+     "text": "Segona línia o posterior",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix recaiguda o progressió",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix malaltia mesurable",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix biomarcador: MTAP",
+     "tipus": "bio"
+    },
+    {
+     "text": "Exclou altres neoplàsies",
+     "tipus": "info"
+    }
+   ],
+   "centres_catalunya": [
+    {
+     "nom": "Hospital Quironsalud Barcelona",
+     "ciutat": "Barcelona",
+     "obert": false
+    },
+    {
+     "nom": "Hospital Universitari Vall D Hebron",
+     "ciutat": "Barcelona",
+     "obert": false
+    }
+   ],
+   "ciutats_espanya": [
+    "Madrid"
+   ],
+   "paisos_europa": [
+    "Denmark",
+    "France",
+    "Germany",
+    "Italy",
+    "Spain"
+   ],
+   "primer_cop": "2026-12-08",
+   "ultim_canvi": "2026-12-08",
+   "es_nou": false,
+   "canvi_estat": "",
+   "actualitzacio_registre": "2026-10-13",
+   "metode": "ia"
+  },
+  {
+   "id": "NCT:NCT06672523",
+   "ids": {
+    "nct": "NCT06672523",
+    "euct": "2024-515518-41-00",
+    "eudract": ""
+   },
+   "titol": "A Phase 1 Study to Evaluate the Mass Balance, Metabolism, Excretion, and Pharmacokinetics of [14C]-BMS-986504 (MRTX1719) in Patients With Advanced Solid Tumors With Homozygous MTAP Deletion",
+   "titol_es": "Estudio del balance de masas de [14C]-BMS-986504 en pacientes con tumores sólidos avanzados con eliminación homocigótica del gen MTAP",
+   "resum_ca": "Aquest estudi de fase 1 investiga el fàrmac BMS-986504 en pacients amb tumors sòlids avançats amb una supressió genètica de MTAP. Els participants han de ser refractaris o incompatibles amb el tractament estàndard. L'estudi inclou dues parts: una amb una dosi única de BMS-986504 marcat amb carboni-14 i una altra amb el fàrmac no marcat.",
+   "cohort_mesotelioma": "",
+   "fase": "PHASE1",
+   "promotor": "Bristol-Myers Squibb",
+   "intervencions": [
+    "BMS-986504",
+    "[14C]-BMS-986504"
+   ],
+   "rellevancia": "diana",
+   "rellevancia_text": "Diana molecular rellevant",
+   "nivell": 2,
+   "nivell_text": "Resta d'Espanya",
+   "estat": "ACTIVE_NOT_RECRUITING",
+   "estat_text": "Actiu, no recluta",
+   "estats_per_font": {
+    "ctgov": {
+     "estat": "RECRUITING",
+     "text": "Reclutant",
+     "original": "RECRUITING",
+     "url": "https://clinicaltrials.gov/study/NCT06672523"
+    },
+    "ctis": {
+     "estat": "ACTIVE_NOT_RECRUITING",
+     "text": "Actiu, no recluta",
+     "original": "Ongoing, recruitment ended",
+     "url": "https://euclinicaltrials.eu/ctis-public/view/2024-515518-41-00?lang=en"
+    },
+    "reec": {
+     "estat": "ACTIVE_NOT_RECRUITING",
+     "text": "Actiu, no recluta",
+     "original": "Fin reclutamiento",
+     "url": "https://reec.aemps.es/reec/estudio/2024-515518-41-00"
+    }
+   },
+   "discordant": true,
+   "puntuacio": 13,
+   "etiquetes": [
+    {
+     "text": "Diana molecular rellevant",
+     "tipus": "info"
+    },
+    {
+     "text": "Segona línia o posterior",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix recaiguda o progressió",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix biomarcador: MTAP",
+     "tipus": "bio"
+    },
+    {
+     "text": "Estat discordant entre registres",
+     "tipus": "alerta"
+    }
+   ],
+   "centres_catalunya": [],
+   "ciutats_espanya": [
+    "Logrono",
+    "Logroño",
+    "Madrid"
+   ],
+   "paisos_europa": [
+    "Hungary",
+    "Spain"
+   ],
+   "primer_cop": "2026-12-08",
+   "ultim_canvi": "2026-12-08",
+   "es_nou": false,
+   "canvi_estat": "",
+   "actualitzacio_registre": "2026-06-08",
+   "metode": "ia"
+  },
+  {
+   "id": "NCT:NCT07277413",
+   "ids": {
+    "nct": "NCT07277413",
+    "euct": "2025-524715-37-00",
+    "eudract": ""
+   },
+   "titol": "A study of IDE892 as monotherapy and combination in MTAP-deleted Advanced Solid Tumors",
+   "titol_es": "Estudio de IDE892 en monoterapia y en combinación en tumores sólidos avanzados con",
+   "resum_ca": "Aquest estudi investiga el fàrmac IDE892 com a tractament sol o en combinació en pacients amb tumors sòlids avançats que presenten una delecio del gen MTAP. Es requereix que la malaltia sigui mesurable. El mesotelioma pot ser inclòs si mostra aquesta delecio genètica.",
+   "cohort_mesotelioma": "El mesotelioma pot ser inclòs si mostra una delecio del gen MTAP.",
+   "fase": "Human Pharmacology (Phase I)- First administration to humans",
+   "promotor": "Ideaya Biosciences Inc.",
+   "intervencions": [],
+   "rellevancia": "diana",
+   "rellevancia_text": "Diana molecular rellevant",
+   "nivell": 1,
+   "nivell_text": "Catalunya",
+   "estat": "NOT_YET_RECRUITING",
+   "estat_text": "Encara no recluta",
+   "estats_per_font": {
+    "ctis": {
+     "estat": "NOT_YET_RECRUITING",
+     "text": "Encara no recluta",
+     "original": "Authorised, recruitment pending",
+     "url": "https://euclinicaltrials.eu/ctis-public/view/2025-524715-37-00?lang=en"
+    },
+    "reec": {
+     "estat": "NOT_YET_RECRUITING",
+     "text": "Encara no recluta",
+     "original": "No iniciado",
+     "url": "https://reec.aemps.es/reec/estudio/2025-524715-37-00"
+    }
+   },
+   "discordant": false,
+   "puntuacio": 10,
+   "etiquetes": [
+    {
+     "text": "Diana molecular rellevant",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix malaltia mesurable",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix biomarcador: MTAP",
+     "tipus": "bio"
+    },
+    {
+     "text": "Exclou altres neoplàsies",
+     "tipus": "info"
+    },
+    {
+     "text": "No terapèutic (observacional, diagnòstic o de suport)",
+     "tipus": "alerta"
+    }
+   ],
+   "centres_catalunya": [
+    {
+     "nom": "Hospital Hm Nou Delfos",
+     "ciutat": "Barcelona",
+     "obert": true
+    },
+    {
+     "nom": "Hospital Universitari Vall D Hebron",
+     "ciutat": "Barcelona",
+     "obert": true
+    }
+   ],
+   "ciutats_espanya": [
+    "Logrono",
+    "Madrid",
+    "Pamplona",
+    "Pozuelo De Alarcon",
+    "Sevilla",
+    "Valencia"
+   ],
+   "paisos_europa": [
+    "France",
+    "Spain"
+   ],
+   "primer_cop": "2026-12-08",
+   "ultim_canvi": "2026-12-08",
+   "es_nou": false,
+   "canvi_estat": "",
+   "actualitzacio_registre": "11/09/2026",
+   "metode": "ia"
+  },
+  {
+   "id": "NCT:NCT04287829",
+   "ids": {
+    "nct": "NCT04287829",
+    "euct": "2024-516618-39-00",
+    "eudract": "2019-002560-28"
+   },
+   "titol": "PEMbrolizumab Plus Lenvatinib In Second Line And Third Line Malignant Pleural MEsotheLiomA Patients: A Single Arm Phase II Study (PEMMELA).",
+   "titol_es": "",
+   "resum_ca": "Aquest estudi valora la combinació de pembrolizumab i lenvatinib en pacients amb mesotelioma pleural maligne que han rebut entre 1 i 2 tractaments sistèmics anteriors. Els pacients han de tenir malaltia progressiva i mesurable, i el seu estat funcional ha de ser bo. Es permeten pacients que hagin rebut un doblet de platí o només immunoteràpia com a primera línia.",
+   "cohort_mesotelioma": "Cohort 1: pacients amb una línia de tractament anterior amb un doblet de platí; Cohort 2: pacients amb només immunoteràpia nivolumab-ipilimumab com a primera línia.",
+   "fase": "Therapeutic exploratory (Phase II)",
+   "promotor": "Het Nederlands Kanker Instituut-Antoni van Leeuwenhoek Ziekenhuis Stichting",
+   "intervencions": [
+    "lenvatinib",
+    "pembrolizumab"
+   ],
+   "rellevancia": "especific",
+   "rellevancia_text": "Específic de mesotelioma",
+   "nivell": 3,
+   "nivell_text": "Europa",
+   "estat": "ACTIVE_NOT_RECRUITING",
+   "estat_text": "Actiu, no recluta",
+   "estats_per_font": {
+    "ctis": {
+     "estat": "ACTIVE_NOT_RECRUITING",
+     "text": "Actiu, no recluta",
+     "original": "Ongoing, recruitment ended",
+     "url": "https://euclinicaltrials.eu/ctis-public/view/2024-516618-39-00?lang=en"
+    }
+   },
+   "discordant": false,
+   "puntuacio": 10,
+   "etiquetes": [
+    {
+     "text": "Específic de mesotelioma",
+     "tipus": "ok"
+    },
+    {
+     "text": "Segona línia o posterior",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix recaiguda o progressió",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix malaltia mesurable",
+     "tipus": "info"
+    },
+    {
+     "text": "Exclou altres neoplàsies (2 anys)",
+     "tipus": "info"
+    },
+    {
+     "text": "Exclou immunoteràpia prèvia",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix platí previ",
+     "tipus": "info"
+    },
+    {
+     "text": "Sense centres europeus oberts",
+     "tipus": "alerta"
+    }
+   ],
+   "centres_catalunya": [],
+   "ciutats_espanya": [],
+   "paisos_europa": [
+    "Netherlands"
+   ],
+   "primer_cop": "2026-12-08",
+   "ultim_canvi": "2026-12-08",
+   "es_nou": false,
+   "canvi_estat": "",
+   "actualitzacio_registre": "24/09/2024",
+   "metode": "ia"
+  },
+  {
+   "id": "NCT:NCT04462809",
+   "ids": {
+    "nct": "NCT04462809",
+    "euct": "2024-514104-14-00",
+    "eudract": "2019-004388-37"
+   },
+   "titol": "TALAMESO : A Three-Cohort Phase II trial to Assess the Efficacy of a Maintenance Treatment with TALAzoparib following First Line Platinum-based Chemotherapy in Pleural or Malignant Peritoneal MESOthelioma Patients",
+   "titol_es": "",
+   "resum_ca": "Aquesta prova valora el talazoparib com a tractament de manteniment després de la quimioteràpia de primera línia amb plàtina en pacients amb mesotelioma pleural o peritoneal. Els pacients han de tenir una histologia confirmada i haver rebut almenys 4 cicles de quimioteràpia amb plàtina sense progressió. Els pacients han de tenir una funció renal adequada i una vida esperada de com a mínim 16 setmanes.",
+   "cohort_mesotelioma": "Cohorts A (pleural), B1 i B2 (peritoneal) amb mesotelioma epitelioide, sarcomatoid o biphasic.",
+   "fase": "Therapeutic exploratory (Phase II)",
+   "promotor": "Hospices Civils De Lyon",
+   "intervencions": [
+    "talazoparib"
+   ],
+   "rellevancia": "especific",
+   "rellevancia_text": "Específic de mesotelioma",
+   "nivell": 3,
+   "nivell_text": "Europa",
+   "estat": "ACTIVE_NOT_RECRUITING",
+   "estat_text": "Actiu, no recluta",
+   "estats_per_font": {
+    "ctis": {
+     "estat": "ACTIVE_NOT_RECRUITING",
+     "text": "Actiu, no recluta",
+     "original": "Ongoing, recruitment ended",
+     "url": "https://euclinicaltrials.eu/ctis-public/view/2024-514104-14-00?lang=en"
+    }
+   },
+   "discordant": false,
+   "puntuacio": 10,
+   "etiquetes": [
+    {
+     "text": "Específic de mesotelioma",
+     "tipus": "ok"
+    },
+    {
+     "text": "Manteniment",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix malaltia mesurable",
+     "tipus": "info"
+    },
+    {
+     "text": "Exclou altres neoplàsies (5 anys)",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix platí previ",
+     "tipus": "info"
+    },
+    {
+     "text": "Sense centres europeus oberts",
+     "tipus": "alerta"
+    }
+   ],
+   "centres_catalunya": [],
+   "ciutats_espanya": [],
+   "paisos_europa": [
+    "France"
+   ],
+   "primer_cop": "2026-12-08",
+   "ultim_canvi": "2026-12-08",
+   "es_nou": false,
+   "canvi_estat": "",
+   "actualitzacio_registre": "19/12/2025",
+   "metode": "ia"
+  },
+  {
+   "id": "NCT:NCT02628067",
+   "ids": {
+    "nct": "NCT02628067",
+    "euct": "2022-501253-37-00",
+    "eudract": "2015-002067-41"
+   },
+   "titol": "A Clinical Trial of Pembrolizumab (MK-3475) Evaluating Predictive Biomarkers in Subjects with Advanced Solid Tumors (KEYNOTE-158)",
+   "titol_es": "Ensayo clínico de evaluación de biomarcadores predictivos con pembrolizumab (MK-3475) en pacientes con tumores sólidos avanzados (KEYNOTE-158)",
+   "resum_ca": "Aquesta prova clínica avalua pembrolizumab en pacients amb tumors sòlids avançats, incloent mesotelioma, que han fallat almenys una línia de tractament. Els pacients han de tenir una malaltia mesurable i no poden haver rebut immunoteràpia anterior. Es requereix un ECOG de 0 o 1.",
+   "cohort_mesotelioma": "Cohort de mesotelioma avançat que ha fallat almenys una línia de tractament.",
+   "fase": "Therapeutic exploratory (Phase II)",
+   "promotor": "Merck Sharp & Dohme LLC",
+   "intervencions": [
+    "pembrolizumab",
+    "KEYTRUDA 25 mg/mL concentrate for solution for infusion"
+   ],
+   "rellevancia": "especific",
+   "rellevancia_text": "Específic de mesotelioma",
+   "nivell": 1,
+   "nivell_text": "Catalunya",
+   "estat": "ACTIVE_NOT_RECRUITING",
+   "estat_text": "Actiu, no recluta",
+   "estats_per_font": {
+    "ctis": {
+     "estat": "ACTIVE_NOT_RECRUITING",
+     "text": "Actiu, no recluta",
+     "original": "Ongoing, recruitment ended",
+     "url": "https://euclinicaltrials.eu/ctis-public/view/2022-501253-37-00?lang=en"
+    },
+    "reec": {
+     "estat": "ACTIVE_NOT_RECRUITING",
+     "text": "Actiu, no recluta",
+     "original": "Fin reclutamiento",
+     "url": "https://reec.aemps.es/reec/estudio/2022-501253-37-00"
+    }
+   },
+   "discordant": false,
+   "puntuacio": 0,
+   "etiquetes": [
+    {
+     "text": "Específic de mesotelioma",
+     "tipus": "ok"
+    },
+    {
+     "text": "Segona línia o posterior",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix recaiguda o progressió",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix malaltia mesurable",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix biomarcador: DMMR",
+     "tipus": "bio"
+    },
+    {
+     "text": "Requereix biomarcador: MSI-H",
+     "tipus": "bio"
+    },
+    {
+     "text": "Requereix biomarcador: TMB-H (≥10 MUT/MB, F1CDX ASSAY)",
+     "tipus": "bio"
+    },
+    {
+     "text": "Exclou altres neoplàsies (2 anys)",
+     "tipus": "info"
+    },
+    {
+     "text": "Exclou immunoteràpia prèvia",
+     "tipus": "info"
+    },
+    {
+     "text": "No terapèutic (observacional, diagnòstic o de suport)",
+     "tipus": "alerta"
+    }
+   ],
+   "centres_catalunya": [
+    {
+     "nom": "Hospital Universitari Vall D Hebron",
+     "ciutat": "Barcelona",
+     "obert": true
+    }
+   ],
+   "ciutats_espanya": [
+    "Madrid",
+    "Málaga"
+   ],
+   "paisos_europa": [
+    "Denmark",
+    "France",
+    "Germany",
+    "Italy",
+    "Netherlands",
+    "Norway",
+    "Poland",
+    "Portugal",
+    "Spain"
+   ],
+   "primer_cop": "2026-12-08",
+   "ultim_canvi": "2026-12-08",
+   "es_nou": false,
+   "canvi_estat": "",
+   "actualitzacio_registre": "18/09/2026",
+   "metode": "ia"
+  },
+  {
+   "id": "NCT:NCT03475953",
+   "ids": {
+    "nct": "NCT03475953",
+    "euct": "2023-509500-15-00",
+    "eudract": "2016-005175-27"
+   },
+   "titol": "REGOMUNE : A phase I/II study of Regorafenib plus Avelumab in solid tumors",
+   "titol_es": "",
+   "resum_ca": "Aquest estudi valora la combinació de Regorafenib i Avelumab en pacients amb tumors sòlids avançats o metastàtics, incloent mesotelioma pleural malig. Els pacients han de tenir malaltia mesurable segons RECIST i haver rebut com a màxim una línia de tractament amb immunoteràpia. Es requereix un ECOG ≤ 1 i una funció renal adequada.",
+   "cohort_mesotelioma": "Malignant pleural mesothelioma patients with a maximum of 1 line of PD(L)1/CTLA-4 mAb containing regimen and at least 4 months of PD(L1)/CTLA-4 mAb treatment if received.",
+   "fase": "Phase I and Phase II (Integrated)- Other",
+   "promotor": "Institut Bergonie",
+   "intervencions": [
+    "avelumab",
+    "regorafenib"
+   ],
+   "rellevancia": "basket",
+   "rellevancia_text": "Basket amb mesotelioma",
+   "nivell": 3,
+   "nivell_text": "Europa",
+   "estat": "ACTIVE_NOT_RECRUITING",
+   "estat_text": "Actiu, no recluta",
+   "estats_per_font": {
+    "ctis": {
+     "estat": "ACTIVE_NOT_RECRUITING",
+     "text": "Actiu, no recluta",
+     "original": "Ongoing, recruitment ended",
+     "url": "https://euclinicaltrials.eu/ctis-public/view/2023-509500-15-00?lang=en"
+    }
+   },
+   "discordant": false,
+   "puntuacio": 0,
+   "etiquetes": [
+    {
+     "text": "Basket amb mesotelioma",
+     "tipus": "info"
+    },
+    {
+     "text": "Segona línia o posterior",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix recaiguda o progressió",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix malaltia mesurable",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix biomarcador: PRESENCE OF MATURE TERTIARY LYMPHOID STR",
+     "tipus": "bio"
+    },
+    {
+     "text": "Exclou altres neoplàsies (3 anys)",
+     "tipus": "info"
+    },
+    {
+     "text": "Exclou immunoteràpia prèvia",
+     "tipus": "info"
+    },
+    {
+     "text": "Sense centres europeus oberts",
+     "tipus": "alerta"
+    }
+   ],
+   "centres_catalunya": [],
+   "ciutats_espanya": [],
+   "paisos_europa": [
+    "France"
+   ],
+   "primer_cop": "2026-12-08",
+   "ultim_canvi": "2026-12-08",
+   "es_nou": false,
+   "canvi_estat": "",
+   "actualitzacio_registre": "20/07/2026",
+   "metode": "ia"
+  },
+  {
+   "id": "NCT:NCT04116541",
+   "ids": {
+    "nct": "NCT04116541",
+    "euct": "2023-510567-35-00",
+    "eudract": "2019-001494-88"
+   },
+   "titol": "MegaMOST - A Multicenter, Open-label, Biology Driven, Phase II Study Evaluating the Activity of Anti-cancer Treatments Targeting Tumor Molecular Alterations /Characteristics in Advanced / Metastatic Tumors.",
+   "titol_es": "",
+   "resum_ca": "El trial MegaMOST avalua tractaments contra tumors avançats basats en alteracions moleculars del tumor. Es necessita que el tumor sigui mesurable i que el pacient hagi rebut almenys un tractament anterior. Es requereix una mutació o amplificació específica segons el cohor. Els pacients han de tenir un ECOG de 0 o 1.",
+   "cohort_mesotelioma": "",
+   "fase": "PHASE2",
+   "promotor": "Centre Leon Berard",
+   "intervencions": [
+    "HDM201",
+    "Ribociclib",
+    "Cabozantinib",
+    "Alectinib",
+    "Regorafenib",
+    "Trametinib"
+   ],
+   "rellevancia": "diana",
+   "rellevancia_text": "Diana molecular rellevant",
+   "nivell": 3,
+   "nivell_text": "Europa",
+   "estat": "RECRUITING",
+   "estat_text": "Reclutant",
+   "estats_per_font": {
+    "ctgov": {
+     "estat": "RECRUITING",
+     "text": "Reclutant",
+     "original": "RECRUITING",
+     "url": "https://clinicaltrials.gov/study/NCT04116541"
+    },
+    "ctis": {
+     "estat": "RECRUITING",
+     "text": "Reclutant",
+     "original": "Ongoing, recruiting",
+     "url": "https://euclinicaltrials.eu/ctis-public/view/2023-510567-35-00?lang=en"
+    }
+   },
+   "discordant": false,
+   "puntuacio": 0,
+   "etiquetes": [
+    {
+     "text": "Diana molecular rellevant",
+     "tipus": "info"
+    },
+    {
+     "text": "Segona línia o posterior",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix recaiguda o progressió",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix malaltia mesurable",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix biomarcador: ALK TRANSLOCATION OR MUTATIONS",
+     "tipus": "bio"
+    },
+    {
+     "text": "Requereix biomarcador: AMPLIFICATION OF CDK6/CDK4/CCND1/CCND3",
+     "tipus": "bio"
+    },
+    {
+     "text": "Requereix biomarcador: AXL/MET/VEGFR/RET/ROS1/MER/TRKB/TIE-2/TY",
+     "tipus": "bio"
+    },
+    {
+     "text": "Requereix biomarcador: BRAF V600 MUTATION OR REARRANGEMENT",
+     "tipus": "bio"
+    },
+    {
+     "text": "Requereix biomarcador: KIT EXON 17 OR PDGFRA EXON 18 MUTATIONS",
+     "tipus": "bio"
+    },
+    {
+     "text": "Requereix biomarcador: KRAS (NON-G12)/NRAS/HRAS/MAP2K MUTATIONS",
+     "tipus": "bio"
+    },
+    {
+     "text": "Requereix biomarcador: VEGFR1-3/TIE-2/KIT/RET/RAF1/BRAF (NON-V6",
+     "tipus": "bio"
+    },
+    {
+     "text": "Exclou altres neoplàsies (2 anys)",
+     "tipus": "info"
+    }
+   ],
+   "centres_catalunya": [],
+   "ciutats_espanya": [],
+   "paisos_europa": [
+    "France"
+   ],
+   "primer_cop": "2026-12-08",
+   "ultim_canvi": "2026-12-08",
+   "es_nou": false,
+   "canvi_estat": "",
+   "actualitzacio_registre": "2026-07-08",
+   "metode": "ia"
+  },
+  {
+   "id": "NCT:NCT05094336",
+   "ids": {
+    "nct": "NCT05094336",
+    "euct": "",
+    "eudract": ""
+   },
+   "titol": "A Phase 1/1b/2 Study Evaluating the Safety, Tolerability, Pharmacokinetics, Pharmacodynamics, and Efficacy of Anvumetostat Alone and in Combination With Docetaxel in Subjects With Advanced MTAP-null Solid Tumors",
+   "titol_es": "",
+   "resum_ca": "Aquest estudi valora la seguretat i eficàcia d'Anvumetostat, sol o combinat amb docetaxel, en pacients amb tumors sòlids avançats amb pèrdua de MTAP. Es necessita que els pacients tinguin una malaltia mesurable i una histologia confirmada. L'estudi inclou diverses parts per explorar i expandir les dosis.",
+   "cohort_mesotelioma": "",
+   "fase": "PHASE1, PHASE2",
+   "promotor": "Amgen",
+   "intervencions": [
+    "Anvumetostat",
+    "Docetaxel",
+    "Comparator Anvumetostat Test Tablet"
+   ],
+   "rellevancia": "diana",
+   "rellevancia_text": "Diana molecular rellevant",
+   "nivell": 3,
+   "nivell_text": "Europa",
+   "estat": "ACTIVE_NOT_RECRUITING",
+   "estat_text": "Actiu, no recluta",
+   "estats_per_font": {
+    "ctgov": {
+     "estat": "ACTIVE_NOT_RECRUITING",
+     "text": "Actiu, no recluta",
+     "original": "ACTIVE_NOT_RECRUITING",
+     "url": "https://clinicaltrials.gov/study/NCT05094336"
+    }
+   },
+   "discordant": false,
+   "puntuacio": 0,
+   "etiquetes": [
+    {
+     "text": "Diana molecular rellevant",
+     "tipus": "info"
+    },
+    {
+     "text": "Segona línia o posterior",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix recaiguda o progressió",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix malaltia mesurable",
+     "tipus": "info"
+    },
+    {
+     "text": "Requereix biomarcador: CDKN2A",
+     "tipus": "bio"
+    },
+    {
+     "text": "Requereix biomarcador: MTAP",
+     "tipus": "bio"
+    },
+    {
+     "text": "Exclou altres neoplàsies (2 anys)",
+     "tipus": "info"
+    }
+   ],
+   "centres_catalunya": [],
+   "ciutats_espanya": [],
+   "paisos_europa": [
+    "Austria",
+    "Belgium",
+    "France",
+    "Germany",
+    "Switzerland",
+    "United Kingdom"
+   ],
+   "primer_cop": "2026-12-08",
+   "ultim_canvi": "2026-12-08",
+   "es_nou": false,
+   "canvi_estat": "",
+   "actualitzacio_registre": "2026-05-28",
+   "metode": "ia"
+  }
+ ]
+}
