@@ -1,5 +1,5 @@
 {
- "generat": "2026-12-08T15:41:33+00:00",
+ "generat": "2026-12-14T08:04:36+00:00",
  "versio": "1.0.0",
  "model_ia": "qwen3:32b",
  "total": 69,
@@ -10,7 +10,7 @@
  },
  "nous": 0,
  "inici_seguiment": "2026-12-08",
- "primera_setmana": true,
+ "primera_setmana": false,
  "canvis_estat": 0,
  "fonts": {
   "ctgov": {
@@ -19,12 +19,14 @@
   },
   "ctis": {
    "ok": true,
-   "registres": 43
+   "registres": 41
   },
   "reec": {
-   "ok": true,
+   "ok": false,
    "registres": 22
   }
  },
- "avisos_fonts": []
+ "avisos_fonts": [
+  "REEC (AEMPS) ha fallat (GET https://reec.aemps.es/reec-services/busquedaestudios?multiple=mesotelioma&estado=1&xml=0: The read operation timed out). S'usen 22 registres de l'última execució correcta."
+ ]
 }

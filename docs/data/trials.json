@@ -1,5 +1,5 @@
 {
- "generat": "2026-12-08T15:41:33+00:00",
+ "generat": "2026-12-14T08:04:36+00:00",
  "assaigs": [
   {
    "id": "EUCT:2024-514054-70-00",
@@ -1827,10 +1827,7 @@
    "promotor": "AstraZeneca",
    "intervencions": [
     "AZD3470",
-    "Datopotamab deruxtecan",
-    "dextromethorphan hydrobromide",
-    "azd3470",
-    "midazolam"
+    "Datopotamab deruxtecan"
    ],
    "rellevancia": "diana",
    "rellevancia_text": "Diana molecular rellevant",
@@ -1844,12 +1841,6 @@
      "text": "Reclutant",
      "original": "RECRUITING",
      "url": "https://clinicaltrials.gov/study/NCT06130553"
-    },
-    "ctis": {
-     "estat": "RECRUITING",
-     "text": "Reclutant",
-     "original": "Authorised, recruiting",
-     "url": "https://euclinicaltrials.eu/ctis-public/view/2023-506757-38-00?lang=en"
     },
     "reec": {
      "estat": "RECRUITING",
@@ -1890,7 +1881,7 @@
     {
      "nom": "Hospital Universitari Vall D Hebron",
      "ciutat": "Barcelona",
-     "obert": true
+     "obert": false
     },
     {
      "nom": "Research Site",
@@ -1908,7 +1899,7 @@
     "Spain"
    ],
    "primer_cop": "2026-12-08",
-   "ultim_canvi": "2026-12-08",
+   "ultim_canvi": "2026-12-14",
    "es_nou": false,
    "canvi_estat": "",
    "actualitzacio_registre": "2026-08-27",
@@ -2151,13 +2142,17 @@
    },
    "titol": "A Phase 1a, Dose Escalation, Safety and Tolerability Study of NX-1607, a Casitas B-lineage Lymphoma Proto-oncogene (CBL-B) Inhibitor, in Adults With Advanced Malignancies, With Phase 1b Expansion in Select Tumor Types",
    "titol_es": "",
-   "resum_ca": "Aquest estudi valora la seguretat i la dosi màxima tolerada d'un nou medicament, NX-1607, en pacients adults amb càncers avançats, incloent mesotelioma pleural maligant. Els pacients han de tenir malaltia mesurable i hauran de ser resistent a tractaments anteriors. Es permeten pacients amb altres tipus de càncer, però no es permet la immunoteràpia prèvia ni altres neoplàsies no curades recentment.",
-   "cohort_mesotelioma": "Cohort de tumors sòlids mixts que inclou mesotelioma pleural maligant (MPM)",
+   "resum_ca": "Aquest estudi de fase 1a i 1b valora la seguretat i la dosi de NX-1607, un inhibidor de CBL-B, en adults amb malalties malignes avançades, incloent mesotelioma pleural. Els pacients han de tenir malaltia mesurable i haver rebut tractaments estàndard o no ser candidats a ells. Es permeten combinacions amb altres fàrmacs com paclitaxel o pembrolizumab.",
+   "cohort_mesotelioma": "Cohort de mesotelioma pleural malalt (MPM) avançat o irresecable, amb mesura de la malaltia i tractament previ.",
    "fase": "PHASE1",
    "promotor": "Nurix Therapeutics, Inc.",
    "intervencions": [
     "NX-1607",
-    "Paclitaxel"
+    "Paclitaxel",
+    "Pembrolizumab",
+    "Docetaxel",
+    "Trifluridine/Tipiracil",
+    "Bevacizumab"
    ],
    "rellevancia": "basket",
    "rellevancia_text": "Basket amb mesotelioma",
@@ -2193,7 +2188,7 @@
      "tipus": "info"
     },
     {
-     "text": "Exclou altres neoplàsies (2 anys)",
+     "text": "Exclou altres neoplàsies",
      "tipus": "info"
     },
     {
@@ -2207,10 +2202,10 @@
     "United Kingdom"
    ],
    "primer_cop": "2026-12-08",
-   "ultim_canvi": "2026-12-08",
+   "ultim_canvi": "2026-12-14",
    "es_nou": false,
    "canvi_estat": "",
-   "actualitzacio_registre": "2025-09-09",
+   "actualitzacio_registre": "2026-12-10",
    "metode": "ia"
   },
   {
@@ -2551,10 +2546,10 @@
     "United Kingdom"
    ],
    "primer_cop": "2026-12-08",
-   "ultim_canvi": "2026-12-08",
+   "ultim_canvi": "2026-12-14",
    "es_nou": false,
    "canvi_estat": "",
-   "actualitzacio_registre": "2026-09-11",
+   "actualitzacio_registre": "2026-12-09",
    "metode": "ia"
   },
   {
@@ -3102,10 +3097,10 @@
     "Spain"
    ],
    "primer_cop": "2026-12-08",
-   "ultim_canvi": "2026-12-08",
+   "ultim_canvi": "2026-12-14",
    "es_nou": false,
    "canvi_estat": "",
-   "actualitzacio_registre": "2026-10-20",
+   "actualitzacio_registre": "2026-12-11",
    "metode": "ia"
   },
   {
